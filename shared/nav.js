@@ -86,3 +86,16 @@ function logoutUser() {
     localStorage.removeItem('discord_user');
     window.location.href = '/mega-tools/';
 }
+
+// --- GLOBAL STATS TRACKER ---
+function addStat(statName) {
+    try {
+        let stats = JSON.parse(localStorage.getItem('mega_stats')) || { bosses: 0, triggers: 0, spam: 0 };
+        if (stats[statName] !== undefined) {
+            stats[statName]++;
+            localStorage.setItem('mega_stats', JSON.stringify(stats));
+        }
+    } catch (e) {
+        console.error("Could not save stat", e);
+    }
+}
