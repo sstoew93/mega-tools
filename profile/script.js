@@ -1,37 +1,53 @@
-// Check auth
-if (localStorage.getItem('isLoggedIn') !== 'true') {
-    window.location.href = '../';
-}
+const WORKER_API = 'https://contact-cheapones.workers.dev/api/user'; 
+let currentUserId = null;
 
-// Load User Data
+if (localStorage.getItem('isLoggedIn') !== 'true') window.location.href = '../';
+
 const user = JSON.parse(localStorage.getItem('discord_user'));
 if (user) {
+    currentUserId = user.id;
     document.getElementById('user-name').textContent = user.username;
     document.getElementById('user-id').textContent = user.id;
     
     if (user.avatar) {
-        const extension = user.avatar.startsWith('a_') ? 'gif' : 'png';
-        document.getElementById('user-avatar').src = `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.${extension}`;
+        const ext = user.avatar.startsWith('a_') ? 'gif' : 'png';
+        document.getElementById('user-avatar').src = `https://cdn.discordapp.com/avatars/${user.id}/${user.avatar}.${ext}`;
     } else {
         const defaultIndex = Number((BigInt(user.id) >> 22n) % 6n);
         document.getElementById('user-avatar').src = `https://cdn.discordapp.com/embed/avatars/${defaultIndex}.png`;
     }
 }
 
-// Load Stats
-function loadStats() {
-    const stats = JSON.parse(localStorage.getItem('mega_stats')) || { bosses: 0, triggers: 0, spam: 0 };
-    document.getElementById('stat-bosses').textContent = stats.bosses;
-    document.getElementById('stat-triggers').textContent = stats.triggers;
-    document.getElementById('stat-spam').textContent = stats.spam;
+// Load Data from Cloudflare KV
+async function loadCloudStats() {
+    try {
+        const res = await fetch(`${WORKER_API}?userId=${currentUserId}`);
+        const data = await res.json();
+        
+        if (data.ign) document.getElementById('ign-input').value = data.ign;
+        
+        const stats = data.stats || { bosses: 0 };
+        document.getElementById('stat-bosses').textContent = stats.bosses;
+        
+        // Keep Twitch Stats local, or move them to the API if you prefer
+        const localStats = JSON.parse(localStorage.getItem('mega_stats')) || { triggers: 0, spam: 0 };
+        document.getElementById('stat-triggers').textContent = localStats.triggers;
+        document.getElementById('stat-spam').textContent = localStats.spam;
+
+    } catch (e) { console.error("Error loading stats", e); }
 }
 
-// Reset Stats
-function resetStats() {
-    if (confirm("Are you sure you want to reset all your stats? This cannot be undone.")) {
-        localStorage.setItem('mega_stats', JSON.stringify({ bosses: 0, triggers: 0, spam: 0 }));
-        loadStats();
-    }
+// Save IGN to Cloudflare KV
+async function saveIGN() {
+    const ign = document.getElementById('ign-input').value.trim();
+    try {
+        await fetch(WORKER_API, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ userId: currentUserId, data: { ign: ign } })
+        });
+        alert("Character name saved! The scraper will now track your kills automatically.");
+    } catch (e) { alert("Error saving to database."); }
 }
 
-loadStats();
+loadCloudStats();
