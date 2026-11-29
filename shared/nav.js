@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const isHuntCalc = path.includes('/mega-tools/hunt-calculator/');
     const isCardTracker = path.includes('/mega-tools/card-tracker/');
     const isTwitchBot = path.includes('/mega-tools/twitch-bot/');
-    const isProfile = path.includes('/mega-tools/profile/');
+    // const isProfile = path.includes('/mega-tools/profile/');
 
     const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
     let userData = null;
