@@ -72,7 +72,7 @@
 .user-profile:hover .nav-avatar {
     border-color: #27272a;
     transform: scale(1.25);
-    cursor: url('images/cursor.cur'), auto; 
+    cursor: url('images/cursor.cur'), !important; 
 }
 
 .profile-dropdown {
