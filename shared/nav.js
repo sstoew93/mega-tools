@@ -11,13 +11,11 @@ document.addEventListener('DOMContentLoaded', () => {
         } catch (e) {
             console.error("Could not parse user data", e);
         }
-        // Clean URL immediately
         window.history.replaceState(null, null, window.location.pathname);
     }
 
     // --- 2. RENDER NAVBAR ---
     const path = window.location.pathname;
-    
     const isBossTimer = path === '/mega-tools/' || path === '/mega-tools/index.html' || path === '/mega-tools';
     const isHuntCalc = path.includes('/mega-tools/hunt-calculator/');
     const isCardTracker = path.includes('/mega-tools/card-tracker/');
@@ -25,7 +23,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const isProfile = path.includes('/mega-tools/profile/');
 
     const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
-    const userData = JSON.parse(localStorage.getItem('discord_user'));
+    let userData = null;
+    
+    try {
+        userData = JSON.parse(localStorage.getItem('discord_user'));
+    } catch(e) {}
 
     let authHTML = '';
 
@@ -35,15 +37,22 @@ document.addEventListener('DOMContentLoaded', () => {
         
         if (userData) {
             username = userData.username;
-            // If the user has a custom avatar, construct the CDN URL
+            
+            // Bulletproof Avatar Logic
             if (userData.avatar) {
-                avatarUrl = `https://cdn.discordapp.com/avatars/${userData.id}/${userData.avatar}.png`;
+                // If the avatar hash starts with 'a_', it's an animated GIF
+                const extension = userData.avatar.startsWith('a_') ? 'gif' : 'png';
+                avatarUrl = `https://cdn.discordapp.com/avatars/${userData.id}/${userData.avatar}.${extension}`;
+            } else if (userData.id) {
+                // If they don't have a custom avatar, Discord uses a color based on their ID
+                const defaultIndex = Number((BigInt(userData.id) >> 22n) % 6n);
+                avatarUrl = `https://cdn.discordapp.com/embed/avatars/${defaultIndex}.png`;
             }
         }
 
         authHTML = `
             <div class="user-profile">
-                <img src="${avatarUrl}" alt="Profile" class="nav-avatar" title="${username}">
+                <img src="${avatarUrl}" alt="Profile" class="nav-avatar" title="${username}" onerror="this.src='https://cdn.discordapp.com/embed/avatars/0.png';">
                 <div class="profile-dropdown">
                     <a href="/mega-tools/profile/" class="${isProfile ? 'active' : ''}">👤 My Profile</a>
                     <a href="#" onclick="logoutUser(); return false;" class="logout-link">🚪 Logout</a>
