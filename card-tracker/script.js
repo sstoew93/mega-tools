@@ -1,30 +1,26 @@
-// --- PASSWORD LOGIC ---
-const SECRET_PASSWORD = "alohomora"; 
+// --- DISCORD AUTH LOGIC ---
+const WORKER_URL = 'https://YOUR_WORKER_NAME.YOUR_SUBDOMAIN.workers.dev/login';
 
-function checkPassword() {
-    const input = document.getElementById('password-input').value;
-    const errorMsg = document.getElementById('error-msg');
-
-    if (input === SECRET_PASSWORD) {
-        document.getElementById('login-screen').style.display = 'none';
-        document.getElementById('app-content').style.display = 'block';
-        sessionStorage.setItem('isLoggedIn', 'true');
-        initTracker();
-    } else {
-        errorMsg.style.display = 'block';
-        document.getElementById('password-input').value = ''; 
-    }
+function loginWithDiscord() {
+    window.location.href = WORKER_URL;
 }
 
-document.getElementById('password-input').addEventListener('keypress', function (e) {
-    if (e.key === 'Enter') checkPassword();
+window.addEventListener('load', () => {
+    if (window.location.hash === '#discord_success') {
+        sessionStorage.setItem('isLoggedIn', 'true');
+        window.history.replaceState(null, null, window.location.pathname);
+        unlockApp();
+    } else if (sessionStorage.getItem('isLoggedIn') === 'true') {
+        unlockApp();
+    }
 });
 
-if (sessionStorage.getItem('isLoggedIn') === 'true') {
+function unlockApp() {
     document.getElementById('login-screen').style.display = 'none';
     document.getElementById('app-content').style.display = 'block';
     initTracker();
 }
+// ---------------------------
 
 // --- CARD TRACKER LOGIC ---
 function initTracker() {
@@ -40,7 +36,6 @@ function initTracker() {
     const standardColors = ['red', 'blue', 'gold'];
 
     function generateCards() {
-        // 1. Generate Standard Rows
         standardColors.forEach(color => {
             const row = document.createElement('div');
             row.className = 'card-row';
@@ -54,7 +49,6 @@ function initTracker() {
             standardBoard.appendChild(row);
         });
 
-        // 2. Generate Pink Row
         for (let i = 1; i <= 9; i++) {
             const card = document.createElement('div');
             card.className = `card pink`;
@@ -64,7 +58,6 @@ function initTracker() {
         }
     }
 
-    // Toggle Special Mode
     specialToggle.addEventListener('change', (e) => {
         if (e.target.checked) {
             labelSpecial.classList.add('active');
@@ -77,14 +70,12 @@ function initTracker() {
             pinkSection.classList.add('collapsed');
             specialSection.classList.add('collapsed');
             
-            // Reset special action cards after animation finishes
             setTimeout(() => {
                 document.querySelectorAll('.action-card').forEach(c => c.classList.remove('used'));
             }, 400);
         }
     });
 
-    // Reset All Cards
     resetBtn.addEventListener('click', () => {
         document.querySelectorAll('.card').forEach(c => c.classList.remove('used'));
         document.querySelectorAll('.action-card').forEach(c => c.classList.remove('used'));
