@@ -99,5 +99,21 @@ def scrape():
 
 if __name__ == "__main__":
     data = scrape()
+    
+    # Save the data.json for the website
     with open('data.json', 'w') as f: 
         json.dump(data, f, indent=2)
+        
+    # Send kills to Cloudflare KV for automatic tracking
+    if data:
+        try:
+            headers = {
+                'Authorization': 'Bearer YOUR_WEBHOOK_SECRET_HERE', # Replace with your secret
+                'Content-Type': 'application/json'
+            }
+            # Send the fresh kills to the Worker
+            webhook_url = 'https://YOUR_WORKER_URL.workers.dev/api/kill'
+            requests.post(webhook_url, headers=headers, json=data)
+            print("Sent kills to Cloudflare.")
+        except Exception as e:
+            print("Failed to send webhook:", e)
