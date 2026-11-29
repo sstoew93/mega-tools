@@ -17,10 +17,10 @@
     <!-- LOGIN SCREEN -->
     <div id="login-screen">
         <h1>🔒 RESTRICTED ACCESS</h1>
-        <p style="color: #a1a1aa; font-size: 15px; margin-bottom: 20px;">Please enter the password to view the Twitch Bot.</p>
-        <input type="password" id="password-input" placeholder="Enter password...">
-        <button onclick="checkPassword()">Unlock</button>
-        <div id="error-msg">Incorrect password. Try again.</div>
+        <p style="color: #a1a1aa; font-size: 15px; margin-bottom: 20px;">Please log in with Discord to continue.</p>
+        <button onclick="loginWithDiscord()" style="background: #5865F2; color: white; padding: 12px 24px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px;">
+            Login with Discord
+        </button>
     </div>
 
     <!-- MAIN APP CONTENT -->
@@ -35,10 +35,7 @@
                 <strong>⚠️ Keep this tab open!</strong> The bot runs entirely in your browser. If you close this tab or lose internet connection, the bot will stop replying.
             </div>
 
-            <!-- TWO-COLUMN LAYOUT -->
             <div class="bot-layout">
-                
-                <!-- LEFT COLUMN: FORM -->
                 <div class="bot-panel-left">
                     <form id="botForm" class="bot-form">
                         
@@ -66,11 +63,10 @@
 
                         <div class="form-row">
                             <label>
-                                Message to Look For (Trigger)
+                                Message to Look For (Triggers)
                                 <span class="tooltip-container">
                                     <span class="tooltip-icon">?</span>
-                                    <span class="tooltip-text">The word or phrase the bot will listen for in chat to start the sequence. 
-                                        Separate by commas (e.g., "congratz!", "parabens,", ", nickname!")</span>
+                                    <span class="tooltip-text">Wrap each trigger in quotes, separated by commas (e.g., "congratz!", "parabens,").</span>
                                 </span>
                             </label>
                             <input type="text" id="trigger" required>
@@ -90,19 +86,17 @@
                             </div>
                         </div>
 
-                        <!-- MESSAGE 1 -->
                         <div class="form-row" id="msg1-row">
                             <label>
                                 Reply Message 1
                                 <span class="tooltip-container">
                                     <span class="tooltip-icon">?</span>
-                                    <span class="tooltip-text">The first message sent after a random initial delay of 7-15 seconds. This prevents spam detection.</span>
+                                    <span class="tooltip-text">The first message sent after a random initial delay of 7-15 seconds.</span>
                                 </span>
                             </label>
                             <input type="text" id="reply1" required>
                         </div>
                         
-                        <!-- MESSAGE 2 -->
                         <div class="form-row dynamic-msg collapsed" id="msg2-row">
                             <div class="msg-input-group">
                                 <div class="msg-text">
@@ -128,7 +122,6 @@
                             </div>
                         </div>
                         
-                        <!-- MESSAGE 3 -->
                         <div class="form-row dynamic-msg collapsed" id="msg3-row">
                             <div class="msg-input-group">
                                 <div class="msg-text">
@@ -159,10 +152,10 @@
                                 Sequence Cooldown (seconds)
                                 <span class="tooltip-container">
                                     <span class="tooltip-icon">?</span>
-                                    <span class="tooltip-text">Time to wait after the final message is sent before the bot can be triggered again. Prevents the bot from spamming.</span>
+                                    <span class="tooltip-text">Time to wait after the final message is sent before the bot can be triggered again.</span>
                                 </span>
                             </label>
-                            <input type="number" id="cooldown" value="30" min="0" required placeholder="Wait time after sequence finishes">
+                            <input type="number" id="cooldown" value="30" min="0" required>
                         </div>
 
                         <div class="form-row">
@@ -170,25 +163,21 @@
                                 Channels to Watch
                                 <span class="tooltip-container">
                                     <span class="tooltip-icon">?</span>
-                                    <span class="tooltip-text">Comma-separated list of Twitch channels to join. 
-                                        Channels that require "!" or "#" infront of nickname can be solved by type their name with a prefix.
-                                        That way FIRST message will be sent with prefix "!" or "#".
-                                    </span>
+                                    <span class="tooltip-text">Enter channels separated by commas. Add '!' or '#' before a channel name if the first message must start with that symbol.</span>
                                 </span>
                             </label>
-                            <input type="text" id="channels" required>
+                            <input type="text" id="channels" required placeholder="e.g., !shroud, #xqc, pokimane">
                         </div>
 
-                        <!-- NEW: IGNORED CHANNELS -->
                         <div class="form-row">
                             <label>
-                                Ignored Channels
+                                Ignored Channels (Do not reply here)
                                 <span class="tooltip-container">
                                     <span class="tooltip-icon">?</span>
-                                    <span class="tooltip-text">If a channel is listed here, the bot will completely ignore its chat. It will not track spam or send sequences to this channel. Useful to block stream together chats.</span>
+                                    <span class="tooltip-text">If a channel is listed here, the bot will completely ignore its chat.</span>
                                 </span>
                             </label>
-                            <input type="text" id="ignoredChannels">
+                            <input type="text" id="ignoredChannels" placeholder="e.g., channelA, channelB">
                         </div>
 
                         <div class="form-row">
@@ -196,7 +185,7 @@
                                 Max Messages per 60 Seconds
                                 <span class="tooltip-container">
                                     <span class="tooltip-icon">?</span>
-                                    <span class="tooltip-text">The absolute maximum messages the bot can send in one minute. Twitch restricts accounts to 20 per 30 seconds, so keep this safe.</span>
+                                    <span class="tooltip-text">The absolute maximum messages the bot can send in one minute.</span>
                                 </span>
                             </label>
                             <input type="number" id="rateLimit" value="10" min="1" required>
@@ -209,17 +198,14 @@
                     </form>
                 </div>
 
-                    <!-- RIGHT COLUMN: STATUS & LOGS -->
                 <div class="bot-panel-right">
                     <div id="status" class="status-box">Status: Offline</div>
                     <div id="log" class="log-box">[System] Ready.</div>
                     
-                    <!-- NEW CLEAR LOG BUTTON -->
                     <div class="clear-log-container">
                         <button id="clearLogBtn" class="btn-clear-log">(X) CLEAR LOG</button>
                     </div>
                 </div>
-
             </div>
         </main>
 
