@@ -10,19 +10,26 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Check if user is logged in
     const isLoggedIn = localStorage.getItem('isLoggedIn') === 'true';
-    const userData = JSON.parse(localStorage.getItem('discord_user'));
     
+    let userData = null;
+    try {
+        userData = JSON.parse(localStorage.getItem('discord_user'));
+    } catch(e) {}
+
     let authHTML = '';
 
     // If logged in, show the avatar and dropdown
-    if (isLoggedIn && userData) {
-        const avatarUrl = userData.avatar 
+    if (isLoggedIn) {
+        // Use their avatar, or a default Discord avatar if it's missing
+        const avatarUrl = (userData && userData.avatar) 
             ? `https://cdn.discordapp.com/avatars/${userData.id}/${userData.avatar}.png` 
-            : 'https://cdn.discordapp.com/embed/avatars/0.png';
+            : 'https://cdn.discordapp.com/embed/avatars/0.png'; // Default Avatar
+
+        const username = userData ? userData.username : "User";
 
         authHTML = `
             <div class="user-profile">
-                <img src="${avatarUrl}" alt="Profile" class="nav-avatar" title="${userData.username}">
+                <img src="${avatarUrl}" alt="Profile" class="nav-avatar" title="${username}">
                 <div class="profile-dropdown">
                     <a href="/mega-tools/profile/" class="${isProfile ? 'active' : ''}">👤 My Profile</a>
                     <a href="#" onclick="logoutUser(); return false;" class="logout-link">🚪 Logout</a>
@@ -49,7 +56,6 @@ document.addEventListener('DOMContentLoaded', () => {
     document.body.insertAdjacentHTML('afterbegin', navHTML);
 });
 
-// Global Logout Function
 function logoutUser() {
     localStorage.removeItem('isLoggedIn');
     localStorage.removeItem('discord_user');
