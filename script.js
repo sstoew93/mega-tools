@@ -1,104 +1,26 @@
-// --- PASSWORD LOGIC ---
-const SECRET_PASSWORD = "alohomora"; 
+// --- DISCORD AUTH LOGIC ---
+const WORKER_URL = 'https://mega-tools-auth.contact-cheapones.workers.dev/login';
 
-function checkPassword() {
-    const input = document.getElementById('password-input').value;
-    const errorMsg = document.getElementById('error-msg');
-
-    if (input === SECRET_PASSWORD) {
-        document.getElementById('login-screen').style.display = 'none';
-        document.getElementById('app-content').style.display = 'block';
-        sessionStorage.setItem('isLoggedIn', 'true');
-        loadData();
-    } else {
-        errorMsg.style.display = 'block';
-        document.getElementById('password-input').value = ''; 
-    }
+function loginWithDiscord() {
+    window.location.href = WORKER_URL;
 }
 
-document.getElementById('password-input').addEventListener('keypress', function (e) {
-    if (e.key === 'Enter') checkPassword();
+window.addEventListener('load', () => {
+    if (window.location.hash === '#discord_success') {
+        sessionStorage.setItem('isLoggedIn', 'true');
+        window.history.replaceState(null, null, window.location.pathname);
+        unlockApp();
+    } else if (sessionStorage.getItem('isLoggedIn') === 'true') {
+        unlockApp();
+    }
 });
 
-if (sessionStorage.getItem('isLoggedIn') === 'true') {
+function unlockApp() {
     document.getElementById('login-screen').style.display = 'none';
     document.getElementById('app-content').style.display = 'block';
     loadData();
 }
-
-// --- EVENT BOSS TIME CALCULATIONS ---
-function getNextKundun() {
-    const now = new Date();
-    const nowUTC = now.getTime();
-    
-    const schedule = [
-        { day: 1, hour: 19 }, // Mon 16:00 BR
-        { day: 2, hour: 7 },  // Tue 04:00 BR
-        { day: 4, hour: 2 },  // Wed 23:00 BR (Thu 02:00 UTC)
-        { day: 4, hour: 5 },  // Thu 02:00 BR
-        { day: 5, hour: 19 }, // Fri 16:00 BR
-        { day: 0, hour: 0 },  // Sat 21:00 BR (Sun 00:00 UTC)
-        { day: 0, hour: 5 }   // Sun 02:00 BR
-    ];
-
-    let nextSpawn = null;
-    
-    for (let i = 0; i < 14; i++) {
-        let checkDate = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + i, 0, 0, 0));
-        let dayOfWeek = checkDate.getUTCDay();
-        
-        schedule.forEach(slot => {
-            if (slot.day === dayOfWeek) {
-                let target = new Date(Date.UTC(checkDate.getUTCFullYear(), checkDate.getUTCMonth(), checkDate.getUTCDate(), slot.hour, 0, 0));
-                if (target.getTime() > nowUTC) {
-                    if (!nextSpawn || target.getTime() < nextSpawn.getTime()) {
-                        nextSpawn = target;
-                    }
-                }
-            }
-        });
-    }
-    
-    if (nextSpawn) {
-        nextSpawn.setUTCMinutes(nextSpawn.getUTCMinutes() - 5);
-    }
-    return nextSpawn.toISOString();
-}
-
-function getNextMedusa() {
-    const now = new Date();
-    const nowUTC = now.getTime();
-    
-    const schedule = [
-        { day: 3, hour: 0 },  // Tuesday 21:00 BR = Wed 00:00 UTC
-        { day: 6, hour: 0 },  // Friday 21:00 BR = Sat 00:00 UTC
-        { day: 6, hour: 19 }, // Saturday 16:00 BR = Sat 19:00 UTC
-        { day: 0, hour: 21 }  // Sunday 18:00 BR = Sun 21:00 UTC
-    ];
-
-    let nextSpawn = null;
-    
-    for (let i = 0; i < 14; i++) {
-        let checkDate = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate() + i, 0, 0, 0));
-        let dayOfWeek = checkDate.getUTCDay();
-        
-        schedule.forEach(slot => {
-            if (slot.day === dayOfWeek) {
-                let target = new Date(Date.UTC(checkDate.getUTCFullYear(), checkDate.getUTCMonth(), checkDate.getUTCDate(), slot.hour, 0, 0));
-                if (target.getTime() > nowUTC) {
-                    if (!nextSpawn || target.getTime() < nextSpawn.getTime()) {
-                        nextSpawn = target;
-                    }
-                }
-            }
-        });
-    }
-    
-    if (nextSpawn) {
-        nextSpawn.setUTCMinutes(nextSpawn.getUTCMinutes() - 5);
-    }
-    return nextSpawn.toISOString();
-}
+// ---------------------------
 
 // --- APP LOGIC ---
 let allData = []; 
@@ -112,18 +34,6 @@ function loadData() {
       .then(data => {
         allData = data; 
         
-        const kundunTime = getNextKundun();
-        allData.push({
-            server: "ALL", boss: "Kundun", killer: "", 
-            earliest_spawn: kundunTime, latest_spawn: kundunTime, is_fixed: true
-        });
-
-        const medusaTime = getNextMedusa();
-        allData.push({
-            server: "ALL", boss: "Medusa", killer: "", 
-            earliest_spawn: medusaTime, latest_spawn: medusaTime, is_fixed: true
-        });
-
         allData.forEach(item => {
           uniqueServers.add(item.server);
           uniqueBosses.add(item.boss);
@@ -302,7 +212,6 @@ function updateTimers() {
     const timeToMax = timer.latestSpawnTime - now;
 
     if (timeToMin > 0) {
-      // --- DEAD ---
       timerEl.textContent = formatTimeRemaining(timeToMin);
       timerEl.style.color = "#fafafa";
       statusEl.className = "status-pill dead";
@@ -316,7 +225,6 @@ function updateTimers() {
       }
 
     } else if (timeToMax > 0) {
-      // --- WINDOW OPEN ---
       timerEl.textContent = "MAY SPAWN";
       timerEl.style.color = "#f59e0b"; 
       statusEl.className = "status-pill window";
@@ -330,7 +238,6 @@ function updateTimers() {
       }
 
     } else {
-      // --- ALIVE ---
       timerEl.textContent = "GO HUNT";
       timerEl.style.color = "#10b981"; 
       statusEl.className = "status-pill alive";
