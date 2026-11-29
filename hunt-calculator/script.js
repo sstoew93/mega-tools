@@ -7,10 +7,10 @@ function loginWithDiscord() {
 
 window.addEventListener('load', () => {
     if (window.location.hash === '#discord_success') {
-        sessionStorage.setItem('isLoggedIn', 'true');
+        localStorage.setItem('isLoggedIn', 'true');
         window.history.replaceState(null, null, window.location.pathname);
         unlockApp();
-    } else if (sessionStorage.getItem('isLoggedIn') === 'true') {
+    } else if (localStorage.getItem('isLoggedIn') === 'true') { 
         unlockApp();
     }
 });
