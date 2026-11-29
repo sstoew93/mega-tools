@@ -11,6 +11,10 @@ body {
     cursor: url('../images/cursor.cur'), auto; 
 }
 
+h1 {
+    margin: 0 auto;
+}
+
 a, button, input, select { cursor: url('../images/cursor2.cur'), pointer !important; }
 
 .profile-container {
