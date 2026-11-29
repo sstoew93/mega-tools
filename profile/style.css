@@ -31,7 +31,7 @@ a, button, input, select { cursor: url('../images/cursor2.cur'), pointer !import
 }
 
 .user-info { display: flex; align-items: center; gap: 20px; }
-.avatar { width: 80px; height: 80px; border-radius: 50%; border: 3px solid #5865F2; background: #27272a; object-fit: cover; }
+.avatar { width: 80px; height: 80px; border-radius: 50%; background: #27272a; object-fit: cover; }
 .user-info h2 { margin: 0 0 5px 0; font-size: 24px; color: #fff; }
 .user-id { margin: 0; color: #a1a1aa; font-size: 13px; font-family: monospace; }
 
