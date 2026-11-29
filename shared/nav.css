@@ -61,8 +61,8 @@
 }
 
 .nav-avatar {
-    width: 40px;
-    height: 40px;
+    width: 35px;
+    height: 35px;
     border-radius: 50%;
     border: 2px solid #27272a;
     transition: border-color 0.2s, transform 0.2s;
@@ -70,8 +70,8 @@
 }
 
 .user-profile:hover .nav-avatar {
-    border-color: #5865F2;
-    transform: scale(1.05);
+    border-color: #27272a;
+    transform: scale(1.25);
 }
 
 .profile-dropdown {
