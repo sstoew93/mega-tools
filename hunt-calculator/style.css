@@ -3,16 +3,12 @@ body {
     background-color: #09090b; 
     background-image: radial-gradient(circle at 50% 0%, #1c1c22 0%, #09090b 60%);
     background-repeat: no-repeat;
-    background-attachment: fixed; /* <--- THIS LOCKS THE GRADIENT TO THE SCREEN */
+    background-attachment: fixed;
     color: #fafafa; 
     margin: 0;
     padding: 0;
     min-height: 100vh;
     cursor: url('../images/cursor.cur'), auto; 
-}
-
-label {
-    cursor: url('../images/cursor.cur'), pointer !important;
 }
 
 a, button, input, select {
@@ -22,7 +18,7 @@ a, button, input, select {
 main {
     max-width: 1100px;
     margin: 0 auto;
-    padding: 40px 20px 20px; /* Adjusted to leave room for footer */
+    padding: 40px 20px 20px;
 }
 
 .page-title { text-align: center; margin-bottom: 40px; }
@@ -35,9 +31,9 @@ main {
 .card { background: #18181b; border: 1px solid #27272a; border-radius: 16px; padding: 24px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.5); }
 .card-nivel { flex: 2; min-width: 400px; }
 .card-quest { flex: 1; min-width: 300px; }
-.card h2 { font-size: 16px; font-weight: 600; margin: 0 0 20px; color: #fff; }
+.card h2 { font-size: 16px; font-weight: 600; margin: 0; color: #fff; }
 
-/* --- ATTRIBUTE HEADER ROW --- */
+/* --- NEW ATTRIBUTE HEADER ROW --- */
 .attr-header-row {
     display: flex;
     justify-content: space-between;
@@ -45,10 +41,6 @@ main {
     margin-bottom: 20px;
     gap: 15px;
     flex-wrap: wrap;
-}
-
-.attr-header-row h2 {
-    margin: 0; /* Remove margin since the wrapper handles it */
 }
 
 /* --- FORMS & INPUTS --- */
@@ -93,7 +85,6 @@ main {
 .atributo-item .valor.capped { color: #ef4444; }
 .atributo-item .optimal { font-size: 11px; color: #71717a; min-width: 120px; text-align: right; }
 
-/* --- TOTAL DISPLAY --- */
 /* --- TOTAL DISPLAY (Header Badge) --- */
 #total-display {
     font-weight: 600;
@@ -106,17 +97,8 @@ main {
     white-space: nowrap;
 }
 
-#total-display.ok {
-    background: rgba(16, 185, 129, 0.1);
-    color: #10b981;
-    border: 1px solid rgba(16, 185, 129, 0.3);
-}
-
-#total-display.nok {
-    background: rgba(239, 68, 68, 0.1);
-    color: #ef4444;
-    border: 1px solid rgba(239, 68, 68, 0.3);
-}
+#total-display.ok { background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.3); }
+#total-display.nok { background: rgba(239, 68, 68, 0.1); color: #ef4444; border: 1px solid rgba(239, 68, 68, 0.3); }
 
 /* --- QUEST OPTIONS --- */
 .quest-options { display: flex; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
@@ -125,22 +107,17 @@ main {
 
 hr.divider { border: none; border-top: 1px solid #27272a; margin: 24px 0; }
 
-/* --- FOOTER --- */
-.app-footer { text-align: center; padding: 40px 20px 20px 20px; color: #71717a; font-size: 13px; margin-top: 20px; border-top: 1px solid #27272a; letter-spacing: 1px; }
-
 /* --- LOGIN SCREEN --- */
 #login-screen { display: flex; flex-direction: column; align-items: center; justify-content: center; height: 80vh; text-align: center; }
 #login-screen h1 { font-family: 'Orbitron', sans-serif; font-size: 2rem; margin-bottom: 10px; font-weight: 900; color: #fff; letter-spacing: 2px;}
-#login-screen input { padding: 12px; font-size: 16px; border-radius: 8px; border: 1px solid #27272a; background: #18181b; color: #fff; margin-bottom: 15px; width: 300px; text-align: center; outline: none; transition: all 0.2s; }
-#login-screen input:focus { border-color: #52525b; box-shadow: 0 0 0 3px rgba(255,255,255,0.05); }
-#login-screen button { padding: 12px 24px; font-size: 16px; font-weight: 600; border-radius: 8px; border: none; background: #fafafa; color: #09090b; cursor: pointer; transition: background 0.2s, transform 0.1s; }
-#login-screen button:hover { background: #e4e4e7; transform: scale(1.02); }
 #error-msg { color: #ef4444; margin-top: 15px; display: none; font-size: 14px; font-weight: 500; }
 #app-content { display: none; }
 
+.app-footer { text-align: center; padding: 40px 20px 20px 20px; color: #71717a; font-size: 13px; margin-top: 20px; border-top: 1px solid #27272a; letter-spacing: 1px; }
+
 /* Mobile Adjustments */
 @media (max-width: 768px) {
-    .card-nivel, .card-quest { min-width: 90%; }
+    .card-nivel, .card-quest { min-width: 100%; }
     .atributo-item { flex-wrap: wrap; }
     .atributo-item .optimal { width: 100%; text-align: left; margin-top: 8px; }
 }
