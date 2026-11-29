@@ -1,30 +1,26 @@
-// --- PASSWORD LOGIC ---
-const SECRET_PASSWORD = "alohomora"; 
+// --- DISCORD AUTH LOGIC ---
+const WORKER_URL = 'https://mega-tools-auth.contact-cheapones.workers.dev/login';
 
-function checkPassword() {
-    const input = document.getElementById('password-input').value;
-    const errorMsg = document.getElementById('error-msg');
-
-    if (input === SECRET_PASSWORD) {
-        document.getElementById('login-screen').style.display = 'none';
-        document.getElementById('app-content').style.display = 'block';
-        sessionStorage.setItem('isLoggedIn', 'true');
-        initBot();
-    } else {
-        errorMsg.style.display = 'block';
-        document.getElementById('password-input').value = ''; 
-    }
+function loginWithDiscord() {
+    window.location.href = WORKER_URL;
 }
 
-document.getElementById('password-input').addEventListener('keypress', function (e) {
-    if (e.key === 'Enter') checkPassword();
+window.addEventListener('load', () => {
+    if (window.location.hash === '#discord_success') {
+        sessionStorage.setItem('isLoggedIn', 'true');
+        window.history.replaceState(null, null, window.location.pathname);
+        unlockApp();
+    } else if (sessionStorage.getItem('isLoggedIn') === 'true') {
+        unlockApp();
+    }
 });
 
-if (sessionStorage.getItem('isLoggedIn') === 'true') {
+function unlockApp() {
     document.getElementById('login-screen').style.display = 'none';
     document.getElementById('app-content').style.display = 'block';
     initBot();
 }
+// ---------------------------
 
 // --- TWITCH BOT LOGIC ---
 function initBot() {
