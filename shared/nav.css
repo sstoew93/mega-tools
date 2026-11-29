@@ -56,7 +56,7 @@
     position: relative;
     display: flex;
     align-items: center;
-    cursor: pointer;
+    cursor: url('images/cursor.cur'), auto; 
     padding: 5px;
 }
 
@@ -72,6 +72,7 @@
 .user-profile:hover .nav-avatar {
     border-color: #27272a;
     transform: scale(1.25);
+    cursor: url('images/cursor.cur'), auto; 
 }
 
 .profile-dropdown {
