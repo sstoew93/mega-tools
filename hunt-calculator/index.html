@@ -18,7 +18,7 @@
     <div id="login-screen">
         <h1>🔒 RESTRICTED ACCESS</h1>
         <p style="color: #a1a1aa; font-size: 15px; margin-bottom: 20px;">Please log in with Discord to continue.</p>
-        <button onclick="loginWithDiscord()" style="background: #5865F2; color: white; padding: 12px 24px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px;">
+        <button onclick="loginWithDiscord()" style="background: #5865F2; color: white; padding: 12px 24px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px; transition: background 0.2s;">
             Login with Discord
         </button>
     </div>
@@ -32,6 +32,7 @@
             </div>
 
             <div class="layout">
+                <!-- LEFT CARD: LEVEL & ATTRIBUTES -->
                 <div class="card card-nivel">
                     <div class="form-row">
                         <label>Character Level</label>
@@ -40,14 +41,18 @@
                     
                     <hr class="divider">
                     
-                    <h2>Attribute Distribution (%)</h2>
-                    <div id="atributos-grid"></div>
-                    
-                    <div id="total-display" class="nok">
-                        Total Percentage: <span id="total-valor">0</span>%
+                    <!-- NEW HEADER ROW WITH TOTAL ON RIGHT -->
+                    <div class="attr-header-row">
+                        <h2>Attribute Distribution (%)</h2>
+                        <div id="total-display" class="nok">
+                            Total: <span id="total-valor">0</span>%
+                        </div>
                     </div>
+
+                    <div id="atributos-grid"></div>
                 </div>
 
+                <!-- RIGHT CARD: QUESTS -->
                 <div class="card card-quest">
                     <h2>Quest Item Values</h2>
                     <div class="quest-options">
