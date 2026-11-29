@@ -1,34 +1,26 @@
-// --- PASSWORD LOGIC ---
-const SECRET_PASSWORD = "alohomora"; // Must match the Boss Timer password
+// --- DISCORD AUTH LOGIC ---
+const WORKER_URL = 'https://mega-tools-auth.contact-cheapones.workers.dev/login';
 
-function checkPassword() {
-    const input = document.getElementById('password-input').value;
-    const errorMsg = document.getElementById('error-msg');
-
-    if (input === SECRET_PASSWORD) {
-        document.getElementById('login-screen').style.display = 'none';
-        document.getElementById('app-content').style.display = 'block';
-        sessionStorage.setItem('isLoggedIn', 'true');
-        initializeCalculator();
-    } else {
-        errorMsg.style.display = 'block';
-        document.getElementById('password-input').value = ''; 
-    }
+function loginWithDiscord() {
+    window.location.href = WORKER_URL;
 }
 
-// Allow pressing "Enter" to submit password
-document.getElementById('password-input').addEventListener('keypress', function (e) {
-    if (e.key === 'Enter') checkPassword();
-});
-
-// Check if already logged in from the Boss Timer
-document.addEventListener("DOMContentLoaded", () => {
-    if (sessionStorage.getItem('isLoggedIn') === 'true') {
-        document.getElementById('login-screen').style.display = 'none';
-        document.getElementById('app-content').style.display = 'block';
-        initializeCalculator();
+window.addEventListener('load', () => {
+    if (window.location.hash === '#discord_success') {
+        sessionStorage.setItem('isLoggedIn', 'true');
+        window.history.replaceState(null, null, window.location.pathname);
+        unlockApp();
+    } else if (sessionStorage.getItem('isLoggedIn') === 'true') {
+        unlockApp();
     }
 });
+
+function unlockApp() {
+    document.getElementById('login-screen').style.display = 'none';
+    document.getElementById('app-content').style.display = 'block';
+    initializeCalculator();
+}
+// ---------------------------
 
 // --- CALCULATOR LOGIC ---
 const FULL_LABEL = "Full:";
