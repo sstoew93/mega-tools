@@ -17,10 +17,10 @@
     <!-- LOGIN SCREEN -->
     <div id="login-screen">
         <h1>🔒 RESTRICTED ACCESS</h1>
-        <p style="color: #a1a1aa; font-size: 15px; margin-bottom: 20px;">Please enter the password to view the Card Tracker.</p>
-        <input type="password" id="password-input" placeholder="Enter password...">
-        <button onclick="checkPassword()">Unlock</button>
-        <div id="error-msg">Incorrect password. Try again.</div>
+        <p style="color: #a1a1aa; font-size: 15px; margin-bottom: 20px;">Please log in with Discord to continue.</p>
+        <button onclick="loginWithDiscord()" style="background: #5865F2; color: white; padding: 12px 24px; border: none; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 16px;">
+            Login with Discord
+        </button>
     </div>
 
     <!-- MAIN APP CONTENT -->
@@ -41,7 +41,6 @@
             </div>
 
             <div class="panel">
-                <!-- STANDARD CARDS SECTION -->
                 <div class="board-section" style="margin-bottom: 20px;">
                     <div class="section-title">Standard Cards</div>
                     <div class="numbers-grid" id="standardBoard">
@@ -49,18 +48,16 @@
                     </div>
                 </div>
 
-                <!-- PINK CARDS (Collapsible) -->
                 <div class="collapsible collapsed" id="pinkSection" style="margin-bottom: 20px;">
                     <div class="card-row" id="pinkBoard" style="justify-content: center;"></div>
                 </div>
 
-                <!-- SPECIAL ACTION CARDS (Collapsible) -->
                 <div class="collapsible collapsed" id="specialSection" style="margin-bottom: 30px;">
                     <div class="section-title">Special Cards</div>
                     <div class="special-actions">
                         <div class="action-card" onclick="this.classList.toggle('used')">
                             <div class="action-icon">x2</div>
-                            <div class="action-text">Doubles the score for combination</div>
+                            <div class="action-text">Doubles the score</div>
                         </div>
                         <div class="action-card" onclick="this.classList.toggle('used')">
                             <div class="action-icon">⇄</div>
@@ -69,11 +66,10 @@
                     </div>
                 </div>
 
-                <button class="reset-btn" id="resetBtn">(X) RESET CARDS</button>
+                <button class="reset-btn" id="resetBtn">Reset Cards</button>
             </div>
         </main>
 
-        <!-- FOOTER -->
         <footer class="app-footer">
             <p>© 2026 MEGAMU Tools • by sstoew93</p>
         </footer>
