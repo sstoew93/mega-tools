@@ -1,5 +1,5 @@
 // --- DISCORD AUTH LOGIC ---
-const WORKER_URL = 'https://YOUR_WORKER_NAME.YOUR_SUBDOMAIN.workers.dev/login';
+const WORKER_URL = 'https://mega-tools-auth.contact-cheapones.workers.dev/login';
 
 function loginWithDiscord() {
     window.location.href = WORKER_URL;
