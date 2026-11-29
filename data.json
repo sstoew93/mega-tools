@@ -24,42 +24,6 @@
     "raw_date": "2026-11-28 10:22:03"
   },
   {
-    "server": "Sv8",
-    "boss": "Selupan",
-    "last_kill": "2026-11-28T15:22:48+02:00",
-    "killer": "Scaffolder",
-    "earliest_spawn": "2026-11-30T01:22:48+02:00",
-    "latest_spawn": "2026-11-30T01:22:48+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:22:48"
-  },
-  {
-    "server": "Sv17",
-    "boss": "Selupan",
-    "last_kill": "2026-11-28T15:23:08+02:00",
-    "killer": "Rox3D",
-    "earliest_spawn": "2026-11-30T01:23:08+02:00",
-    "latest_spawn": "2026-11-30T01:23:08+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:23:08"
-  },
-  {
-    "server": "Sv7",
-    "boss": "Selupan",
-    "last_kill": "2026-11-28T15:23:31+02:00",
-    "killer": "ShuraSL",
-    "earliest_spawn": "2026-11-30T01:23:31+02:00",
-    "latest_spawn": "2026-11-30T01:23:31+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:23:31"
-  },
-  {
     "server": "Sv6",
     "boss": "Selupan",
     "last_kill": "2026-11-28T15:23:45+02:00",
@@ -406,6 +370,42 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-11-29 20:28:36"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Selupan",
+    "last_kill": "2026-11-30T01:29:22+02:00",
+    "killer": "Kryp",
+    "earliest_spawn": "2026-12-01T11:29:22+02:00",
+    "latest_spawn": "2026-12-01T11:29:22+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-11-29 20:29:22"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Selupan",
+    "last_kill": "2026-11-30T01:29:37+02:00",
+    "killer": "x22kx",
+    "earliest_spawn": "2026-12-01T11:29:37+02:00",
+    "latest_spawn": "2026-12-01T11:29:37+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-11-29 20:29:37"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Selupan",
+    "last_kill": "2026-11-30T01:30:37+02:00",
+    "killer": "x22kx",
+    "earliest_spawn": "2026-12-01T11:30:37+02:00",
+    "latest_spawn": "2026-12-01T11:30:37+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-11-29 20:30:37"
   },
   {
     "server": "Sv3",
