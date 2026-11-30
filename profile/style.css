@@ -130,11 +130,11 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     border: 1px solid #27272a;
     border-radius: 12px;
     padding: 15px;
-    cursor: pointer;
+    cursor: url('../images/cursor.cur'), auto;
     transition: 0.2s;
 }
 
-.character-card:hover { border-color: #52525b; }
+.character-card:hover { border-color: #52525b; cursor: url('../images/cursor.cur'), auto; }
 
 .char-header {
     display: flex;
@@ -162,6 +162,7 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     margin-top: 15px;
     border-top: 1px solid #27272a;
     padding-top: 15px;
+    cursor: url('../images/cursor.cur'), auto;
 }
 
 .char-stat-row {
