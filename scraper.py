@@ -108,11 +108,11 @@ if __name__ == "__main__":
     if data:
         try:
             headers = {
-                'Authorization': 'Bearer YOUR_WEBHOOK_SECRET_HERE', # Replace with your secret
+                'Authorization': 'Bearer PUBZ_XRwL3SYA24GGmNBThJSPamCfEym', # Replace with your secret
                 'Content-Type': 'application/json'
             }
             # Send the fresh kills to the Worker
-            webhook_url = 'https://YOUR_WORKER_URL.workers.dev/api/kill'
+            webhook_url = 'https://mega-tools-auth.contact-cheapones.workers.dev/api/kill'
             requests.post(webhook_url, headers=headers, json=data)
             print("Sent kills to Cloudflare.")
         except Exception as e:
