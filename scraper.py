@@ -100,20 +100,29 @@ def scrape():
 if __name__ == "__main__":
     data = scrape()
     
-    # Save the data.json for the website
+    # 1. Save the data.json for the website
     with open('data.json', 'w') as f: 
         json.dump(data, f, indent=2)
         
-    # Send kills to Cloudflare KV for automatic tracking
+    # 2. Send kills to Cloudflare KV for automatic tracking
     if data:
         try:
+            # REPLACE WITH YOUR WORKER URL AND WEBHOOK SECRET
+            webhook_url = 'https://mega-tools-auth.contact-cheapones.workers.dev/api/kill'
+            secret = 'PUBZ_XRwL3SYA24GGmNBThJSPamCfEym' 
+            
             headers = {
-                'Authorization': 'Bearer PUBZ_XRwL3SYA24GGmNBThJSPamCfEym', # Replace with your secret
+                'Authorization': f'Bearer {secret}',
                 'Content-Type': 'application/json'
             }
+            
             # Send the fresh kills to the Worker
-            webhook_url = 'https://mega-tools-auth.contact-cheapones.workers.dev/api/kill'
-            requests.post(webhook_url, headers=headers, json=data)
-            print("Sent kills to Cloudflare.")
+            response = requests.post(webhook_url, headers=headers, json=data)
+            
+            if response.status_code == 200:
+                print("Successfully sent kills to Cloudflare.")
+            else:
+                print(f"Cloudflare returned status: {response.status_code}")
+                
         except Exception as e:
-            print("Failed to send webhook:", e)
+            print(f"Failed to send webhook: {e}")
