@@ -12,18 +12,6 @@
     "raw_date": "2026-11-28 10:25:07"
   },
   {
-    "server": "Sv8",
-    "boss": "Nightmare",
-    "last_kill": "2026-11-28T16:12:08+02:00",
-    "killer": "Eber4ever",
-    "earliest_spawn": "2026-11-30T09:07:08+02:00",
-    "latest_spawn": "2026-11-30T09:07:08+02:00",
-    "min_hours": 40.9,
-    "max_hours": 40.9,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 11:12:08"
-  },
-  {
     "server": "Sv14",
     "boss": "Nightmare",
     "last_kill": "2026-11-28T16:20:13+02:00",
@@ -430,6 +418,18 @@
     "max_hours": 40.9,
     "is_fixed": true,
     "raw_date": "2026-11-30 04:25:08"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Nightmare",
+    "last_kill": "2026-11-30T09:36:15+02:00",
+    "killer": "MusaPy",
+    "earliest_spawn": "2026-12-02T02:31:15+02:00",
+    "latest_spawn": "2026-12-02T02:31:15+02:00",
+    "min_hours": 40.9,
+    "max_hours": 40.9,
+    "is_fixed": true,
+    "raw_date": "2026-11-30 04:36:15"
   },
   {
     "server": "Sv17",
