@@ -135,16 +135,12 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     cursor: url('../images/cursor.cur'), auto; 
 }
 
-.character-card {
-        cursor: url(../images/cursor.cur), auto;
-}
-
 . {
     background: #09090b;
     border: 1px solid #27272a;
     border-radius: 12px;
     padding: 15px;
-    cursor: pointer;
+    cursor: url('../images/cursor.cur'), auto; 
     transition: 0.2s;
 }
 
