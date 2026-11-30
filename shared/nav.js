@@ -54,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
             <div class="user-profile">
                 <img src="${avatarUrl}" alt="Profile" class="nav-avatar" title="${username}" onerror="this.src='https://cdn.discordapp.com/embed/avatars/0.png';">
                 <div class="profile-dropdown">
-                    <a href="/mega-tools/profile/" class="${isProfile ? 'active' : ''}">👤 My Profile</a>
+                    <a href="/mega-tools/profile/" class="${isProfile ? 'active' : ''}">👤 Dashboard</a>
                     <a href="#" onclick="logoutUser(); return false;" class="logout-link">🚪 Logout</a>
                 </div>
             </div>
