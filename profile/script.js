@@ -97,24 +97,32 @@ function renderCharacters() {
     userCharacters.forEach((char, index) => {
         const card = document.createElement('div');
         card.className = 'character-card';
+        
+        // Toggle expanded state when clicking anywhere on the card
         card.onclick = (e) => {
-            // Don't expand if clicking the delete button
-            if (e.target.closest('.delete-char-btn')) return;
+            // Don't toggle if clicking the delete button
+            if (e.target.closest('.btn-remove-char')) return;
             card.classList.toggle('expanded');
         };
 
         card.innerHTML = `
             <div class="char-header">
                 <span class="char-name">${char.name}</span>
-                <button class="delete-char-btn" onclick="deleteCharacter(${index})">✖</button>
+                <span class="dropdown-arrow">▼</span>
             </div>
-            <div class="char-details" id="details-${index}">
-                <div class="char-stat-row"><span>Loading API data...</span></div>
+            <div class="char-details">
+                <!-- This inner div holds the API data -->
+                <div id="details-${index}">
+                    <div class="char-stat-row"><span>Loading API data...</span></div>
+                </div>
+                
+                <!-- The remove button is now inside the details section -->
+                <button class="btn-remove-char" onclick="deleteCharacter(${index})">(X) Remove Character</button>
             </div>
         `;
         list.appendChild(card);
 
-        // Fetch external API data
+        // Fetch external API data and populate the inner div
         fetchCharacterAPI(char.name, `details-${index}`, char.bosses);
     });
 }
