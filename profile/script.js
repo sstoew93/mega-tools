@@ -45,106 +45,37 @@ async function loadProfileData() {
             // Show newest first
             const sortedRewards = data.rewards.sort((a, b) => new Date(b.date) - new Date(a.date));
             
-    sortedRewards.forEach(reward => {
-    const d = new Date(reward.date);
-    const dateStr = d.toLocaleString();
+            sortedRewards.forEach(reward => {
+                const d = new Date(reward.date);
+                const dateStr = d.toLocaleString();
+                
+                // Find which character this reward belongs to
+                let targetChar = "a character";
+                if (userCharacters.length > 0) {
+                    const matchedChar = userCharacters.find(c => reward.text.toLowerCase().includes(c.name.toLowerCase()));
+                    if (matchedChar) targetChar = matchedChar.name;
+                }
 
-    // Get Twitch username directly from Cloudflare Worker data
-    const twitchUser = reward.twitchUser || "Unknown";
-    const twitchUrl = reward.twitchUrl || null;
+                // Format the text so the character name is bold
+                let formattedText = reward.text;
+                if (targetChar !== "a character") {
+                    const regex = new RegExp(targetChar, 'gi');
+                    formattedText = formattedText.replace(regex, `<strong style="color: #fff;">${targetChar}</strong>`);
+                }
 
-    const rawText = String(reward.text || "");
-
-    // Remove the sender from the beginning of the original text
-    // because we now get the sender from reward.twitchUser.
-    let rewardText = rawText;
-
-    if (twitchUser !== "Unknown") {
-        const escapedUser = twitchUser.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-        rewardText = rewardText.replace(
-            new RegExp("^\\s*" + escapedUser + "\\s*", "i"),
-            ""
-        );
-    }
-
-    // Find the character associated with this reward
-    let targetChar = "a character";
-
-    const matchedChar = userCharacters.find(c =>
-        rawText.toLowerCase().includes(c.name.toLowerCase())
-    );
-
-    if (matchedChar) {
-        targetChar = matchedChar.name;
-    }
-
-    // Escape HTML
-    const escapeHTML = value =>
-        String(value).replace(/[&<>"']/g, char => ({
-            '&': '&amp;',
-            '<': '&lt;',
-            '>': '&gt;',
-            '"': '&quot;',
-            "'": '&#39;'
-        })[char]);
-
-    // Highlight the character name
-    let formattedText = escapeHTML(rewardText);
-
-    if (targetChar !== "a character") {
-        const escapedChar = escapeHTML(targetChar);
-        const regex = new RegExp(
-            escapedChar.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'),
-            'gi'
-        );
-
-        formattedText = formattedText.replace(
-            regex,
-            `<strong style="color: #fff;">${escapedChar}</strong>`
-        );
-    }
-
-    const twitchNameHTML = twitchUrl
-        ? `<a href="${escapeHTML(twitchUrl)}" target="_blank" rel="noopener noreferrer"
-             style="color: #a970ff; text-decoration: none; font-weight: 600;">
-             ${escapeHTML(twitchUser)}
-           </a>`
-        : `<strong style="color: #a970ff;">${escapeHTML(twitchUser)}</strong>`;
-
-    // Build the Twitch-themed card
-    rewardsList.innerHTML += `
-        <div class="reward-item">
-            <div class="twitch-icon">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="#9146FF">
-                    <path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/>
-                </svg>
-            </div>
-
-            <div class="reward-details">
-                <div class="reward-title">
-                    ${twitchNameHTML} — ${formattedText}
-                </div>
-                <div class="reward-date">${dateStr}</div>
-            </div>
-        </div>
-    `;
-});
-
-    // Build the Twitch-themed card
-    rewardsList.innerHTML += `
-        <div class="reward-item">
-            <div class="twitch-icon">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="#9146FF">
-                    <path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/>
-                </svg>
-            </div>
-            <div class="reward-details">
-                <div class="reward-title">${formattedText}</div>
-                <div class="reward-date">${dateStr}</div>
-            </div>
-        </div>
-    `;
-});
+                // Build the Twitch-themed card
+                rewardsList.innerHTML += `
+                    <div class="reward-item">
+                        <div class="twitch-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#9146FF"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
+                        </div>
+                        <div class="reward-details">
+                            <div class="reward-title">${formattedText}</div>
+                            <div class="reward-date">${dateStr}</div>
+                        </div>
+                    </div>
+                `;
+            });
         } else {
             rewardsList.innerHTML = '<p style="color: #a1a1aa; font-size: 14px;">No rewards tracked yet.</p>';
         }
