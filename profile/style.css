@@ -187,6 +187,43 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     padding: 5px;
 }
 
+/* --- DROPDOWN ARROW --- */
+.dropdown-arrow {
+    color: #a1a1aa;
+    font-size: 12px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* Rotate the arrow and turn it white when expanded */
+.character-card.expanded .dropdown-arrow {
+    transform: rotate(180deg);
+    color: #fff;
+}
+
+/* --- REMOVE CHARACTER BUTTON (Inside Details) --- */
+.btn-remove-char {
+    background: rgba(239, 68, 68, 0.1);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-family: 'Inter', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: all 0.2s ease;
+    display: inline-block;
+}
+
+.btn-remove-char:hover {
+    background: rgba(239, 68, 68, 0.2);
+    box-shadow: 0 0 10px rgba(239, 68, 68, 0.2);
+    cursor: url('../images/cursor2.cur'), auto;
+}
+
+/* Optional: Remove the old .delete-char-btn styles if you want to clean up */
+
 @media (max-width: 500px) {
     .stats-grid { grid-template-columns: 1fr; }
     .user-info { flex-direction: column; text-align: center; }
