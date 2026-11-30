@@ -1,5 +1,6 @@
-const WORKER_API = 'https://mega-tools-auth.contact-cheapones.workers.dev/api/user'; // Replace with your Worker URL
+const WORKER_API = 'https://mega-tools-auth.contact-cheapones.workers.dev/api/user'; 
 let currentUserId = null;
+let userCharacters = [];
 
 if (localStorage.getItem('isLoggedIn') !== 'true') window.location.href = '../';
 
@@ -18,36 +19,141 @@ if (user) {
     }
 }
 
-// Load Data from Cloudflare KV
-async function loadCloudStats() {
+// --- LOAD DATA FROM CLOUDFLARE KV ---
+async function loadProfileData() {
     try {
         const res = await fetch(`${WORKER_API}?userId=${currentUserId}`);
         const data = await res.json();
         
-        if (data.ign) document.getElementById('ign-input').value = data.ign;
+        userCharacters = data.characters || [];
+        renderCharacters();
         
-        const stats = data.stats || { bosses: 0 };
-        document.getElementById('stat-bosses').textContent = stats.bosses;
-        
-        // Keep Twitch Stats local, or move them to the API if you prefer
+        // Load global stats (from local storage or KV)
         const localStats = JSON.parse(localStorage.getItem('mega_stats')) || { triggers: 0, spam: 0 };
         document.getElementById('stat-triggers').textContent = localStats.triggers;
         document.getElementById('stat-spam').textContent = localStats.spam;
 
-    } catch (e) { console.error("Error loading stats", e); }
+        // Total boss kills sum
+        const totalKills = userCharacters.reduce((sum, char) => sum + (char.bosses || 0), 0);
+        document.getElementById('stat-bosses').textContent = totalKills;
+
+    } catch (e) { console.error("Error loading profile", e); }
 }
 
-// Save IGN to Cloudflare KV
-async function saveIGN() {
-    const ign = document.getElementById('ign-input').value.trim();
+// --- UI LOGIC FOR ADDING CHARACTERS ---
+function toggleAddChar() {
+    const container = document.getElementById('add-char-container');
+    container.classList.toggle('collapsed');
+    if (!container.classList.contains('collapsed')) {
+        document.getElementById('new-char-name').focus();
+    }
+}
+
+async function saveCharacter() {
+    const name = document.getElementById('new-char-name').value.trim();
+    if (!name) return;
+
+    // Check duplicates
+    if (userCharacters.find(c => c.name.toLowerCase() === name.toLowerCase())) {
+        alert("Character already added.");
+        return;
+    }
+
+    userCharacters.push({ name: name, bosses: 0 });
+    await syncCharactersToKV();
+    
+    document.getElementById('new-char-name').value = '';
+    toggleAddChar();
+    renderCharacters();
+}
+
+async function deleteCharacter(index) {
+    if (!confirm(`Remove ${userCharacters[index].name}?`)) return;
+    userCharacters.splice(index, 1);
+    await syncCharactersToKV();
+    renderCharacters();
+}
+
+async function syncCharactersToKV() {
     try {
         await fetch(WORKER_API, {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ userId: currentUserId, data: { ign: ign } })
+            body: JSON.stringify({ userId: currentUserId, data: { characters: userCharacters } })
         });
-        alert("Character name saved! The scraper will now track your kills automatically.");
     } catch (e) { alert("Error saving to database."); }
 }
 
-loadCloudStats();
+// --- RENDER CHARACTERS ---
+function renderCharacters() {
+    const list = document.getElementById('characters-list');
+    list.innerHTML = '';
+
+    if (userCharacters.length === 0) {
+        list.innerHTML = '<p style="color: #a1a1aa; font-size: 14px;">No characters added yet.</p>';
+        return;
+    }
+
+    userCharacters.forEach((char, index) => {
+        const card = document.createElement('div');
+        card.className = 'character-card';
+        card.onclick = (e) => {
+            // Don't expand if clicking the delete button
+            if (e.target.closest('.delete-char-btn')) return;
+            card.classList.toggle('expanded');
+        };
+
+        card.innerHTML = `
+            <div class="char-header">
+                <span class="char-name">${char.name}</span>
+                <button class="delete-char-btn" onclick="deleteCharacter(${index})">✖</button>
+            </div>
+            <div class="char-details" id="details-${index}">
+                <div class="char-stat-row"><span>Loading API data...</span></div>
+            </div>
+        `;
+        list.appendChild(card);
+
+        // Fetch external API data
+        fetchCharacterAPI(char.name, `details-${index}`, char.bosses);
+    });
+}
+
+// --- FETCH EXTERNAL API ---
+async function fetchCharacterAPI(charName, containerId, kills) {
+    const container = document.getElementById(containerId);
+    try {
+        const res = await fetch(`https://megamu.net/getdata.php?char=${charName}`);
+        const text = await res.text(); // Returns e.g., "[MrMyzor] 400(200rr), HuntLevel: 95"
+        
+        // Regex to parse: [Name] Level(Resets), HuntLevel: Hunt
+        const match = text.match(/\[(.*?)\]\s*(\d+)\((\d+)rr\),\s*HuntLevel:\s*(\d+)/);
+        
+        if (match) {
+            const level = match[2];
+            const resets = match[3];
+            const huntLevel = match[4];
+
+            container.innerHTML = `
+                <div class="char-stat-row"><span>Level:</span> <span>${level}</span></div>
+                <div class="char-stat-row"><span>Resets:</span> <span>${resets}</span></div>
+                <div class="char-stat-row"><span>Hunt Level:</span> <span>${huntLevel}</span></div>
+                <div class="char-stat-row"><span>Boss Kills Tracked:</span> <span>${kills}</span></div>
+            `;
+        } else {
+            container.innerHTML = `<div class="char-stat-row"><span>Raw Data:</span> <span>${text}</span></div>`;
+        }
+    } catch (e) {
+        container.innerHTML = `<div class="char-stat-row"><span>Could not load stats.</span></div>`;
+    }
+}
+
+function resetStats() {
+    if (confirm("Reset global stats? (Character list remains)")) {
+        localStorage.setItem('mega_stats', JSON.stringify({ triggers: 0, spam: 0 }));
+        userCharacters.forEach(c => c.bosses = 0);
+        syncCharactersToKV().then(loadProfileData);
+    }
+}
+
+loadProfileData();
