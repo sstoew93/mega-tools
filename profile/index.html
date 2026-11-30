@@ -23,8 +23,8 @@
             </div>
 
             <div class="profile-layout">
-                 <!-- USER CARD -->
-                                <div class="profile-card">
+                <!-- USER CARD -->
+                <div class="profile-card">
                     <div class="user-info">
                         <img id="user-avatar" src="" alt="Avatar" class="avatar">
                         <div>
@@ -32,21 +32,33 @@
                             <p class="user-id">Discord ID: <span id="user-id"></span></p>
                         </div>
                     </div>
-                    <hr class="divider">
-                    <div class="form-row">
-                        <label>In-Game Characters Name</label>
-                        <input type="text" id="ign-input" style="width: 100%; padding: 12px; border-radius: 8px; background: #09090b; border: 1px solid #27272a; color: white;">
-                        <button onclick="saveIGN()" style="margin-top: 10px; padding: 10px 20px; background: rgba(16, 185, 129, 0.1); color: #10b981; border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 8px; font-weight: bold; cursor: pointer;">Save Character Name</button>
+                </div>
+
+                <!-- CHARACTERS CARD -->
+                <div class="profile-card">
+                    <div class="card-header-row">
+                        <h3>My Characters</h3>
+                        <button id="add-char-btn" class="btn-add" onclick="toggleAddChar()">+ Add</button>
+                    </div>
+
+                    <!-- ADD CHARACTER INPUT (Hidden by default) -->
+                    <div id="add-char-container" class="add-char-container collapsed">
+                        <input type="text" id="new-char-name" placeholder="Enter In-Game Name" class="char-input">
+                        <button onclick="saveCharacter()" class="btn-save">Save</button>
+                    </div>
+
+                    <div id="characters-list" class="characters-list">
+                        <!-- Characters will be injected here -->
                     </div>
                 </div>
 
                 <!-- STATS CARD -->
                 <div class="profile-card">
-                    <h3>Statistics</h3>
+                    <h3>Global Statistics</h3>
                     <div class="stats-grid">
                         <div class="stat-box">
                             <div class="stat-value" id="stat-bosses">0</div>
-                            <div class="stat-label">Bosses Tracked</div>
+                            <div class="stat-label">Total Bosses Tracked</div>
                         </div>
                         <div class="stat-box">
                             <div class="stat-value" id="stat-triggers">0</div>
@@ -59,7 +71,6 @@
                     </div>
                     <button class="reset-btn" onclick="resetStats()">Reset Stats</button>
                 </div>
-               
             </div>
         </main>
 
