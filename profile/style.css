@@ -11,14 +11,11 @@ body {
     cursor: url('../images/cursor.cur'), auto; 
 }
 
-h1 {
-    margin: 0 auto;
-}
-
 a, button, input, select { cursor: url('../images/cursor2.cur'), pointer !important; }
 
+/* Expanded container for dashboard */
 .profile-container {
-    max-width: 700px;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 40px 20px;
 }
@@ -27,28 +24,43 @@ a, button, input, select { cursor: url('../images/cursor2.cur'), pointer !import
 .page-title h1 { font-family: 'Orbitron', sans-serif; font-size: 2rem; font-weight: 900; margin: 0 0 10px 0; color: #fff; }
 .page-title p { color: #a1a1aa; margin: 0; }
 
-.profile-layout { display: flex; flex-direction: column; gap: 20px; }
+/* --- NEW DASHBOARD GRID --- */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr; /* 350px sidebar, rest is main content */
+    gap: 24px;
+    align-items: start;
+}
 
+.dashboard-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+/* --- CARDS --- */
 .profile-card {
     background: #18181b; border: 1px solid #27272a; border-radius: 16px;
     padding: 30px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.5);
 }
 
+/* --- USER INFO --- */
 .user-info { display: flex; align-items: center; gap: 20px; }
-.avatar { width: 80px; height: 80px; border-radius: 50%; background: #27272a; object-fit: cover; }
-.user-info h2 { margin: 0 0 5px 0; font-size: 24px; color: #fff; }
+.avatar { width: 80px; height: 80px; border-radius: 50%; border: 3px solid #5865F2; background: #27272a; object-fit: cover; }
+.user-info h2 { margin: 0 0 5px 0; font-size: 22px; color: #fff; }
 .user-id { margin: 0; color: #a1a1aa; font-size: 13px; font-family: monospace; }
 
+/* --- STATS --- */
 h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
-.stats-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; margin-bottom: 20px; }
+.stats-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 20px; }
 
 .stat-box {
     background: #09090b; border: 1px solid #27272a; border-radius: 12px;
-    padding: 20px; text-align: center;
+    padding: 15px 10px; text-align: center;
 }
 
-.stat-value { font-size: 28px; font-weight: 900; color: #10b981; font-family: 'Inter', sans-serif; margin-bottom: 5px; }
-.stat-label { font-size: 12px; color: #a1a1aa; text-transform: uppercase; letter-spacing: 1px; }
+.stat-value { font-size: 24px; font-weight: 900; color: #10b981; font-family: 'Orbitron', sans-serif; margin-bottom: 5px; }
+.stat-label { font-size: 11px; color: #a1a1aa; text-transform: uppercase; letter-spacing: 1px; }
 
 .reset-btn {
     width: 100%; padding: 12px; background: rgba(239, 68, 68, 0.1); color: #ef4444;
@@ -56,10 +68,6 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     font-family: 'Inter', sans-serif; font-size: 14px;
 }
 .reset-btn:hover { background: rgba(239, 68, 68, 0.2); }
-
-.app-footer { text-align: center; padding: 40px 20px 20px; color: #71717a; font-size: 13px; margin-top: 20px; border-top: 1px solid #27272a; }
-
-/* ... [KEEP YOUR EXISTING CSS] ... */
 
 /* --- CHARACTER MANAGEMENT --- */
 .card-header-row {
@@ -119,6 +127,7 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     cursor: pointer;
 }
 
+/* --- CHARACTER CARDS --- */
 .characters-list {
     display: flex;
     flex-direction: column;
@@ -130,11 +139,11 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     border: 1px solid #27272a;
     border-radius: 12px;
     padding: 15px;
-    cursor: url('../images/cursor.cur'), auto;
+    cursor: pointer;
     transition: 0.2s;
 }
 
-.character-card:hover { border-color: #52525b; cursor: url('../images/cursor.cur'), auto; }
+.character-card:hover { border-color: #52525b; }
 
 .char-header {
     display: flex;
@@ -148,6 +157,17 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     font-size: 16px;
 }
 
+.dropdown-arrow {
+    color: #a1a1aa;
+    font-size: 12px;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.character-card.expanded .dropdown-arrow {
+    transform: rotate(180deg);
+    color: #fff;
+}
+
 .char-details {
     max-height: 0;
     opacity: 0;
@@ -157,12 +177,11 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
 }
 
 .character-card.expanded .char-details {
-    max-height: 200px;
+    max-height: 300px;
     opacity: 1;
     margin-top: 15px;
     border-top: 1px solid #27272a;
     padding-top: 15px;
-    cursor: url('../images/cursor.cur'), auto;
 }
 
 .char-stat-row {
@@ -178,29 +197,6 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     font-weight: 600;
 }
 
-.delete-char-btn {
-    background: none;
-    border: none;
-    color: #ef4444;
-    cursor: pointer;
-    font-size: 14px;
-    padding: 5px;
-}
-
-/* --- DROPDOWN ARROW --- */
-.dropdown-arrow {
-    color: #a1a1aa;
-    font-size: 12px;
-    transition: transform 0.3s ease, color 0.3s ease;
-}
-
-/* Rotate the arrow and turn it white when expanded */
-.character-card.expanded .dropdown-arrow {
-    transform: rotate(180deg);
-    color: #fff;
-}
-
-/* --- REMOVE CHARACTER BUTTON (Inside Details) --- */
 .btn-remove-char {
     background: rgba(239, 68, 68, 0.1);
     color: #ef4444;
@@ -219,12 +215,13 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
 .btn-remove-char:hover {
     background: rgba(239, 68, 68, 0.2);
     box-shadow: 0 0 10px rgba(239, 68, 68, 0.2);
-    cursor: url('../images/cursor2.cur'), auto;
 }
 
-/* Optional: Remove the old .delete-char-btn styles if you want to clean up */
+.app-footer { text-align: center; padding: 40px 20px 20px; color: #71717a; font-size: 13px; margin-top: 20px; border-top: 1px solid #27272a; }
 
-@media (max-width: 500px) {
-    .stats-grid { grid-template-columns: 1fr; }
-    .user-info { flex-direction: column; text-align: center; }
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 850px) {
+    .dashboard-grid {
+        grid-template-columns: 1fr; /* Stacks into a single column on mobile */
+    }
 }
