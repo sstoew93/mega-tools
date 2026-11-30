@@ -37,6 +37,29 @@ async function loadProfileData() {
         const totalKills = userCharacters.reduce((sum, char) => sum + (char.bosses || 0), 0);
         document.getElementById('stat-bosses').textContent = totalKills;
 
+                // Load Rewards
+        const rewardsList = document.getElementById('rewards-list');
+        rewardsList.innerHTML = ''; // Clear previous
+        
+        if (data.rewards && data.rewards.length > 0) {
+            // Show newest first
+            const sortedRewards = data.rewards.sort((a, b) => new Date(b.date) - new Date(a.date));
+            
+            sortedRewards.forEach(reward => {
+                const d = new Date(reward.date);
+                const dateStr = d.toLocaleString();
+                
+                rewardsList.innerHTML += `
+                    <div class="char-stat-row" style="border-bottom: 1px solid #27272a; padding-bottom: 8px;">
+                        <span style="color: #10b981;">🎁 ${reward.text}</span>
+                        <span style="font-size: 12px; color: #71717a;">${dateStr}</span>
+                    </div>
+                `;
+            });
+        } else {
+            rewardsList.innerHTML = '<p style="color: #a1a1aa; font-size: 14px;">No rewards tracked yet.</p>';
+        }
+
     } catch (e) { console.error("Error loading profile", e); }
 }
 
