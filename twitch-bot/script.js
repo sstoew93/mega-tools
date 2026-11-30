@@ -1,5 +1,6 @@
-// --- DISCORD AUTH LOGIC ---
+// --- DISCORD AUTH & API CONFIG ---
 const WORKER_URL = 'https://mega-tools-auth.contact-cheapones.workers.dev/login';
+const WORKER_API = 'https://mega-tools-auth.contact-cheapones.workers.dev/api/user';
 
 function loginWithDiscord() {
     window.location.href = WORKER_URL;
@@ -11,9 +12,46 @@ window.addEventListener('load', () => {
     }
 });
 
-function unlockApp() {
+async function unlockApp() {
     document.getElementById('login-screen').style.display = 'none';
     document.getElementById('app-content').style.display = 'block';
+    
+    // --- LOAD SETTINGS FROM CLOUDFLARE KV ---
+    const user = JSON.parse(localStorage.getItem('discord_user'));
+    if (user) {
+        try {
+            const res = await fetch(`${WORKER_API}?userId=${user.id}`);
+            const dbData = await res.json();
+            
+            if (dbData.twitch_settings) {
+                const saved = dbData.twitch_settings;
+                
+                if (saved.username) document.getElementById('username').value = saved.username;
+                if (saved.trigger) document.getElementById('trigger').value = saved.trigger;
+                if (saved.channels) document.getElementById('channels').value = saved.channels;
+                if (saved.ignoredChannels) document.getElementById('ignoredChannels').value = saved.ignoredChannels;
+                if (saved.reply1) document.getElementById('reply1').value = saved.reply1;
+                
+                if (saved.msgCount) {
+                    const msgCountEl = document.getElementById('msgCount');
+                    msgCountEl.value = saved.msgCount;
+                    msgCountEl.dispatchEvent(new Event('input')); // Trigger UI update
+                }
+                
+                if (saved.reply2) document.getElementById('reply2').value = saved.reply2;
+                if (saved.delay2) document.getElementById('delay2').value = saved.delay2;
+                if (saved.reply3) document.getElementById('reply3').value = saved.reply3;
+                if (saved.delay3) document.getElementById('delay3').value = saved.delay3;
+                if (saved.cooldown) document.getElementById('cooldown').value = saved.cooldown;
+                if (saved.rateLimit) document.getElementById('rateLimit').value = saved.rateLimit;
+                
+                console.log("Settings loaded from Cloudflare KV");
+            }
+        } catch (e) {
+            console.log("Could not load settings from cloud, using default.", e);
+        }
+    }
+
     initBot();
 }
 // ---------------------------
@@ -33,7 +71,6 @@ function initBot() {
     const statusDiv = document.getElementById('status');
     const logDiv = document.getElementById('log');
 
-    // --- CLEAR LOG BUTTON LOGIC ---
     const clearLogBtn = document.getElementById('clearLogBtn');
     clearLogBtn.addEventListener('click', () => {
         logDiv.innerHTML = '[System] Log cleared.';
@@ -89,6 +126,10 @@ function initBot() {
             const initialDelay = Math.floor(Math.random() * (maxDelay - minDelay + 1)) + minDelay;
             
             log(`▶️ Sequence triggered by "${matchedTrigger}" from ${sender} in #${channel}. First message in ${initialDelay}s...`);
+            
+            // Track Stat
+            if (typeof addStat === 'function') addStat('triggers');
+            
             await sleep(initialDelay * 1000);
 
             // SEND MESSAGE 1
@@ -157,6 +198,32 @@ function initBot() {
 
         const msgCount = parseInt(msgSlider.value);
         const botUsername = document.getElementById('username').value.trim().toLowerCase();
+
+        // --- SAVE SETTINGS TO CLOUDFLARE KV ---
+        const settingsToSave = {
+            username: document.getElementById('username').value.trim(),
+            trigger: document.getElementById('trigger').value.trim(),
+            channels: document.getElementById('channels').value.trim(),
+            ignoredChannels: document.getElementById('ignoredChannels').value.trim(),
+            reply1: document.getElementById('reply1').value.trim(),
+            msgCount: msgSlider.value,
+            reply2: document.getElementById('reply2').value.trim(),
+            delay2: document.getElementById('delay2').value,
+            reply3: document.getElementById('reply3').value.trim(),
+            delay3: document.getElementById('delay3').value,
+            cooldown: document.getElementById('cooldown').value,
+            rateLimit: document.getElementById('rateLimit').value
+        };
+        
+        const user = JSON.parse(localStorage.getItem('discord_user'));
+        if (user) {
+            fetch(WORKER_API, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ userId: user.id, data: { twitch_settings: settingsToSave } })
+            }).catch(err => console.log("Could not save settings to cloud", err));
+        }
+        // ---------------------------------------
 
         // --- PARSE CHANNELS AND PREFIXES ---
         const rawChannels = document.getElementById('channels').value;
@@ -269,8 +336,6 @@ function initBot() {
         };
 
         chatSocket.onmessage = (event) => {
-            // Twitch may bundle multiple IRC messages into one WebSocket frame.
-            // Process each line independently so one ignored line doesn't skip the rest.
             const rawMessages = String(event.data).split(/\r\n/).filter(Boolean);
 
             rawMessages.forEach((rawMessage) => {
@@ -295,7 +360,6 @@ function initBot() {
                     });
                 }
 
-                // --- ORIGINAL SHARED CHAT BLOCKER (Reverted) ---
                 if (tags['source-room-id'] && tags['source-room-id'] !== tags['room-id']) {
                     return; 
                 }
@@ -339,7 +403,6 @@ function initBot() {
                         if (!commandCooldowns[channel][command] || now > commandCooldowns[channel][command]) {
                             if (!commandTracker[channel][command]) commandTracker[channel][command] = [];
                         
-                            // Original 60-second window (60000ms)
                             commandTracker[channel][command] = commandTracker[channel][command].filter(ts => now - ts < 60000);
                             commandTracker[channel][command].push(now);
                         
@@ -352,6 +415,10 @@ function initBot() {
                                     commandTracker[channel][command] = []; 
                                 
                                     log(`🚀 Echoed "${command}" in #${channel} (Spam detected)`);
+                                    
+                                    // Track Stat
+                                    if (typeof addStat === 'function') addStat('spam');
+
                                 } else {
                                     log(`⚠️ Rate limit hit. Could not echo "${command}" in #${channel}`);
                                 }
