@@ -67,6 +67,7 @@
     border: 2px solid #27272a;
     transition: border-color 0.2s, transform 0.2s;
     object-fit: cover;
+    cursor: url(../images/cursor.cur), auto;
 }
 
 .user-profile:hover .nav-avatar {
