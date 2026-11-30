@@ -219,6 +219,42 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
 
 .app-footer { text-align: center; padding: 40px 20px 20px; color: #71717a; font-size: 13px; margin-top: 20px; border-top: 1px solid #27272a; }
 
+/* --- BENTO BOX LAYOUT --- */
+.bento-layout {
+    display: grid;
+    grid-template-columns: 2fr 1fr; /* Left column is wider than right column */
+    grid-template-areas: 
+        "user stats"
+        "chars rewards";
+    gap: 24px;
+    align-items: start;
+}
+
+/* Map the classes to the grid areas */
+.bento-user { grid-area: user; }
+.bento-stats { grid-area: stats; }
+.bento-chars { grid-area: chars; }
+.bento-rewards { grid-area: rewards; }
+
+/* Make the rewards box match the height of the characters box */
+.bento-rewards {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Mobile Responsiveness for Bento */
+@media (max-width: 850px) {
+    .bento-layout {
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "user"
+            "stats"
+            "chars"
+            "rewards";
+    }
+}
+
 /* --- MOBILE RESPONSIVENESS --- */
 @media (max-width: 850px) {
     .dashboard-grid {
