@@ -37,9 +37,9 @@ async function loadProfileData() {
         const totalKills = userCharacters.reduce((sum, char) => sum + (char.bosses || 0), 0);
         document.getElementById('stat-bosses').textContent = totalKills;
 
-                // Load Rewards
+        // --- RENDER REWARDS ---
         const rewardsList = document.getElementById('rewards-list');
-        rewardsList.innerHTML = ''; // Clear previous
+        rewardsList.innerHTML = '';
         
         if (data.rewards && data.rewards.length > 0) {
             // Show newest first
@@ -49,10 +49,30 @@ async function loadProfileData() {
                 const d = new Date(reward.date);
                 const dateStr = d.toLocaleString();
                 
+                // Find which character this reward belongs to
+                let targetChar = "a character";
+                if (userCharacters.length > 0) {
+                    const matchedChar = userCharacters.find(c => reward.text.toLowerCase().includes(c.name.toLowerCase()));
+                    if (matchedChar) targetChar = matchedChar.name;
+                }
+
+                // Format the text so the character name is bold
+                let formattedText = reward.text;
+                if (targetChar !== "a character") {
+                    const regex = new RegExp(targetChar, 'gi');
+                    formattedText = formattedText.replace(regex, `<strong style="color: #fff;">${targetChar}</strong>`);
+                }
+
+                // Build the Twitch-themed card
                 rewardsList.innerHTML += `
-                    <div class="char-stat-row" style="border-bottom: 1px solid #27272a; padding-bottom: 8px;">
-                        <span style="color: #10b981;">🎁 ${reward.text}</span>
-                        <span style="font-size: 12px; color: #71717a;">${dateStr}</span>
+                    <div class="reward-item">
+                        <div class="twitch-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#9146FF"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg>
+                        </div>
+                        <div class="reward-details">
+                            <div class="reward-title">${formattedText}</div>
+                            <div class="reward-date">${dateStr}</div>
+                        </div>
                     </div>
                 `;
             });
