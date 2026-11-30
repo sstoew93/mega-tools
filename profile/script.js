@@ -120,11 +120,20 @@ function renderCharacters() {
 }
 
 // --- FETCH EXTERNAL API ---
+// --- FETCH EXTERNAL API (Via Cloudflare Proxy) ---
 async function fetchCharacterAPI(charName, containerId, kills) {
     const container = document.getElementById(containerId);
+    
+    // Create the proxy URL. (WORKER_API is your worker url ending in /api/user)
+    const proxyUrl = WORKER_API.replace('/api/user', '/api/char') + `?name=${encodeURIComponent(charName)}`;
+
     try {
-        const res = await fetch(`https://megamu.net/getdata.php?char=${charName}`);
-        const text = await res.text(); // Returns e.g., "[MrMyzor] 400(200rr), HuntLevel: 95"
+        const res = await fetch(proxyUrl);
+        const data = await res.json();
+        
+        if (data.error) throw new Error(data.error);
+
+        const text = data.text;
         
         // Regex to parse: [Name] Level(Resets), HuntLevel: Hunt
         const match = text.match(/\[(.*?)\]\s*(\d+)\((\d+)rr\),\s*HuntLevel:\s*(\d+)/);
@@ -140,11 +149,25 @@ async function fetchCharacterAPI(charName, containerId, kills) {
                 <div class="char-stat-row"><span>Hunt Level:</span> <span>${huntLevel}</span></div>
                 <div class="char-stat-row"><span>Boss Kills Tracked:</span> <span>${kills}</span></div>
             `;
+        } else if (text.toLowerCase().includes('not found') || text.trim() === '') {
+            // Character doesn't exist
+            container.innerHTML = `
+                <div class="char-stat-row"><span style="color: #ef4444;">Character not found on MEGAMU.</span></div>
+                <div class="char-stat-row"><span>Boss Kills Tracked:</span> <span>${kills}</span></div>
+            `;
         } else {
-            container.innerHTML = `<div class="char-stat-row"><span>Raw Data:</span> <span>${text}</span></div>`;
+            // Fallback if the API format changed
+            container.innerHTML = `
+                <div class="char-stat-row"><span>Raw Data:</span> <span>${text}</span></div>
+                <div class="char-stat-row"><span>Boss Kills Tracked:</span> <span>${kills}</span></div>
+            `;
         }
     } catch (e) {
-        container.innerHTML = `<div class="char-stat-row"><span>Could not load stats.</span></div>`;
+        console.error("API Error:", e);
+        container.innerHTML = `
+            <div class="char-stat-row"><span style="color: #ef4444;">Could not load stats.</span></div>
+            <div class="char-stat-row"><span>Boss Kills Tracked:</span> <span>${kills}</span></div>
+        `;
     }
 }
 
