@@ -22,69 +22,77 @@
                 <p>• Your personal stats, characters, and rewards •</p>
             </div>
 
-            <!-- NEW BENTO GRID LAYOUT -->
-            <div class="bento-layout">
+            <!-- NEW DASHBOARD GRID -->
+            <div class="dashboard-grid">
                 
-                <!-- TOP ROW: User Info (Left) & Stats (Right) -->
-                <div class="profile-card bento-user">
-                    <div class="user-info">
-                        <img id="user-avatar" src="" alt="Avatar" class="avatar">
-                        <div>
-                            <h2 id="user-name">Loading...</h2>
-                            <p class="user-id">Discord ID: <span id="user-id"></span></p>
+                <!-- LEFT COLUMN: User & Global Stats -->
+                <div class="dashboard-column left-col">
+                    
+                    <!-- USER CARD -->
+                    <div class="profile-card">
+                        <div class="user-info">
+                            <img id="user-avatar" src="" alt="Avatar" class="avatar">
+                            <div>
+                                <h2 id="user-name">Loading...</h2>
+                                <p class="user-id">Discord ID: <span id="user-id"></span></p>
+                            </div>
                         </div>
                     </div>
-                </div>
 
-                <div class="profile-card bento-stats">
-                    <div class="card-header-row" style="margin-bottom: 10px;">
+                    <!-- STATS CARD -->
+                    <div class="profile-card">
                         <h3>Global Statistics</h3>
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <div class="stat-value" id="stat-bosses">0</div>
+                                <div class="stat-label">Bosses</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-value" id="stat-triggers">0</div>
+                                <div class="stat-label">Triggers</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-value" id="stat-spam">0</div>
+                                <div class="stat-label">Spam</div>
+                            </div>
+                        </div>
+                        <button class="reset-btn" onclick="resetStats()">Reset Stats</button>
                     </div>
-                    <div class="stats-grid" style="margin-bottom: 0;">
-                        <div class="stat-box">
-                            <div class="stat-value" id="stat-bosses">0</div>
-                            <div class="stat-label">Bosses Tracked</div>
-                        </div>
-                        <div class="stat-box">
-                            <div class="stat-value" id="stat-triggers">0</div>
-                            <div class="stat-label">Twitch Triggers</div>
-                        </div>
-                        <div class="stat-box">
-                            <div class="stat-value" id="stat-spam">0</div>
-                            <div class="stat-label">Spam Echoed</div>
-                        </div>
-                    </div>
+
                 </div>
 
-                <!-- BOTTOM ROW: Characters (Left) & Rewards (Right) -->
-                <div class="profile-card bento-chars">
-                    <div class="card-header-row">
-                        <h3>My Characters</h3>
-                        <button id="add-char-btn" class="btn-add" onclick="toggleAddChar()">+ Add</button>
+                <!-- RIGHT COLUMN: Characters & Rewards -->
+                <div class="dashboard-column right-col">
+                    
+                    <!-- CHARACTERS CARD -->
+                    <div class="profile-card">
+                        <div class="card-header-row">
+                            <h3>My Characters</h3>
+                            <button id="add-char-btn" class="btn-add" onclick="toggleAddChar()">+ Add</button>
+                        </div>
+
+                        <div id="add-char-container" class="add-char-container collapsed">
+                            <input type="text" id="new-char-name" placeholder="Enter In-Game Name" class="char-input">
+                            <button onclick="saveCharacter()" class="btn-save">Save</button>
+                        </div>
+
+                        <div id="characters-list" class="characters-list">
+                            <!-- Characters will be injected here -->
+                        </div>
                     </div>
 
-                    <div id="add-char-container" class="add-char-container collapsed">
-                        <input type="text" id="new-char-name" placeholder="Enter In-Game Name" class="char-input">
-                        <button onclick="saveCharacter()" class="btn-save">Save</button>
-                    </div>
-
-                    <div id="characters-list" class="characters-list">
-                        <!-- Characters will be injected here -->
-                    </div>
-                </div>
-
-                <div class="profile-card bento-rewards">
-                    <div class="card-header-row">
+                    <!-- REWARDS CARD -->
+                    <div class="profile-card">
                         <h3>Recent Twitch Rewards</h3>
-                        <button class="reset-btn" onclick="resetStats()" style="width: auto; padding: 6px 12px; font-size: 12px;">Reset Stats</button>
+                        <div id="rewards-list" class="characters-list" style="margin-top: 15px;">
+                            <!-- Rewards will be injected here -->
+                        </div>
                     </div>
-                    <div id="rewards-list" class="characters-list">
-                        <!-- Rewards will be injected here -->
-                    </div>
+
                 </div>
 
             </div>
-            <!-- END BENTO GRID -->
+            <!-- END DASHBOARD GRID -->
 
         </main>
 
