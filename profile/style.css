@@ -46,7 +46,7 @@ a, button, input, select { cursor: url('../images/cursor2.cur'), pointer !import
 
 /* --- USER INFO --- */
 .user-info { display: flex; align-items: center; gap: 20px; }
-.avatar { width: 80px; height: 80px; border-radius: 50%; border: 3px solid #5865F2; background: #27272a; object-fit: cover; }
+.avatar { width: 80px; height: 80px; border-radius: 50%; background: #27272a; object-fit: cover; }
 .user-info h2 { margin: 0 0 5px 0; font-size: 22px; color: #fff; }
 .user-id { margin: 0; color: #a1a1aa; font-size: 13px; font-family: monospace; }
 
@@ -132,9 +132,14 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     display: flex;
     flex-direction: column;
     gap: 10px;
+    cursor: url('../images/cursor.cur'), auto; 
 }
 
 .character-card {
+        cursor: url(../images/cursor.cur), auto;
+}
+
+. {
     background: #09090b;
     border: 1px solid #27272a;
     border-radius: 12px;
@@ -143,7 +148,7 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     transition: 0.2s;
 }
 
-.character-card:hover { border-color: #52525b; }
+.:hover { border-color: #52525b; }
 
 .char-header {
     display: flex;
@@ -163,7 +168,7 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     transition: transform 0.3s ease, color 0.3s ease;
 }
 
-.character-card.expanded .dropdown-arrow {
+..expanded .dropdown-arrow {
     transform: rotate(180deg);
     color: #fff;
 }
@@ -176,7 +181,7 @@ h3 { font-size: 16px; color: #fff; margin: 0 0 15px 0; }
     margin-top: 0;
 }
 
-.character-card.expanded .char-details {
+..expanded .char-details {
     max-height: 300px;
     opacity: 1;
     margin-top: 15px;
