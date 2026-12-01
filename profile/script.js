@@ -37,63 +37,47 @@ async function loadProfileData() {
         const totalKills = userCharacters.reduce((sum, char) => sum + (char.bosses || 0), 0);
         document.getElementById('stat-bosses').textContent = totalKills;
 
+        
         // --- RENDER REWARDS ---
         const rewardsList = document.getElementById('rewards-list');
         rewardsList.innerHTML = '';
-        
+
         if (data.rewards && data.rewards.length > 0) {
-            // Show newest first
-            const sortedRewards = data.rewards.sort((a, b) => new Date(b.date) - new Date(a.date));
-            
-            sortedRewards.forEach(reward => {
-    const d = new Date(reward.date);
-    const dateStr = d.toLocaleString();
 
-    // Split reward text into parts
-    const parts = reward.text.trim().split(/\s+/);
+            data.rewards.forEach(reward => {
 
-    // Twitch username is always the first word
-    const twitchUser = parts[0];
+                // Use structured fields from the Worker.
+                const twitchUser = reward.twitchUser || '';
+                const rewardName = reward.rewardName || '';
+                const targetChar = reward.characterName || '';
 
-    // Character is the last word
-    const targetChar = parts[parts.length - 1];
+                const formattedText = `
+                    <strong style="color: #9146FF;">${twitchUser}</strong>
+                    sent
+                    <strong style="color: #10b981;">${rewardName}</strong>
+                    to character
+                    <strong style="color: #fff;">${targetChar}</strong>.
+                `;
 
-    // Reward is everything between username and additional information.
-    // Remove giveaway descriptions and dates/times.
-    const extraInfoIndex = parts.findIndex((part, index) =>
-        index > 1 && /^(sorteio|sorteo|twich|twitch|live!|V)$/i.test(part)
-    );
+                // Build the Twitch-themed card.
+                rewardsList.innerHTML += `
+                    <div class="reward-item">
+                        <div class="twitch-icon">
+                            <svg viewBox="0 0 24 24" width="20" height="20" fill="#9146FF">
+                                <path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/>
+                            </svg>
+                        </div>
+                        <div class="reward-details">
+                            <div class="reward-title">${formattedText}</div>
+                        </div>
+                    </div>
+                `;
+            });
 
-    const rewardName = parts
-        .slice(1, extraInfoIndex !== -1 ? extraInfoIndex : parts.length - 1)
-        .join(' ');
-
-    const formattedText = `
-        <strong style="color: #9146FF;">${twitchUser}</strong>
-        sent
-        <strong style="color: #10b981;">${rewardName}</strong>
-        to character
-        <strong style="color: #fff;">${targetChar}</strong>.
-    `;
-
-    // Build the Twitch-themed card
-    rewardsList.innerHTML += `
-        <div class="reward-item">
-            <div class="twitch-icon">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="#9146FF">
-                    <path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/>
-                </svg>
-            </div>
-            <div class="reward-details">
-                <div class="reward-title">${formattedText}</div>
-                <div class="reward-date">${dateStr}</div>
-            </div>
-        </div>
-    `;
-});
         } else {
             rewardsList.innerHTML = '<p style="color: #a1a1aa; font-size: 14px;">No rewards tracked yet.</p>';
         }
+
 
     } catch (e) { console.error("Error loading profile", e); }
 }
