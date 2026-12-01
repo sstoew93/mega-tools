@@ -44,7 +44,7 @@ function montarAtributos() {
       <label for="${a.id}-perc">${a.label}</label>
       <input type="number" id="${a.id}-perc" class="porcentagem" value="0" min="0" max="100">
       <span class="valor" id="${a.id}-valor">0.00</span>
-      ${a.cap !== null ? `<span class="optimal" id="${a.id}-optimal"></span>` : "<span></span>"}
+      ${a.cap !== null ? <span class="optimal" id="${a.id}-optimal"></span> : "<span></span>"}
     </div>
   `).join("");
   document.querySelectorAll(".porcentagem").forEach(inp => inp.addEventListener("input", calcular));
@@ -81,7 +81,6 @@ function atualizarQuestInputs() {
   });
   calcular();
 }
-
 
 function calcular() {
   const nivel = parseFloat(document.getElementById("nivel").value) || 0;
