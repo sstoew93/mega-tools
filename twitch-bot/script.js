@@ -380,7 +380,7 @@ function initBot() {
 
                     if (sender === botConfig.username) return;
 
-                    const isAnnouncement = actualMessagePart.includes('USERNOTICE') && tags['msg-id'] === 'announcement';
+                    const isAnnouncement = command === 'USERNOTICE' && tags['msg-id'] === 'announcement';
                     const badges = tags['badges'] || '';
                 
                     const isBroadcasterByBadge = badges.includes('broadcaster/1');
