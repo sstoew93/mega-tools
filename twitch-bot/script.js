@@ -389,13 +389,13 @@ function initBot() {
                     const isBroadcaster = isBroadcasterByBadge || isBroadcasterById;
                     const isModerator = badges.includes('moderator/1');
                 
-                    const isAuthorizedUser = isAnnouncement;
+                    let isAuthorizedUser = isAnnouncement;
 
                     // Channels which winner message is sent by broadcaster/custom bot which dont use /announce
                     const customChannel = ["cheaponess", "misskittyy777"];
 
-                     if (customChannel.includes(channel)) {
-                        const isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
+                     if (customChannel.includes(channel.toLowerCase())) {
+                        isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
                      }
 
                     // --- SPAM TRACKER ---
