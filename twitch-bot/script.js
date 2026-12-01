@@ -392,7 +392,7 @@ function initBot() {
                     let isAuthorizedUser = isAnnouncement;
 
                     // Channels which winner message is sent by broadcaster/custom bot which dont use /announce
-                    const customChannel = ["cheaponess", "misskittyy777"];
+                    const customChannel = ["JunyorrGameS", "xSpeeDz10", "tchulla96"];
 
                      if (customChannel.includes(channel.toLowerCase())) {
                         isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
