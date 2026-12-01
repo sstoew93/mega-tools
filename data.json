@@ -48,18 +48,6 @@
     "raw_date": "2026-11-29 20:31:27"
   },
   {
-    "server": "Sv6",
-    "boss": "Selupan",
-    "last_kill": "2026-11-30T01:31:40+02:00",
-    "killer": "Kryp",
-    "earliest_spawn": "2026-12-01T11:31:40+02:00",
-    "latest_spawn": "2026-12-01T11:31:40+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-11-29 20:31:40"
-  },
-  {
     "server": "Sv9",
     "boss": "Selupan",
     "last_kill": "2026-11-30T01:32:23+02:00",
@@ -1198,6 +1186,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-01 06:39:16"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Selupan",
+    "last_kill": "2026-12-01T11:40:49+02:00",
+    "killer": "CHINOOS0",
+    "earliest_spawn": "2026-12-02T21:40:49+02:00",
+    "latest_spawn": "2026-12-02T21:40:49+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-01 06:40:49"
   },
   {
     "server": "Sv10",
