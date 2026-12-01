@@ -314,7 +314,7 @@ h3 {
 /* --- REWARDS UI --- */
 .reward-item {
     display: flex;
-    align-items: flex-start;
+    align-items: center;
     gap: 15px;
     background: #09090b;
     border: 1px solid #27272a;
