@@ -366,10 +366,10 @@ function initBot() {
 
                 const match = actualMessagePart.match(/(?:PRIVMSG|USERNOTICE) #([^ ]+) :(.*)/);
 
-if (match) {
-    const channel = match[1].toLowerCase();
-    const text = match[2];
-    const lowerText = text.toLowerCase();
+                if (match) {
+                    const channel = match[1].toLowerCase();
+                    const text = match[2];
+                    const lowerText = text.toLowerCase();
                 
                     if (botConfig.ignoredChannels.includes(channel)) {
                         return; 
@@ -390,6 +390,13 @@ if (match) {
                     const isModerator = badges.includes('moderator/1');
                 
                     const isAuthorizedUser = isAnnouncement;
+
+                    // Channels which winner message is sent by broadcaster/custom bot which dont use /announce
+                    const customChannel = ["cheaponess", "misskittyy777"];
+
+                     if (customChannel.includes(channel)) {
+                        const isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
+                     }
 
                     // --- SPAM TRACKER ---
                     const cleanText = text.trim();
