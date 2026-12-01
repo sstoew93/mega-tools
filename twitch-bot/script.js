@@ -380,7 +380,7 @@ function initBot() {
 
                     if (sender === botConfig.username) return;
 
-                    const isAnnouncement = command === 'USERNOTICE' && tags['msg-id'] === 'announcement';
+                    const isAnnouncement = actualMessagePart.includes('USERNOTICE') && tags['msg-id'] === 'announcement';
                     const badges = tags['badges'] || '';
                 
                     const isBroadcasterByBadge = badges.includes('broadcaster/1');
@@ -389,7 +389,7 @@ function initBot() {
                     const isBroadcaster = isBroadcasterByBadge || isBroadcasterById;
                     const isModerator = badges.includes('moderator/1');
                 
-                    const isAuthorizedUser = isAnnouncement;
+                    const isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
 
                     // --- SPAM TRACKER ---
                     const cleanText = text.trim();
