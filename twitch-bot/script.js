@@ -365,11 +365,11 @@ function initBot() {
                 }
 
                 const match = actualMessagePart.match(/(?:PRIVMSG|USERNOTICE) #([^ ]+) :(.*)/);
-            
-                if (match) {
-                    const channel = match[1].toLowerCase();
-                    const text = match[2];
-                    const lowerText = text.toLowerCase();
+
+if (match) {
+    const channel = match[1].toLowerCase();
+    const text = match[2];
+    const lowerText = text.toLowerCase();
                 
                     if (botConfig.ignoredChannels.includes(channel)) {
                         return; 
