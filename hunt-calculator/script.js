@@ -87,62 +87,45 @@ function calcular() {
   const nivel = parseFloat(document.getElementById("nivel").value) || 0;
 
   let total = 0;
-  document.querySelectorAll(".porcentagem").forEach(inp => {
-    total += parseFloat(inp.value) || 0;
-  });
-
+  document.querySelectorAll(".porcentagem").forEach(inp => { total += parseFloat(inp.value) || 0; });
   const totalDisplay = document.getElementById("total-display");
   document.getElementById("total-valor").textContent = total.toFixed(0);
-
   totalDisplay.classList.toggle("ok", total.toFixed(0) === "100");
   totalDisplay.classList.toggle("nok", total.toFixed(0) !== "100");
 
   const bonusQuest = {};
-
   document.querySelectorAll(".quest-input").forEach(inp => {
     bonusQuest[inp.id.replace("quest-", "")] = parseFloat(inp.value) || 0;
   });
 
   ATRIBUTOS.forEach(a => {
-    const perc = parseFloat(document.getElementById(`${a.id}-perc`).value) || 0;
+    const perc = parseFloat(document.getElementById(${a.id}-perc).value) || 0;
+    const valorSpan = document.getElementById(${a.id}-valor);
+    const optimalSpan = document.getElementById(${a.id}-optimal);
 
-    const valorSpan = document.getElementById(`${a.id}-valor`);
-    const optimalSpan = document.getElementById(`${a.id}-optimal`);
-
-    // Points obtained from character level
     const valorNivel = nivel * (perc / 100) * a.multiplier;
+    let valorFinal = valorNivel + bonusQuest[a.id];
 
-    // Quest bonus
-    const bonus = bonusQuest[a.id] || 0;
-
-    // Total including quest bonus
-    let valorFinal = valorNivel + bonus;
-
-    // Apply cap to the combined value
-    if (a.cap !== null && valorFinal >= a.cap) {
+    if (a.cap !== null && valorFinal > a.cap) {
       valorFinal = a.cap;
       valorSpan.classList.add("capped");
     } else {
       valorSpan.classList.remove("capped");
     }
-
     valorSpan.textContent = valorFinal.toFixed(2);
 
-    // Calculate optimal percentage considering quest bonus
     if (a.cap !== null && optimalSpan) {
       if (nivel > 0) {
-        const remainingPoints = Math.max(0, a.cap - bonus);
-        const pointsNeeded = remainingPoints / a.multiplier;
-        const percIdeal = (pointsNeeded / nivel) * 100;
-
-        optimalSpan.textContent = `${FULL_LABEL} ${percIdeal.toFixed(2)}%`;
+        const pontosParaCap = a.cap - bonusQuest[a.id];
+        const pontosNivelNecessarios = pontosParaCap / a.multiplier;
+        const percIdeal = (pontosNivelNecessarios / nivel) * 100;
+        optimalSpan.textContent = ${FULL_LABEL} ${percIdeal.toFixed(2)}%;
       } else {
-        optimalSpan.textContent = `${FULL_LABEL} 0.00%`;
+        optimalSpan.textContent = ${FULL_LABEL} 0.00%;
       }
     }
   });
 }
-
 
 function initializeCalculator() {
     document.querySelectorAll('input[name="quest-type"]').forEach(r => r.addEventListener("change", atualizarQuestInputs));
