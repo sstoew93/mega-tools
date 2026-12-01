@@ -1,3 +1,4 @@
+
 // --- DISCORD AUTH LOGIC ---
 const WORKER_URL = 'https://mega-tools-auth.contact-cheapones.workers.dev/login';
 
@@ -44,7 +45,7 @@ function montarAtributos() {
       <label for="${a.id}-perc">${a.label}</label>
       <input type="number" id="${a.id}-perc" class="porcentagem" value="0" min="0" max="100">
       <span class="valor" id="${a.id}-valor">0.00</span>
-      ${a.cap !== null ? <span class="optimal" id="${a.id}-optimal"></span> : "<span></span>"}
+      ${a.cap !== null ? `<span class="optimal" id="${a.id}-optimal"></span>` : "<span></span>"}
     </div>
   `).join("");
   document.querySelectorAll(".porcentagem").forEach(inp => inp.addEventListener("input", calcular));
@@ -98,9 +99,9 @@ function calcular() {
   });
 
   ATRIBUTOS.forEach(a => {
-    const perc = parseFloat(document.getElementById(${a.id}-perc).value) || 0;
-    const valorSpan = document.getElementById(${a.id}-valor);
-    const optimalSpan = document.getElementById(${a.id}-optimal);
+    const perc = parseFloat(document.getElementById(`${a.id}-perc`).value) || 0;
+    const valorSpan = document.getElementById(`${a.id}-valor`);
+    const optimalSpan = document.getElementById(`${a.id}-optimal`);
 
     const valorNivel = nivel * (perc / 100) * a.multiplier;
     let valorFinal = valorNivel + bonusQuest[a.id];
@@ -118,9 +119,9 @@ function calcular() {
         const pontosParaCap = a.cap - bonusQuest[a.id];
         const pontosNivelNecessarios = pontosParaCap / a.multiplier;
         const percIdeal = (pontosNivelNecessarios / nivel) * 100;
-        optimalSpan.textContent = ${FULL_LABEL} ${percIdeal.toFixed(2)}%;
+        optimalSpan.textContent = `${FULL_LABEL} ${percIdeal.toFixed(2)}%`;
       } else {
-        optimalSpan.textContent = ${FULL_LABEL} 0.00%;
+        optimalSpan.textContent = `${FULL_LABEL} 0.00%`;
       }
     }
   });
