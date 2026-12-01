@@ -12,18 +12,6 @@
     "raw_date": "2026-11-28 10:25:07"
   },
   {
-    "server": "Sv8",
-    "boss": "Selupan",
-    "last_kill": "2026-11-30T01:29:37+02:00",
-    "killer": "x22kx",
-    "earliest_spawn": "2026-12-01T11:29:37+02:00",
-    "latest_spawn": "2026-12-01T11:29:37+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-11-29 20:29:37"
-  },
-  {
     "server": "Sv7",
     "boss": "Selupan",
     "last_kill": "2026-11-30T01:30:37+02:00",
@@ -36,18 +24,6 @@
     "raw_date": "2026-11-29 20:30:37"
   },
   {
-    "server": "Sv15",
-    "boss": "Selupan",
-    "last_kill": "2026-11-30T01:31:27+02:00",
-    "killer": "Winslayer",
-    "earliest_spawn": "2026-12-01T11:31:27+02:00",
-    "latest_spawn": "2026-12-01T11:31:27+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-11-29 20:31:27"
-  },
-  {
     "server": "Sv9",
     "boss": "Selupan",
     "last_kill": "2026-11-30T01:32:23+02:00",
@@ -58,18 +34,6 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-11-29 20:32:23"
-  },
-  {
-    "server": "Sv11",
-    "boss": "Selupan",
-    "last_kill": "2026-11-30T01:35:31+02:00",
-    "killer": "ElfCitara",
-    "earliest_spawn": "2026-12-01T11:35:31+02:00",
-    "latest_spawn": "2026-12-01T11:35:31+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-11-29 20:35:31"
   },
   {
     "server": "Sv4",
@@ -1198,6 +1162,42 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-01 06:40:49"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Selupan",
+    "last_kill": "2026-12-01T11:41:25+02:00",
+    "killer": "M4CH0NH4",
+    "earliest_spawn": "2026-12-02T21:41:25+02:00",
+    "latest_spawn": "2026-12-02T21:41:25+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-01 06:41:25"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Selupan",
+    "last_kill": "2026-12-01T11:41:28+02:00",
+    "killer": "Crimsum",
+    "earliest_spawn": "2026-12-02T21:41:28+02:00",
+    "latest_spawn": "2026-12-02T21:41:28+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-01 06:41:28"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Selupan",
+    "last_kill": "2026-12-01T11:41:41+02:00",
+    "killer": "PiperSL",
+    "earliest_spawn": "2026-12-02T21:41:41+02:00",
+    "latest_spawn": "2026-12-02T21:41:41+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-01 06:41:41"
   },
   {
     "server": "Sv10",
