@@ -389,7 +389,7 @@ if (match) {
                     const isBroadcaster = isBroadcasterByBadge || isBroadcasterById;
                     const isModerator = badges.includes('moderator/1');
                 
-                    const isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
+                    const isAuthorizedUser = isAnnouncement;
 
                     // --- SPAM TRACKER ---
                     const cleanText = text.trim();
