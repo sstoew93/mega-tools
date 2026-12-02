@@ -96,18 +96,6 @@
     "raw_date": "2026-11-28 10:23:51"
   },
   {
-    "server": "Sv15",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-11-28T15:25:02+02:00",
-    "killer": "DoanHuyet",
-    "earliest_spawn": "2026-12-02T12:30:02+02:00",
-    "latest_spawn": "2026-12-02T12:30:02+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:25:02"
-  },
-  {
     "server": "Sv14",
     "boss": "Lord Silvester",
     "last_kill": "2026-11-28T15:25:15+02:00",
@@ -1402,5 +1390,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-02 07:33:02"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-02T12:33:52+02:00",
+    "killer": "GoKamiSo",
+    "earliest_spawn": "2026-12-06T09:38:52+02:00",
+    "latest_spawn": "2026-12-06T09:38:52+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-02 07:33:52"
   }
 ]
