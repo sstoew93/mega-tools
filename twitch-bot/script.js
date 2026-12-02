@@ -78,6 +78,22 @@ function initBot() {
 
     const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
+    // --- NEW: RANDOMIZER HELPER FUNCTIONS ---
+    function parseMessageOptions(inputStr) {
+        if (!inputStr) return [];
+        if (inputStr.includes('"') || inputStr.includes("'")) {
+            const matches = inputStr.match(/(["'])(.*?)\1/g);
+            if (matches) return matches.map(m => m.slice(1, -1).trim()).filter(m => m.length > 0);
+        }
+        return inputStr.split(',').map(t => t.trim()).filter(t => t.length > 0);
+    }
+
+    function getRandom(arr) {
+        if (!arr || arr.length === 0) return "";
+        return arr[Math.floor(Math.random() * arr.length)];
+    }
+    // ----------------------------------------
+
     setInterval(() => {
         commandTracker = {};
         commandCooldowns = {};
@@ -134,7 +150,7 @@ function initBot() {
 
             // SEND MESSAGE 1
             if (canSendMessage()) {
-                let msgToSend = botConfig.msg1;
+                let msgToSend = getRandom(botConfig.msg1); // <--- Random selection
                 if (botConfig.prefixMap[channel]) {
                     msgToSend = `${botConfig.prefixMap[channel]}${msgToSend}`;
                 }
@@ -154,9 +170,10 @@ function initBot() {
                 if (!chatSocket || chatSocket.readyState !== WebSocket.OPEN) return;
 
                 if (canSendMessage()) {
-                    chatSocket.send(`PRIVMSG #${channel} :${botConfig.msg2}`);
+                    let msgToSend = getRandom(botConfig.msg2); // <--- Random selection
+                    chatSocket.send(`PRIVMSG #${channel} :${msgToSend}`);
                     replyTimestamps.push(Date.now());
-                    log(`[2/3] Sent in #${channel} after ${botConfig.delay2}s: "${botConfig.msg2}"`);
+                    log(`[2/3] Sent in #${channel} after ${botConfig.delay2}s: "${msgToSend}"`);
                 } else {
                     log(`⚠️ Rate limit hit. Skipped Message 2.`);
                 }
@@ -168,9 +185,10 @@ function initBot() {
                 if (!chatSocket || chatSocket.readyState !== WebSocket.OPEN) return;
 
                 if (canSendMessage()) {
-                    chatSocket.send(`PRIVMSG #${channel} :${botConfig.msg3}`);
+                    let msgToSend = getRandom(botConfig.msg3); // <--- Random selection
+                    chatSocket.send(`PRIVMSG #${channel} :${msgToSend}`);
                     replyTimestamps.push(Date.now());
-                    log(`[3/3] Sent in #${channel} after ${botConfig.delay3}s: "${botConfig.msg3}"`);
+                    log(`[3/3] Sent in #${channel} after ${botConfig.delay3}s: "${msgToSend}"`);
                 } else {
                     log(`⚠️ Rate limit hit. Skipped Message 3.`);
                 }
@@ -289,12 +307,12 @@ function initBot() {
             username: botUsername,
             token: document.getElementById('token').value.trim(),
             triggers: parsedTriggers, 
-            msg1: document.getElementById('reply1').value.trim(),
+            msg1: parseMessageOptions(document.getElementById('reply1').value), // <--- Parse as array
             hasMsg2: msgCount >= 2,
-            msg2: document.getElementById('reply2').value.trim(),
+            msg2: parseMessageOptions(document.getElementById('reply2').value), // <--- Parse as array
             delay2: parseInt(document.getElementById('delay2').value) || 0,
             hasMsg3: msgCount >= 3,
-            msg3: document.getElementById('reply3').value.trim(),
+            msg3: parseMessageOptions(document.getElementById('reply3').value), // <--- Parse as array
             delay3: parseInt(document.getElementById('delay3').value) || 0,
             cooldown: parseInt(document.getElementById('cooldown').value) || 0,
             channels: parsedChannels,          
@@ -392,7 +410,7 @@ function initBot() {
                     let isAuthorizedUser = isAnnouncement;
 
                     // Channels which winner message is sent by broadcaster/custom bot which dont use /announce
-                    const customChannel = ["JunyorrGameS", "xSpeeDz10", "tchulla96"];
+                    const customChannel = ["junyorrgames", "xspeeedz10", "tchulla96"];
 
                      if (customChannel.includes(channel.toLowerCase())) {
                         isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
