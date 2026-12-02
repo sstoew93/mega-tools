@@ -191,6 +191,13 @@
                             <input type="number" id="rateLimit" value="10" min="1" required>
                         </div>
 
+                        <div class="form-row" style="margin-top: 15px;">
+                            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                                <input type="checkbox" id="soundAlert" style="width: 18px; height: 18px; accent-color: #9146FF;">
+                                Notification sound on trigger
+                            </label>
+                        </div>
+
                         <div class="button-group">
                             <button type="submit" id="startBtn" class="btn-start">Start Bot</button>
                             <button type="button" id="stopBtn" class="btn-stop">Stop Bot</button>
@@ -198,6 +205,7 @@
                     </form>
                 </div>
 
+                                <!-- RIGHT COLUMN: STATUS & LOGS -->
                 <div class="bot-panel-right">
                     <div id="status" class="status-box">Status: Offline</div>
                     <div id="log" class="log-box">[System] Ready.</div>
@@ -205,6 +213,21 @@
                     <div class="clear-log-container">
                         <button id="clearLogBtn" class="btn-clear-log">(X) CLEAR LOG</button>
                     </div>
+
+                    <!-- NEW: EMBEDDED CHAT WINDOW -->
+                    <div class="embed-chat-container">
+                        <div class="embed-chat-header">
+                            <span>Chat: <span id="active-chat-channel" style="color: #9146FF; font-weight: 700;">None</span></span>
+                        </div>
+                        <div class="embed-chat-messages" id="embed-chat-messages">
+                            <!-- Messages appear here -->
+                        </div>
+                        <div class="embed-chat-input-row">
+                            <input type="text" id="embed-chat-input" placeholder="Type a message...">
+                            <button id="embed-chat-send">Send</button>
+                        </div>
+                    </div>
+                    <!-- END EMBEDDED CHAT -->
                 </div>
             </div>
         </main>
