@@ -312,18 +312,6 @@
     "raw_date": "2026-12-01 06:42:32"
   },
   {
-    "server": "Sv9",
-    "boss": "Selupan",
-    "last_kill": "2026-12-01T11:43:08+02:00",
-    "killer": "Guasakaka",
-    "earliest_spawn": "2026-12-02T21:43:08+02:00",
-    "latest_spawn": "2026-12-02T21:43:08+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-01 06:43:08"
-  },
-  {
     "server": "Sv1",
     "boss": "Selupan",
     "last_kill": "2026-12-01T11:46:02+02:00",
@@ -838,6 +826,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-02 16:51:22"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Selupan",
+    "last_kill": "2026-12-02T21:52:13+02:00",
+    "killer": "SrOchoa",
+    "earliest_spawn": "2026-12-04T07:52:13+02:00",
+    "latest_spawn": "2026-12-04T07:52:13+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-02 16:52:13"
   },
   {
     "server": "Sv17",
