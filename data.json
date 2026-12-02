@@ -48,18 +48,6 @@
     "raw_date": "2026-11-28 10:30:09"
   },
   {
-    "server": "Sv9",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-11-28T15:31:12+02:00",
-    "killer": "JonD",
-    "earliest_spawn": "2026-12-02T04:06:12+02:00",
-    "latest_spawn": "2026-12-02T04:06:12+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:31:12"
-  },
-  {
     "server": "Sv7",
     "boss": "Core Magriffy",
     "last_kill": "2026-11-28T15:31:32+02:00",
@@ -82,18 +70,6 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-11-28 10:31:52"
-  },
-  {
-    "server": "Sv3",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-11-28T15:32:26+02:00",
-    "killer": "69123321",
-    "earliest_spawn": "2026-12-02T04:07:26+02:00",
-    "latest_spawn": "2026-12-02T04:07:26+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:32:26"
   },
   {
     "server": "Sv4",
@@ -1402,5 +1378,29 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-01 23:09:01"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-02T04:09:57+02:00",
+    "killer": "TORIANO",
+    "earliest_spawn": "2026-12-05T16:44:57+02:00",
+    "latest_spawn": "2026-12-05T16:44:57+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-01 23:09:57"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-02T04:10:39+02:00",
+    "killer": "TORIANO",
+    "earliest_spawn": "2026-12-05T16:45:39+02:00",
+    "latest_spawn": "2026-12-05T16:45:39+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-01 23:10:39"
   }
 ]
