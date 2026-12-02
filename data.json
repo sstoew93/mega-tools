@@ -144,18 +144,6 @@
     "raw_date": "2026-11-28 10:21:14"
   },
   {
-    "server": "Sv2",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-11-28T15:21:48+02:00",
-    "killer": "Aravigel",
-    "earliest_spawn": "2026-12-02T13:21:48+02:00",
-    "latest_spawn": "2026-12-06T05:21:48+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:21:48"
-  },
-  {
     "server": "Sv4",
     "boss": "Lord of Ferea",
     "last_kill": "2026-11-28T15:22:07+02:00",
@@ -1402,5 +1390,17 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-02 09:51:29"
+  },
+  {
+    "server": "Sv2",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-02T14:55:48+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-06T12:55:48+02:00",
+    "latest_spawn": "2026-12-10T04:55:48+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-02 09:55:48"
   }
 ]
