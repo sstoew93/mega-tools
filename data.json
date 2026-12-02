@@ -36,18 +36,6 @@
     "raw_date": "2026-11-30 10:29:02"
   },
   {
-    "server": "Sv17",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-11-28T15:23:51+02:00",
-    "killer": "lukespeed",
-    "earliest_spawn": "2026-12-02T12:28:51+02:00",
-    "latest_spawn": "2026-12-02T12:28:51+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:23:51"
-  },
-  {
     "server": "Sv5",
     "boss": "Lord Silvester",
     "last_kill": "2026-11-28T15:25:33+02:00",
@@ -1402,5 +1390,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-02 07:44:03"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-02T12:45:31+02:00",
+    "killer": "PiperSL",
+    "earliest_spawn": "2026-12-06T09:50:31+02:00",
+    "latest_spawn": "2026-12-06T09:50:31+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-02 07:45:31"
   }
 ]
