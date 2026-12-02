@@ -138,7 +138,7 @@ a, button, input, select, input[type="range"] { cursor: url('../images/cursor2.c
 .log-box {
     background: #000; border: 1px solid #27272a; color: #10b981; padding: 16px;
     border-radius: 12px; font-family: monospace; font-size: 13px; 
-    height: 482px; /* Matches form height */
+    height: 382px; /* Matches form height */
     overflow-y: auto; line-height: 1.5;
 }
 .log-box::-webkit-scrollbar { width: 8px; }
