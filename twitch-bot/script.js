@@ -31,11 +31,12 @@ async function unlockApp() {
                 if (saved.channels) document.getElementById('channels').value = saved.channels;
                 if (saved.ignoredChannels) document.getElementById('ignoredChannels').value = saved.ignoredChannels;
                 if (saved.reply1) document.getElementById('reply1').value = saved.reply1;
+                if (saved.soundAlert !== undefined) document.getElementById('soundAlert').checked = saved.soundAlert;
                 
                 if (saved.msgCount) {
                     const msgCountEl = document.getElementById('msgCount');
                     msgCountEl.value = saved.msgCount;
-                    msgCountEl.dispatchEvent(new Event('input')); // Trigger UI update
+                    msgCountEl.dispatchEvent(new Event('input'));
                 }
                 
                 if (saved.reply2) document.getElementById('reply2').value = saved.reply2;
@@ -44,11 +45,9 @@ async function unlockApp() {
                 if (saved.delay3) document.getElementById('delay3').value = saved.delay3;
                 if (saved.cooldown) document.getElementById('cooldown').value = saved.cooldown;
                 if (saved.rateLimit) document.getElementById('rateLimit').value = saved.rateLimit;
-                
-                console.log("Settings loaded from Cloudflare KV");
             }
         } catch (e) {
-            console.log("Could not load settings from cloud, using default.", e);
+            console.log("Could not load settings from cloud", e);
         }
     }
 
@@ -62,6 +61,7 @@ function initBot() {
     let replyTimestamps = [];
     let botConfig = {};
     let isSequenceRunning = false; 
+    let activeChatChannel = null; // Tracks the currently displayed chat
 
     let commandTracker = {}; 
     let commandCooldowns = {}; 
@@ -71,6 +71,61 @@ function initBot() {
     const statusDiv = document.getElementById('status');
     const logDiv = document.getElementById('log');
 
+    // Embedded Chat Elements
+    const chatMessagesDiv = document.getElementById('embed-chat-messages');
+    const chatInput = document.getElementById('embed-chat-input');
+    const chatSendBtn = document.getElementById('embed-chat-send');
+    const chatChannelName = document.getElementById('active-chat-channel');
+
+    // --- HELPER: PLAY SOUND ---
+    function playSound() {
+        if (!botConfig.soundAlert) return;
+        try {
+            const ctx = new (window.AudioContext || window.webkitAudioContext)();
+            const osc = ctx.createOscillator();
+            const gain = ctx.createGain();
+            osc.type = 'sine';
+            osc.frequency.setValueAtTime(880, ctx.currentTime); // A5 note
+            gain.gain.setValueAtTime(0.1, ctx.currentTime);
+            gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.5);
+            osc.connect(gain);
+            gain.connect(ctx.destination);
+            osc.start();
+            osc.stop(ctx.currentTime + 0.5);
+        } catch(e) { console.log("Audio blocked"); }
+    }
+
+    // --- HELPER: ADD MESSAGE TO UI ---
+    function addChatMessage(user, text, isSystem = false) {
+        const msgDiv = document.createElement('div');
+        msgDiv.className = 'chat-msg-line';
+        
+        if (isSystem) {
+            msgDiv.innerHTML = `<span class="chat-msg-system">${text}</span>`;
+        } else {
+            // Give users random colors to look like Twitch
+            const colors = ['#ff7b72', '#79c0ff', '#d2a8ff', '#ffa657', '#a5d6ff', '#7ee787'];
+            const color = colors[user.length % colors.length];
+            msgDiv.innerHTML = `<span class="chat-msg-user" style="color: ${color};">${user}:</span> <span style="color: #e4e4e7;">${text}</span>`;
+        }
+        
+        chatMessagesDiv.appendChild(msgDiv);
+        chatMessagesDiv.scrollTop = chatMessagesDiv.scrollHeight;
+    }
+
+    // --- HELPER: SEND CHAT MESSAGE ---
+    chatSendBtn.addEventListener('click', () => {
+        const msg = chatInput.value.trim();
+        if (msg && activeChatChannel && chatSocket && chatSocket.readyState === WebSocket.OPEN) {
+            chatSocket.send(`PRIVMSG #${activeChatChannel} :${msg}`);
+            addChatMessage("You", msg);
+            chatInput.value = '';
+        }
+    });
+    chatInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') chatSendBtn.click();
+    });
+
     const clearLogBtn = document.getElementById('clearLogBtn');
     clearLogBtn.addEventListener('click', () => {
         logDiv.innerHTML = '[System] Log cleared.';
@@ -78,7 +133,6 @@ function initBot() {
 
     const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
-    // --- NEW: RANDOMIZER HELPER FUNCTIONS ---
     function parseMessageOptions(inputStr) {
         if (!inputStr) return [];
         if (inputStr.includes('"') || inputStr.includes("'")) {
@@ -92,7 +146,6 @@ function initBot() {
         if (!arr || arr.length === 0) return "";
         return arr[Math.floor(Math.random() * arr.length)];
     }
-    // ----------------------------------------
 
     setInterval(() => {
         commandTracker = {};
@@ -136,6 +189,17 @@ function initBot() {
         if (isSequenceRunning) return;
         isSequenceRunning = true;
 
+        // --- SWITCH ACTIVE CHAT & PLAY SOUND ---
+        if (activeChatChannel !== channel) {
+            activeChatChannel = channel;
+            chatMessagesDiv.innerHTML = ''; // Clear old chat
+            chatChannelName.textContent = `#${channel}`;
+            addChatMessage("System", `Switched to #${channel}`, true);
+        }
+        
+        playSound();
+        // ----------------------------------------
+
         try {
             const minDelay = 7;
             const maxDelay = 15;
@@ -143,14 +207,13 @@ function initBot() {
             
             log(`▶️ Sequence triggered by "${matchedTrigger}" from ${sender} in #${channel}. First message in ${initialDelay}s...`);
             
-            // Track Stat
             if (typeof addStat === 'function') addStat('triggers');
             
             await sleep(initialDelay * 1000);
 
             // SEND MESSAGE 1
             if (canSendMessage()) {
-                let msgToSend = getRandom(botConfig.msg1); // <--- Random selection
+                let msgToSend = getRandom(botConfig.msg1); 
                 if (botConfig.prefixMap[channel]) {
                     msgToSend = `${botConfig.prefixMap[channel]}${msgToSend}`;
                 }
@@ -170,7 +233,7 @@ function initBot() {
                 if (!chatSocket || chatSocket.readyState !== WebSocket.OPEN) return;
 
                 if (canSendMessage()) {
-                    let msgToSend = getRandom(botConfig.msg2); // <--- Random selection
+                    let msgToSend = getRandom(botConfig.msg2);
                     chatSocket.send(`PRIVMSG #${channel} :${msgToSend}`);
                     replyTimestamps.push(Date.now());
                     log(`[2/3] Sent in #${channel} after ${botConfig.delay2}s: "${msgToSend}"`);
@@ -185,7 +248,7 @@ function initBot() {
                 if (!chatSocket || chatSocket.readyState !== WebSocket.OPEN) return;
 
                 if (canSendMessage()) {
-                    let msgToSend = getRandom(botConfig.msg3); // <--- Random selection
+                    let msgToSend = getRandom(botConfig.msg3);
                     chatSocket.send(`PRIVMSG #${channel} :${msgToSend}`);
                     replyTimestamps.push(Date.now());
                     log(`[3/3] Sent in #${channel} after ${botConfig.delay3}s: "${msgToSend}"`);
@@ -217,7 +280,7 @@ function initBot() {
         const msgCount = parseInt(msgSlider.value);
         const botUsername = document.getElementById('username').value.trim().toLowerCase();
 
-        // --- SAVE SETTINGS TO CLOUDFLARE KV ---
+        // --- SAVE SETTINGS ---
         const settingsToSave = {
             username: document.getElementById('username').value.trim(),
             trigger: document.getElementById('trigger').value.trim(),
@@ -230,7 +293,8 @@ function initBot() {
             reply3: document.getElementById('reply3').value.trim(),
             delay3: document.getElementById('delay3').value,
             cooldown: document.getElementById('cooldown').value,
-            rateLimit: document.getElementById('rateLimit').value
+            rateLimit: document.getElementById('rateLimit').value,
+            soundAlert: document.getElementById('soundAlert').checked
         };
         
         const user = JSON.parse(localStorage.getItem('discord_user'));
@@ -290,35 +354,25 @@ function initBot() {
         // ------------------------------
 
         const rawTriggerInput = document.getElementById('trigger').value;
-        let parsedTriggers = [];
-
-        if (rawTriggerInput.includes('"') || rawTriggerInput.includes("'")) {
-            const matches = rawTriggerInput.match(/(["'])(.*?)\1/g);
-            if (matches) {
-                parsedTriggers = matches.map(m => m.slice(1, -1).trim().toLowerCase());
-            }
-        } else {
-            parsedTriggers = rawTriggerInput.split(',')
-                .map(t => t.trim().toLowerCase())
-                .filter(t => t.length > 0);
-        }
+        let parsedTriggers = parseMessageOptions(rawTriggerInput);
 
         botConfig = {
             username: botUsername,
             token: document.getElementById('token').value.trim(),
             triggers: parsedTriggers, 
-            msg1: parseMessageOptions(document.getElementById('reply1').value), // <--- Parse as array
+            msg1: parseMessageOptions(document.getElementById('reply1').value),
             hasMsg2: msgCount >= 2,
-            msg2: parseMessageOptions(document.getElementById('reply2').value), // <--- Parse as array
+            msg2: parseMessageOptions(document.getElementById('reply2').value),
             delay2: parseInt(document.getElementById('delay2').value) || 0,
             hasMsg3: msgCount >= 3,
-            msg3: parseMessageOptions(document.getElementById('reply3').value), // <--- Parse as array
+            msg3: parseMessageOptions(document.getElementById('reply3').value),
             delay3: parseInt(document.getElementById('delay3').value) || 0,
             cooldown: parseInt(document.getElementById('cooldown').value) || 0,
             channels: parsedChannels,          
             prefixMap: prefixMap,
             ignoredChannels: ignoredChannels,
-            rateLimit: parseInt(document.getElementById('rateLimit').value, 10) || 10
+            rateLimit: parseInt(document.getElementById('rateLimit').value, 10) || 10,
+            soundAlert: document.getElementById('soundAlert').checked
         };
 
         if (!botConfig.token.startsWith('oauth:')) {
@@ -389,14 +443,23 @@ function initBot() {
                     const text = match[2];
                     const lowerText = text.toLowerCase();
                 
-                    if (botConfig.ignoredChannels.includes(channel)) {
-                        return; 
-                    }
+                    if (botConfig.ignoredChannels.includes(channel)) return;
 
                     const senderMatch = actualMessagePart.match(/^:([^!]+)!/);
                     const sender = senderMatch ? senderMatch[1].toLowerCase() : 'system';
 
-                    if (sender === botConfig.username) return;
+                    if (sender === botConfig.username) {
+                        // Still show the bot's messages in the UI
+                        if (channel === activeChatChannel) addChatMessage(botConfig.username, text);
+                        return;
+                    }
+
+                    // --- EMBEDDED CHAT LISTENER ---
+                    // If the message is from the active chat, show it in the UI
+                    if (channel === activeChatChannel) {
+                        addChatMessage(sender, text);
+                    }
+                    // ------------------------------
 
                     const isAnnouncement = actualMessagePart.includes('USERNOTICE') && tags['msg-id'] === 'announcement';
                     const badges = tags['badges'] || '';
@@ -409,12 +472,10 @@ function initBot() {
                 
                     let isAuthorizedUser = isAnnouncement;
 
-                    // Channels which winner message is sent by broadcaster/custom bot which dont use /announce
                     const customChannel = ["junyorrgames", "xspeeedz10", "tchulla96"];
-
-                     if (customChannel.includes(channel.toLowerCase())) {
+                    if (customChannel.includes(channel)) {
                         isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
-                     }
+                    }
 
                     // --- SPAM TRACKER ---
                     const cleanText = text.trim();
@@ -440,8 +501,6 @@ function initBot() {
                                     commandTracker[channel][command] = []; 
                                 
                                     log(`🚀 Echoed "${command}" in #${channel} (Spam detected)`);
-                                    
-                                    // Track Stat
                                     if (typeof addStat === 'function') addStat('spam');
 
                                 } else {
