@@ -203,6 +203,81 @@ a, button, input, select, input[type="range"] { cursor: url('../images/cursor2.c
 input[type=number]::-webkit-inner-spin-button, input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
 input[type=number] { -moz-appearance: textfield; }
 
+/* --- EMBEDDED CHAT WINDOW --- */
+.embed-chat-container {
+    background: #18181b;
+    border: 1px solid #27272a;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    height: 350px;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+.embed-chat-header {
+    background: #1f1f23;
+    padding: 10px 15px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #a1a1aa;
+    border-bottom: 1px solid #27272a;
+}
+
+.embed-chat-messages {
+    flex: 1;
+    padding: 10px 15px;
+    overflow-y: auto;
+    font-size: 13px;
+    line-height: 1.4;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.embed-chat-messages::-webkit-scrollbar { width: 6px; }
+.embed-chat-messages::-webkit-scrollbar-track { background: #18181b; }
+.embed-chat-messages::-webkit-scrollbar-thumb { background: #3f3f46; border-radius: 3px; }
+
+.chat-msg-line { word-wrap: break-word; }
+.chat-msg-user { font-weight: 700; }
+.chat-msg-system { color: #10b981; font-style: italic; font-weight: 600; }
+
+.embed-chat-input-row {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+    background: #09090b;
+    border-top: 1px solid #27272a;
+}
+
+.embed-chat-input-row input {
+    flex: 1;
+    background: #18181b;
+    border: 1px solid #27272a;
+    color: #fff;
+    padding: 8px 12px;
+    border-radius: 6px;
+    outline: none;
+    font-family: 'Inter', sans-serif;
+    font-size: 13px;
+}
+
+.embed-chat-input-row input:focus { border-color: #9146FF; }
+
+.embed-chat-input-row button {
+    background: #9146FF;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.embed-chat-input-row button:hover { background: #772ce8; }
+
 /* --- MOBILE RESPONSIVENESS --- */
 @media (max-width: 850px) {
     .bot-layout { grid-template-columns: 1fr; }
