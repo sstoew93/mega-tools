@@ -37,18 +37,6 @@
   },
   {
     "server": "Sv11",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-11-28T15:40:01+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-02T04:15:01+02:00",
-    "latest_spawn": "2026-12-02T04:15:01+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-11-28 10:40:01"
-  },
-  {
-    "server": "Sv11",
     "boss": "Nightmare",
     "last_kill": "2026-11-30T11:45:38+02:00",
     "killer": "Crimsum",
@@ -1402,5 +1390,17 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-01 23:15:48"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-02T04:16:43+02:00",
+    "killer": "MacKgorBan",
+    "earliest_spawn": "2026-12-05T16:51:43+02:00",
+    "latest_spawn": "2026-12-05T16:51:43+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-01 23:16:43"
   }
 ]
