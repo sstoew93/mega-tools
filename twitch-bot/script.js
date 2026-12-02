@@ -189,7 +189,6 @@ function initBot() {
             activeChatChannel = channel;
             chatMessagesDiv.innerHTML = ''; // Clear old chat
             chatChannelName.textContent = `#${channel}`;
-            addChatMessage("System", `Switched to #${channel}`, true);
         }
         
         // Show the triggering message (The winner message)
