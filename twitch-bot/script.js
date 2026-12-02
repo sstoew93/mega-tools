@@ -61,7 +61,7 @@ function initBot() {
     let replyTimestamps = [];
     let botConfig = {};
     let isSequenceRunning = false; 
-    let activeChatChannel = null; // Tracks the currently displayed chat
+    let activeChatChannel = null; 
 
     let commandTracker = {}; 
     let commandCooldowns = {}; 
@@ -71,13 +71,11 @@ function initBot() {
     const statusDiv = document.getElementById('status');
     const logDiv = document.getElementById('log');
 
-    // Embedded Chat Elements
     const chatMessagesDiv = document.getElementById('embed-chat-messages');
     const chatInput = document.getElementById('embed-chat-input');
     const chatSendBtn = document.getElementById('embed-chat-send');
     const chatChannelName = document.getElementById('active-chat-channel');
 
-    // --- HELPER: PLAY SOUND ---
     function playSound() {
         if (!botConfig.soundAlert) return;
         try {
@@ -85,7 +83,7 @@ function initBot() {
             const osc = ctx.createOscillator();
             const gain = ctx.createGain();
             osc.type = 'sine';
-            osc.frequency.setValueAtTime(880, ctx.currentTime); // A5 note
+            osc.frequency.setValueAtTime(880, ctx.currentTime);
             gain.gain.setValueAtTime(0.1, ctx.currentTime);
             gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.5);
             osc.connect(gain);
@@ -95,7 +93,6 @@ function initBot() {
         } catch(e) { console.log("Audio blocked"); }
     }
 
-    // --- HELPER: ADD MESSAGE TO UI ---
     function addChatMessage(user, text, isSystem = false) {
         const msgDiv = document.createElement('div');
         msgDiv.className = 'chat-msg-line';
@@ -103,7 +100,6 @@ function initBot() {
         if (isSystem) {
             msgDiv.innerHTML = `<span class="chat-msg-system">${text}</span>`;
         } else {
-            // Give users random colors to look like Twitch
             const colors = ['#ff7b72', '#79c0ff', '#d2a8ff', '#ffa657', '#a5d6ff', '#7ee787'];
             const color = colors[user.length % colors.length];
             msgDiv.innerHTML = `<span class="chat-msg-user" style="color: ${color};">${user}:</span> <span style="color: #e4e4e7;">${text}</span>`;
@@ -113,7 +109,6 @@ function initBot() {
         chatMessagesDiv.scrollTop = chatMessagesDiv.scrollHeight;
     }
 
-    // --- HELPER: SEND CHAT MESSAGE ---
     chatSendBtn.addEventListener('click', () => {
         const msg = chatInput.value.trim();
         if (msg && activeChatChannel && chatSocket && chatSocket.readyState === WebSocket.OPEN) {
@@ -185,7 +180,7 @@ function initBot() {
         return replyTimestamps.length < botConfig.rateLimit;
     }
 
-    async function runMessageSequence(channel, sender, matchedTrigger) {
+    async function runMessageSequence(channel, sender, triggerText) {
         if (isSequenceRunning) return;
         isSequenceRunning = true;
 
@@ -197,6 +192,9 @@ function initBot() {
             addChatMessage("System", `Switched to #${channel}`, true);
         }
         
+        // Show the triggering message (The winner message)
+        addChatMessage(sender, triggerText);
+        
         playSound();
         // ----------------------------------------
 
@@ -205,7 +203,7 @@ function initBot() {
             const maxDelay = 15;
             const initialDelay = Math.floor(Math.random() * (maxDelay - minDelay + 1)) + minDelay;
             
-            log(`▶️ Sequence triggered by "${matchedTrigger}" from ${sender} in #${channel}. First message in ${initialDelay}s...`);
+            log(`▶️ Sequence triggered by "${triggerText}" from ${sender} in #${channel}. First message in ${initialDelay}s...`);
             
             if (typeof addStat === 'function') addStat('triggers');
             
@@ -221,6 +219,10 @@ function initBot() {
                 chatSocket.send(`PRIVMSG #${channel} :${msgToSend}`);
                 replyTimestamps.push(Date.now());
                 log(`[1/3] Sent in #${channel}: "${msgToSend}"`);
+                
+                // ADD TO UI
+                if (activeChatChannel === channel) addChatMessage(botConfig.username, msgToSend);
+
             } else {
                 log(`⚠️ Rate limit hit. Skipped Message 1.`);
                 isSequenceRunning = false;
@@ -237,6 +239,9 @@ function initBot() {
                     chatSocket.send(`PRIVMSG #${channel} :${msgToSend}`);
                     replyTimestamps.push(Date.now());
                     log(`[2/3] Sent in #${channel} after ${botConfig.delay2}s: "${msgToSend}"`);
+                    
+                    // ADD TO UI
+                    if (activeChatChannel === channel) addChatMessage(botConfig.username, msgToSend);
                 } else {
                     log(`⚠️ Rate limit hit. Skipped Message 2.`);
                 }
@@ -252,6 +257,9 @@ function initBot() {
                     chatSocket.send(`PRIVMSG #${channel} :${msgToSend}`);
                     replyTimestamps.push(Date.now());
                     log(`[3/3] Sent in #${channel} after ${botConfig.delay3}s: "${msgToSend}"`);
+                    
+                    // ADD TO UI
+                    if (activeChatChannel === channel) addChatMessage(botConfig.username, msgToSend);
                 } else {
                     log(`⚠️ Rate limit hit. Skipped Message 3.`);
                 }
@@ -280,7 +288,6 @@ function initBot() {
         const msgCount = parseInt(msgSlider.value);
         const botUsername = document.getElementById('username').value.trim().toLowerCase();
 
-        // --- SAVE SETTINGS ---
         const settingsToSave = {
             username: document.getElementById('username').value.trim(),
             trigger: document.getElementById('trigger').value.trim(),
@@ -305,9 +312,7 @@ function initBot() {
                 body: JSON.stringify({ userId: user.id, data: { twitch_settings: settingsToSave } })
             }).catch(err => console.log("Could not save settings to cloud", err));
         }
-        // ---------------------------------------
 
-        // --- PARSE CHANNELS AND PREFIXES ---
         const rawChannels = document.getElementById('channels').value;
         let parsedChannels = [];
         let prefixMap = {}; 
@@ -332,7 +337,6 @@ function initBot() {
             }
         });
 
-        // --- SPECIFIC BOT RESTRICTION ---
         const authorizedBots = ["cheaponess", "misskittyy777"];
         const protectedChannel = "sstoew93";
 
@@ -346,12 +350,9 @@ function initBot() {
                 }
             }
         }
-        // ---------------------------------
 
-        // --- PARSE IGNORED CHANNELS ---
         const rawIgnored = document.getElementById('ignoredChannels').value;
         let ignoredChannels = rawIgnored.split(',').map(c => c.trim().replace('#', '').toLowerCase()).filter(c => c);
-        // ------------------------------
 
         const rawTriggerInput = document.getElementById('trigger').value;
         let parsedTriggers = parseMessageOptions(rawTriggerInput);
@@ -449,13 +450,11 @@ function initBot() {
                     const sender = senderMatch ? senderMatch[1].toLowerCase() : 'system';
 
                     if (sender === botConfig.username) {
-                        // Still show the bot's messages in the UI
-                        if (channel === activeChatChannel) addChatMessage(botConfig.username, text);
+                        // Prevent duplication if Twitch echoes our message back
                         return;
                     }
 
                     // --- EMBEDDED CHAT LISTENER ---
-                    // If the message is from the active chat, show it in the UI
                     if (channel === activeChatChannel) {
                         addChatMessage(sender, text);
                     }
@@ -503,6 +502,8 @@ function initBot() {
                                     log(`🚀 Echoed "${command}" in #${channel} (Spam detected)`);
                                     if (typeof addStat === 'function') addStat('spam');
 
+                                    // Note: Spam echo is NOT added to UI here (Sequences only)
+
                                 } else {
                                     log(`⚠️ Rate limit hit. Could not echo "${command}" in #${channel}`);
                                 }
@@ -514,7 +515,8 @@ function initBot() {
                         const matchedTrigger = botConfig.triggers.find(t => lowerText.includes(t));
                     
                         if (matchedTrigger) {
-                            runMessageSequence(channel, sender, matchedTrigger);
+                            // Pass 'text' so the embedded chat receives the full winner message
+                            runMessageSequence(channel, sender, text); 
                         }
                     }
                 }
