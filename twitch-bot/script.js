@@ -193,7 +193,7 @@ function initBot() {
         }
         
         // Show the triggering message (The winner message)
-        addChatMessage(sender, triggerText);
+        addChatMessage(channel, triggerText);
         
         playSound();
         // ----------------------------------------
