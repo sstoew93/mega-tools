@@ -60,18 +60,6 @@
     "raw_date": "2026-11-29 12:20:56"
   },
   {
-    "server": "Sv10",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-02T08:56:18+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2026-12-04T01:51:18+02:00",
-    "latest_spawn": "2026-12-04T01:51:18+02:00",
-    "min_hours": 40.9,
-    "max_hours": 40.9,
-    "is_fixed": true,
-    "raw_date": "2026-12-02 03:56:18"
-  },
-  {
     "server": "Sv18",
     "boss": "Selupan",
     "last_kill": "2026-12-02T21:36:10+02:00",
@@ -646,6 +634,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-01 23:16:43"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-04T01:55:10+02:00",
+    "killer": "FMKDivine",
+    "earliest_spawn": "2026-12-05T18:50:10+02:00",
+    "latest_spawn": "2026-12-05T18:50:10+02:00",
+    "min_hours": 40.9,
+    "max_hours": 40.9,
+    "is_fixed": true,
+    "raw_date": "2026-12-03 20:55:10"
   },
   {
     "server": "Sv19",
