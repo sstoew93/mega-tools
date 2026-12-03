@@ -145,7 +145,6 @@ function initBot() {
     setInterval(() => {
         commandTracker = {};
         commandCooldowns = {};
-        log(`🔄 Command memory tracker reset (10m interval).`);
     }, 10 * 60 * 1000);
 
     const msgSlider = document.getElementById('msgCount');
@@ -500,9 +499,6 @@ function initBot() {
                                 
                                     log(`🚀 Echoed "${command}" in #${channel} (Spam detected)`);
                                     if (typeof addStat === 'function') addStat('spam');
-
-                                    // Note: Spam echo is NOT added to UI here (Sequences only)
-
                                 } else {
                                     log(`⚠️ Rate limit hit. Could not echo "${command}" in #${channel}`);
                                 }
