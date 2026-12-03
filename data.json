@@ -120,18 +120,6 @@
     "raw_date": "2026-11-28 10:26:29"
   },
   {
-    "server": "Sv5",
-    "boss": "Nix",
-    "last_kill": "2026-11-28T15:28:11+02:00",
-    "killer": "FateDao",
-    "earliest_spawn": "2026-12-02T19:33:11+02:00",
-    "latest_spawn": "2026-12-03T09:28:11+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:28:11"
-  },
-  {
     "server": "Sv8",
     "boss": "Nix",
     "last_kill": "2026-11-28T15:28:30+02:00",
@@ -1390,6 +1378,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-02 14:54:35"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Nix",
+    "last_kill": "2026-12-03T02:08:31+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-07T06:13:31+02:00",
+    "latest_spawn": "2026-12-07T20:08:31+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-02 21:08:31"
   },
   {
     "server": "Sv17",
