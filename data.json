@@ -84,18 +84,6 @@
     "raw_date": "2026-11-28 10:32:18"
   },
   {
-    "server": "Sv4",
-    "boss": "Nix",
-    "last_kill": "2026-11-28T15:30:21+02:00",
-    "killer": "PEGAOVEIO",
-    "earliest_spawn": "2026-12-02T19:35:21+02:00",
-    "latest_spawn": "2026-12-03T09:30:21+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:30:21"
-  },
-  {
     "server": "Sv9",
     "boss": "Nix",
     "last_kill": "2026-11-28T15:31:54+02:00",
@@ -1378,6 +1366,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-03 01:17:48"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Nix",
+    "last_kill": "2026-12-03T06:19:17+02:00",
+    "killer": "MataTolos",
+    "earliest_spawn": "2026-12-07T10:24:17+02:00",
+    "latest_spawn": "2026-12-08T00:19:17+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 01:19:17"
   },
   {
     "server": "Sv5",
