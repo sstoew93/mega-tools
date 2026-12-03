@@ -470,7 +470,7 @@ function initBot() {
                 
                     let isAuthorizedUser = isAnnouncement;
 
-                    const customChannel = ["junyorrgames", "xspeeedz10", "tchulla96"];
+                    const customChannel = ["junyorrgames", "xspeeedz10", "tchulla96", "zmurilao"];
                     if (customChannel.includes(channel)) {
                         isAuthorizedUser = isBroadcaster || isModerator || isAnnouncement;
                     }
