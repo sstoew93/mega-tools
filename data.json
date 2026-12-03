@@ -36,18 +36,6 @@
     "raw_date": "2026-11-28 10:31:54"
   },
   {
-    "server": "Sv2",
-    "boss": "Nix",
-    "last_kill": "2026-11-28T15:38:16+02:00",
-    "killer": "SkH0mero",
-    "earliest_spawn": "2026-12-02T19:43:16+02:00",
-    "latest_spawn": "2026-12-03T09:38:16+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:38:16"
-  },
-  {
     "server": "Sv8",
     "boss": "Selupan",
     "last_kill": "2026-12-01T11:41:41+02:00",
@@ -1342,6 +1330,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-02 21:50:27"
+  },
+  {
+    "server": "Sv2",
+    "boss": "Nix",
+    "last_kill": "2026-12-03T09:12:52+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-07T13:17:52+02:00",
+    "latest_spawn": "2026-12-08T03:12:52+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 04:12:52"
   },
   {
     "server": "Sv10",
