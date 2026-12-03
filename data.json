@@ -24,18 +24,6 @@
     "raw_date": "2026-11-28 10:14:40"
   },
   {
-    "server": "Sv15",
-    "boss": "God of Darkness",
-    "last_kill": "2026-11-28T15:18:33+02:00",
-    "killer": "Teachers",
-    "earliest_spawn": "2026-12-03T01:18:33+02:00",
-    "latest_spawn": "2026-12-05T15:18:33+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:18:33"
-  },
-  {
     "server": "Sv11",
     "boss": "God of Darkness",
     "last_kill": "2026-11-28T15:19:34+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-03 19:01:02"
+  },
+  {
+    "server": "Sv15",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-04T00:48:16+02:00",
+    "killer": "NoFeArSLAY",
+    "earliest_spawn": "2026-12-08T10:48:16+02:00",
+    "latest_spawn": "2026-12-11T00:48:16+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 19:48:16"
   }
 ]
