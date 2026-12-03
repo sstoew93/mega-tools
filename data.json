@@ -12,18 +12,6 @@
     "raw_date": "2026-11-30 10:29:02"
   },
   {
-    "server": "Sv6",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-11-28T15:20:40+02:00",
-    "killer": "AfricaTwin",
-    "earliest_spawn": "2026-12-02T13:20:40+02:00",
-    "latest_spawn": "2026-12-06T05:20:40+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:20:40"
-  },
-  {
     "server": "Sv9",
     "boss": "Nix",
     "last_kill": "2026-11-28T15:31:54+02:00",
@@ -1270,6 +1258,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-02 15:49:30"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-03T09:15:11+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-07T07:15:11+02:00",
+    "latest_spawn": "2026-12-10T23:15:11+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 04:15:11"
   },
   {
     "server": "Sv18",
