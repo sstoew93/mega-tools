@@ -24,18 +24,6 @@
     "raw_date": "2026-11-28 10:14:40"
   },
   {
-    "server": "Sv4",
-    "boss": "God of Darkness",
-    "last_kill": "2026-11-28T15:17:46+02:00",
-    "killer": "TrangPig",
-    "earliest_spawn": "2026-12-03T01:17:46+02:00",
-    "latest_spawn": "2026-12-05T15:17:46+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:17:46"
-  },
-  {
     "server": "Sv15",
     "boss": "God of Darkness",
     "last_kill": "2026-11-28T15:18:33+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-03 18:48:32"
+  },
+  {
+    "server": "Sv4",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-04T00:01:02+02:00",
+    "killer": "SummGOT",
+    "earliest_spawn": "2026-12-08T10:01:02+02:00",
+    "latest_spawn": "2026-12-11T00:01:02+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 19:01:02"
   }
 ]
