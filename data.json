@@ -204,18 +204,6 @@
     "raw_date": "2026-11-28 10:14:40"
   },
   {
-    "server": "Sv10",
-    "boss": "God of Darkness",
-    "last_kill": "2026-11-28T15:15:39+02:00",
-    "killer": "Longwang1",
-    "earliest_spawn": "2026-12-03T01:15:39+02:00",
-    "latest_spawn": "2026-12-05T15:15:39+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:15:39"
-  },
-  {
     "server": "Sv8",
     "boss": "God of Darkness",
     "last_kill": "2026-11-28T15:16:25+02:00",
@@ -1402,5 +1390,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-02 21:50:27"
+  },
+  {
+    "server": "Sv10",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-03T06:10:24+02:00",
+    "killer": "XxVILLEGAS",
+    "earliest_spawn": "2026-12-07T16:10:24+02:00",
+    "latest_spawn": "2026-12-10T06:10:24+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 01:10:24"
   }
 ]
