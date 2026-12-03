@@ -511,7 +511,7 @@ function initBot() {
                     }
 
                     if (isAuthorizedUser && !isSequenceRunning) {
-                        const matchedTrigger = botConfig.triggers.find(t => lowerText.includes(t));
+                        const matchedTrigger = botConfig.triggers.find(t => text.includes(t));
                     
                         if (matchedTrigger) {
                             // Pass 'text' so the embedded chat receives the full winner message
