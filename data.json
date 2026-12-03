@@ -24,18 +24,6 @@
     "raw_date": "2026-12-01 06:41:41"
   },
   {
-    "server": "Sv10",
-    "boss": "Nix",
-    "last_kill": "2026-11-28T18:23:53+02:00",
-    "killer": "XxVILLEGAS",
-    "earliest_spawn": "2026-12-02T22:28:53+02:00",
-    "latest_spawn": "2026-12-03T12:23:53+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 13:23:53"
-  },
-  {
     "server": "Sv19",
     "boss": "Selupan",
     "last_kill": "2026-12-01T14:17:18+02:00",
@@ -1342,6 +1330,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-03 02:21:07"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nix",
+    "last_kill": "2026-12-03T13:47:50+02:00",
+    "killer": "XxVILLEGAS",
+    "earliest_spawn": "2026-12-07T17:52:50+02:00",
+    "latest_spawn": "2026-12-08T07:47:50+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 08:47:50"
   },
   {
     "server": "Sv14",
