@@ -487,21 +487,24 @@ function initBot() {
                         if (!commandCooldowns[channel][command] || now > commandCooldowns[channel][command]) {
                             if (!commandTracker[channel][command]) commandTracker[channel][command] = [];
                         
-                            commandTracker[channel][command] = commandTracker[channel][command].filter(ts => now - ts < 60000);
+                            // HOLD FOR 5 MINUTES: 5 minutes * 60 seconds * 1000 milliseconds = 300,000
+                            commandTracker[channel][command] = commandTracker[channel][command].filter(ts => now - ts < 300000);
                             commandTracker[channel][command].push(now);
-                        
+                            
+                            // Debug log so you can see it counting
+                            log(`[Tracker] ${channel} | ${command} | Count: ${commandTracker[channel][command].length}/5`);
+
                             if (commandTracker[channel][command].length >= 5) {
                                 if (canSendMessage()) {
                                     chatSocket.send(`PRIVMSG #${channel} :${command}`);
                                     replyTimestamps.push(now);
                                 
+                                    // Cooldown after sending (keeps it at 1 minute so it doesn't spam itself)
                                     commandCooldowns[channel][command] = now + 60000; 
                                     commandTracker[channel][command] = []; 
                                 
                                     log(`🚀 Echoed "${command}" in #${channel} (Spam detected)`);
                                     if (typeof addStat === 'function') addStat('spam');
-
-                                    // Note: Spam echo is NOT added to UI here (Sequences only)
 
                                 } else {
                                     log(`⚠️ Rate limit hit. Could not echo "${command}" in #${channel}`);
