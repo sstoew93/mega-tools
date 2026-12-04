@@ -488,6 +488,7 @@ function initBot() {
                         
                             commandTracker[channel][command] = commandTracker[channel][command].filter(ts => now - ts < 300000);
                             commandTracker[channel][command].push(now);
+                            console.log(`[Tracker] ${channel} | ${command} | Count: ${commandTracker[channel][command].length}/5`);
                         
                             if (commandTracker[channel][command].length >= 5) {
                                 if (canSendMessage()) {
