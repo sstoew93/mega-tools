@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv8",
-    "boss": "Selupan",
-    "last_kill": "2026-12-01T11:41:41+02:00",
-    "killer": "PiperSL",
-    "earliest_spawn": "2026-12-02T21:41:41+02:00",
-    "latest_spawn": "2026-12-02T21:41:41+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-01 06:41:41"
-  },
-  {
     "server": "Sv1",
     "boss": "God of Darkness",
     "last_kill": "2026-11-28T15:14:40+02:00",
@@ -46,18 +34,6 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-02 16:54:54"
-  },
-  {
-    "server": "Sv7",
-    "boss": "Selupan",
-    "last_kill": "2026-12-02T21:54:55+02:00",
-    "killer": "SrOchoa",
-    "earliest_spawn": "2026-12-04T07:54:55+02:00",
-    "latest_spawn": "2026-12-04T07:54:55+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-02 16:54:55"
   },
   {
     "server": "Sv10",
@@ -610,6 +586,30 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-04 03:00:57"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Selupan",
+    "last_kill": "2026-12-04T08:01:58+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-05T18:01:58+02:00",
+    "latest_spawn": "2026-12-05T18:01:58+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-04 03:01:58"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Selupan",
+    "last_kill": "2026-12-04T08:02:27+02:00",
+    "killer": "JohnteXDL",
+    "earliest_spawn": "2026-12-05T18:02:27+02:00",
+    "latest_spawn": "2026-12-05T18:02:27+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-04 03:02:27"
   },
   {
     "server": "Sv10",
