@@ -24,18 +24,6 @@
     "raw_date": "2026-11-28 10:14:40"
   },
   {
-    "server": "Sv11",
-    "boss": "God of Darkness",
-    "last_kill": "2026-11-28T15:19:34+02:00",
-    "killer": "joiuda",
-    "earliest_spawn": "2026-12-03T01:19:34+02:00",
-    "latest_spawn": "2026-12-05T15:19:34+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-11-28 10:19:34"
-  },
-  {
     "server": "Sv19",
     "boss": "Nix",
     "last_kill": "2026-11-29T17:20:56+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-03 23:00:14"
+  },
+  {
+    "server": "Sv11",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-04T04:20:50+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-08T14:20:50+02:00",
+    "latest_spawn": "2026-12-11T04:20:50+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-03 23:20:50"
   }
 ]
