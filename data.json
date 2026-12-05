@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv7",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-02T04:12:51+02:00",
-    "killer": "MIQUEIAS40",
-    "earliest_spawn": "2026-12-05T16:47:51+02:00",
-    "latest_spawn": "2026-12-05T16:47:51+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-01 23:12:51"
-  },
-  {
     "server": "Sv4",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-02T04:13:38+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-05 11:49:30"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-05T16:50:54+02:00",
+    "killer": "TORIANO",
+    "earliest_spawn": "2026-12-09T05:25:54+02:00",
+    "latest_spawn": "2026-12-09T05:25:54+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-05 11:50:54"
   },
   {
     "server": "Sv1",
