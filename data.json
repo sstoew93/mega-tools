@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv8",
-    "boss": "Selupan",
-    "last_kill": "2026-12-04T08:01:58+02:00",
-    "killer": "XxJEYSERxX",
-    "earliest_spawn": "2026-12-05T18:01:58+02:00",
-    "latest_spawn": "2026-12-05T18:01:58+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-04 03:01:58"
-  },
-  {
     "server": "Sv7",
     "boss": "Selupan",
     "last_kill": "2026-12-04T08:02:27+02:00",
@@ -658,6 +646,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-05 13:06:47"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Selupan",
+    "last_kill": "2026-12-05T18:08:04+02:00",
+    "killer": "JohnteXDL",
+    "earliest_spawn": "2026-12-07T04:08:04+02:00",
+    "latest_spawn": "2026-12-07T04:08:04+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-05 13:08:04"
   },
   {
     "server": "Sv11",
