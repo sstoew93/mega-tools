@@ -1,18 +1,6 @@
 [
   {
     "server": "Sv19",
-    "boss": "Selupan",
-    "last_kill": "2026-12-03T16:13:23+02:00",
-    "killer": "ShaiNaa",
-    "earliest_spawn": "2026-12-05T02:13:23+02:00",
-    "latest_spawn": "2026-12-05T02:13:23+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-03 11:13:23"
-  },
-  {
-    "server": "Sv19",
     "boss": "Nightmare",
     "last_kill": "2026-12-03T18:00:21+02:00",
     "killer": "CaneCorso",
@@ -814,6 +802,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-02 08:17:40"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Selupan",
+    "last_kill": "2026-12-05T02:17:17+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-06T12:17:17+02:00",
+    "latest_spawn": "2026-12-06T12:17:17+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-04 21:17:17"
   },
   {
     "server": "Sv14",
