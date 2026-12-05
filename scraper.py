@@ -13,7 +13,7 @@ BOSS_TIMES = {
     "Lord of Ferea": {"min": 94 * 60, "max": (182 * 60)},
     "Lord Silvester": {"min": (93 * 60) + 5, "max": (93 * 60) + 5}, 
     "Selupan": {"min": 34 * 60, "max": 34 * 60},
-    "Nightmare": {"min": (40 * 60) + 55, "max": (40 * 60) + 45},
+    "Nightmare": {"min": (41 * 60), "max": (41 * 60)},
     "Nix": {"min": (100 * 60) + 5, "max": 114 * 60}            
 }
 
