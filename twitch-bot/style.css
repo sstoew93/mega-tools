@@ -148,7 +148,7 @@ a, button, input, select, input[type="range"] { cursor: url('../images/cursor2.c
 /* --- CLEAR LOG BUTTON --- */
 .clear-log-container {
     display: flex;
-    justify-content: flex-end;
+    justify-content: space-between;
     margin-top: 10px;
 }
 
