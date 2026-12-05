@@ -1,29 +1,5 @@
 [
   {
-    "server": "Sv10",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-02T04:09:01+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2026-12-05T16:44:01+02:00",
-    "latest_spawn": "2026-12-05T16:44:01+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-01 23:09:01"
-  },
-  {
-    "server": "Sv9",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-02T04:09:57+02:00",
-    "killer": "TORIANO",
-    "earliest_spawn": "2026-12-05T16:44:57+02:00",
-    "latest_spawn": "2026-12-05T16:44:57+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-01 23:09:57"
-  },
-  {
     "server": "Sv3",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-02T04:10:39+02:00",
@@ -1366,6 +1342,30 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-05 11:45:45"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-05T16:46:57+02:00",
+    "killer": "Sacakaka",
+    "earliest_spawn": "2026-12-09T05:21:57+02:00",
+    "latest_spawn": "2026-12-09T05:21:57+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-05 11:46:57"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-05T16:47:06+02:00",
+    "killer": "Collette",
+    "earliest_spawn": "2026-12-09T05:22:06+02:00",
+    "latest_spawn": "2026-12-09T05:22:06+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-05 11:47:06"
   },
   {
     "server": "Sv1",
