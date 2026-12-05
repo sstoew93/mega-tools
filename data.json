@@ -12,18 +12,6 @@
     "raw_date": "2026-12-04 03:14:00"
   },
   {
-    "server": "Sv10",
-    "boss": "Selupan",
-    "last_kill": "2026-12-04T08:42:00+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2026-12-05T18:42:00+02:00",
-    "latest_spawn": "2026-12-05T18:42:00+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-04 03:42:00"
-  },
-  {
     "server": "Sv2",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-02T12:26:53+02:00",
@@ -718,6 +706,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-02 21:11:05"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Selupan",
+    "last_kill": "2026-12-05T20:16:20+02:00",
+    "killer": "Collette",
+    "earliest_spawn": "2026-12-07T06:16:20+02:00",
+    "latest_spawn": "2026-12-07T06:16:20+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-05 15:16:20"
   },
   {
     "server": "Sv1",
