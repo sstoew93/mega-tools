@@ -149,6 +149,7 @@ a, button, input, select, input[type="range"] { cursor: url('../images/cursor2.c
 .clear-log-container {
     display: flex;
     justify-content: space-between;
+    width: 55%;
     margin-top: 10px;
 }
 
@@ -210,7 +211,7 @@ input[type=number] { -moz-appearance: textfield; }
     border-radius: 12px;
     display: flex;
     flex-direction: column;
-    height: 350px;
+    height: 400px;
     margin-top: 15px;
     overflow: hidden;
 }
