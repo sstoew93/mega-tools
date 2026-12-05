@@ -123,6 +123,7 @@ a, button, input, select, input[type="range"] { cursor: url('../images/cursor2.c
     background: #18181b; 
     border-left: 4px solid #3f3f46; /* Default grey */
     padding: 16px;
+    width: 55%;
     border-radius: 8px; 
     font-family: monospace; 
     font-size: 14px; 
@@ -149,7 +150,6 @@ a, button, input, select, input[type="range"] { cursor: url('../images/cursor2.c
 .clear-log-container {
     display: flex;
     justify-content: space-between;
-    width: 55%;
     margin-top: 10px;
 }
 
