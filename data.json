@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv11",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-02T13:17:40+02:00",
-    "killer": "BoyDatCang",
-    "earliest_spawn": "2026-12-06T10:22:40+02:00",
-    "latest_spawn": "2026-12-06T10:22:40+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-02 08:17:40"
-  },
-  {
     "server": "Sv19",
     "boss": "Selupan",
     "last_kill": "2026-12-05T02:17:17+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-06 04:58:30"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-06T10:26:44+02:00",
+    "killer": "Datebook",
+    "earliest_spawn": "2026-12-10T07:31:44+02:00",
+    "latest_spawn": "2026-12-10T07:31:44+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-06 05:26:44"
   }
 ]
