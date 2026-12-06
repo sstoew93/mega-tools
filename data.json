@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv19",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-02T12:44:03+02:00",
-    "killer": "Sacakaka",
-    "earliest_spawn": "2026-12-06T09:49:03+02:00",
-    "latest_spawn": "2026-12-06T09:49:03+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-02 07:44:03"
-  },
-  {
     "server": "Sv16",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-02T12:48:05+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-06 04:53:28"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-06T09:54:56+02:00",
+    "killer": "SurnTiTi",
+    "earliest_spawn": "2026-12-10T06:59:56+02:00",
+    "latest_spawn": "2026-12-10T06:59:56+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-06 04:54:56"
   }
 ]
