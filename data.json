@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv18",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-02T12:30:28+02:00",
-    "killer": "HaDaBest",
-    "earliest_spawn": "2026-12-06T09:35:28+02:00",
-    "latest_spawn": "2026-12-06T09:35:28+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-02 07:30:28"
-  },
-  {
     "server": "Sv8",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-02T12:30:45+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-06 04:34:50"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-06T09:38:23+02:00",
+    "killer": "LiamHuynh",
+    "earliest_spawn": "2026-12-10T06:43:23+02:00",
+    "latest_spawn": "2026-12-10T06:43:23+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-06 04:38:23"
   }
 ]
