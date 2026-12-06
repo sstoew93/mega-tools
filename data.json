@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv14",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-02T12:37:00+02:00",
-    "killer": "KinglsBack",
-    "earliest_spawn": "2026-12-06T09:42:00+02:00",
-    "latest_spawn": "2026-12-06T09:42:00+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-02 07:37:00"
-  },
-  {
     "server": "Sv1",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-02T12:39:15+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-06 04:43:50"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-06T09:44:59+02:00",
+    "killer": "SurnTiTi",
+    "earliest_spawn": "2026-12-10T06:49:59+02:00",
+    "latest_spawn": "2026-12-10T06:49:59+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-06 04:44:59"
   }
 ]
