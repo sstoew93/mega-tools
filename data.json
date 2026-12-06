@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv7",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-02T12:34:51+02:00",
-    "killer": "ARESTX",
-    "earliest_spawn": "2026-12-06T09:39:51+02:00",
-    "latest_spawn": "2026-12-06T09:39:51+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-02 07:34:51"
-  },
-  {
     "server": "Sv6",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-02T12:35:45+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-06 04:41:49"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-06T09:43:10+02:00",
+    "killer": "PinkMoon",
+    "earliest_spawn": "2026-12-10T06:48:10+02:00",
+    "latest_spawn": "2026-12-10T06:48:10+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-06 04:43:10"
   }
 ]
