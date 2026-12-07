@@ -72,18 +72,6 @@
     "raw_date": "2026-12-02 21:50:27"
   },
   {
-    "server": "Sv10",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-05T20:04:22+02:00",
-    "killer": "FMKDivine",
-    "earliest_spawn": "2026-12-07T13:04:22+02:00",
-    "latest_spawn": "2026-12-07T13:04:22+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-05 15:04:22"
-  },
-  {
     "server": "Sv9",
     "boss": "Nix",
     "last_kill": "2026-12-03T09:50:33+02:00",
@@ -862,6 +850,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-05 15:15:42"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-07T18:44:17+02:00",
+    "killer": "FMKDivine",
+    "earliest_spawn": "2026-12-09T11:44:17+02:00",
+    "latest_spawn": "2026-12-09T11:44:17+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-07 13:44:17"
   },
   {
     "server": "Sv2",
