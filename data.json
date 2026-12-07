@@ -24,18 +24,6 @@
     "raw_date": "2026-12-02 15:49:30"
   },
   {
-    "server": "Sv16",
-    "boss": "Nix",
-    "last_kill": "2026-12-03T06:22:33+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-07T10:27:33+02:00",
-    "latest_spawn": "2026-12-08T00:22:33+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-03 01:22:33"
-  },
-  {
     "server": "Sv5",
     "boss": "God of Darkness",
     "last_kill": "2026-12-03T02:50:27+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-07 17:26:00"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Nix",
+    "last_kill": "2026-12-07T23:32:12+02:00",
+    "killer": "PinkKitty",
+    "earliest_spawn": "2026-12-12T03:37:12+02:00",
+    "latest_spawn": "2026-12-12T17:32:12+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-07 18:32:12"
   },
   {
     "server": "Sv14",
