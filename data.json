@@ -132,18 +132,6 @@
     "raw_date": "2026-12-03 08:47:50"
   },
   {
-    "server": "Sv14",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-03T10:20:32+02:00",
-    "killer": "PinkMoon",
-    "earliest_spawn": "2026-12-07T20:20:32+02:00",
-    "latest_spawn": "2026-12-10T10:20:32+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-03 05:20:32"
-  },
-  {
     "server": "Sv3",
     "boss": "God of Darkness",
     "last_kill": "2026-12-03T10:32:33+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-07 13:21:44"
+  },
+  {
+    "server": "Sv14",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-07T20:19:45+02:00",
+    "killer": "Cozmos",
+    "earliest_spawn": "2026-12-12T06:19:45+02:00",
+    "latest_spawn": "2026-12-14T20:19:45+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-07 15:19:45"
   }
 ]
