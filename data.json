@@ -24,18 +24,6 @@
     "raw_date": "2026-12-02 21:50:27"
   },
   {
-    "server": "Sv9",
-    "boss": "Nix",
-    "last_kill": "2026-12-03T09:50:33+02:00",
-    "killer": "PinkKitty",
-    "earliest_spawn": "2026-12-07T13:55:33+02:00",
-    "latest_spawn": "2026-12-08T03:50:33+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-03 04:50:33"
-  },
-  {
     "server": "Sv10",
     "boss": "God of Darkness",
     "last_kill": "2026-12-03T06:10:24+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-07 15:19:45"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Nix",
+    "last_kill": "2026-12-08T06:02:58+02:00",
+    "killer": "Zlostar",
+    "earliest_spawn": "2026-12-12T10:07:58+02:00",
+    "latest_spawn": "2026-12-13T00:02:58+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-08 01:02:58"
   },
   {
     "server": "Sv2",
