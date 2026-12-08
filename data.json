@@ -72,18 +72,6 @@
     "raw_date": "2026-12-03 07:21:51"
   },
   {
-    "server": "Sv16",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-03T23:48:32+02:00",
-    "killer": "PinkMoon",
-    "earliest_spawn": "2026-12-08T09:48:32+02:00",
-    "latest_spawn": "2026-12-10T23:48:32+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-03 18:48:32"
-  },
-  {
     "server": "Sv19",
     "boss": "God of Darkness",
     "last_kill": "2026-12-04T04:00:14+02:00",
@@ -94,18 +82,6 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-03 23:00:14"
-  },
-  {
-    "server": "Sv1",
-    "boss": "Selupan",
-    "last_kill": "2026-12-07T04:16:50+02:00",
-    "killer": "NoFeArSLAY",
-    "earliest_spawn": "2026-12-08T14:16:50+02:00",
-    "latest_spawn": "2026-12-08T14:16:50+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-06 23:16:50"
   },
   {
     "server": "Sv7",
@@ -744,6 +720,18 @@
     "raw_date": "2026-12-08 09:29:30"
   },
   {
+    "server": "Sv1",
+    "boss": "Selupan",
+    "last_kill": "2026-12-08T14:34:49+02:00",
+    "killer": "PinkMoon",
+    "earliest_spawn": "2026-12-10T00:34:49+02:00",
+    "latest_spawn": "2026-12-10T00:34:49+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-08 09:34:49"
+  },
+  {
     "server": "Sv2",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-06T09:34:50+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-08 09:01:59"
+  },
+  {
+    "server": "Sv16",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-08T14:34:46+02:00",
+    "killer": "VAMPETAA",
+    "earliest_spawn": "2026-12-13T00:34:46+02:00",
+    "latest_spawn": "2026-12-15T14:34:46+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-08 09:34:46"
   }
 ]
