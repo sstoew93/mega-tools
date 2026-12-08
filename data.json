@@ -84,18 +84,6 @@
     "raw_date": "2026-12-03 18:48:32"
   },
   {
-    "server": "Sv3",
-    "boss": "Selupan",
-    "last_kill": "2026-12-07T03:59:21+02:00",
-    "killer": "PinkMoon",
-    "earliest_spawn": "2026-12-08T13:59:21+02:00",
-    "latest_spawn": "2026-12-08T13:59:21+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-06 22:59:21"
-  },
-  {
     "server": "Sv19",
     "boss": "God of Darkness",
     "last_kill": "2026-12-04T04:00:14+02:00",
@@ -742,6 +730,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-08 09:04:32"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Selupan",
+    "last_kill": "2026-12-08T14:05:45+02:00",
+    "killer": "Cozmos",
+    "earliest_spawn": "2026-12-10T00:05:45+02:00",
+    "latest_spawn": "2026-12-10T00:05:45+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-08 09:05:45"
   },
   {
     "server": "Sv2",
