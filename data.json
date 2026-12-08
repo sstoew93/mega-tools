@@ -12,18 +12,6 @@
     "raw_date": "2026-12-02 15:49:30"
   },
   {
-    "server": "Sv8",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-03T06:32:41+02:00",
-    "killer": "Kasperiano",
-    "earliest_spawn": "2026-12-07T16:32:41+02:00",
-    "latest_spawn": "2026-12-10T06:32:41+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-03 01:32:41"
-  },
-  {
     "server": "Sv6",
     "boss": "God of Darkness",
     "last_kill": "2026-12-03T07:21:07+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-08 13:36:59"
+  },
+  {
+    "server": "Sv8",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-08T19:17:10+02:00",
+    "killer": "JamaLdw",
+    "earliest_spawn": "2026-12-13T05:17:10+02:00",
+    "latest_spawn": "2026-12-15T19:17:10+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-08 14:17:10"
   }
 ]
