@@ -48,18 +48,6 @@
     "raw_date": "2026-12-07 02:07:44"
   },
   {
-    "server": "Sv18",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-07T07:10:18+02:00",
-    "killer": "DraftsStun",
-    "earliest_spawn": "2026-12-09T00:10:18+02:00",
-    "latest_spawn": "2026-12-09T00:10:18+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-07 02:10:18"
-  },
-  {
     "server": "Sv5",
     "boss": "Nightmare",
     "last_kill": "2026-12-07T07:27:49+02:00",
@@ -874,6 +862,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-08 19:11:17"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-09T00:14:06+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-10T17:14:06+02:00",
+    "latest_spawn": "2026-12-10T17:14:06+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-08 19:14:06"
   },
   {
     "server": "Sv15",
