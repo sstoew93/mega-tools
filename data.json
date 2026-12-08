@@ -36,18 +36,6 @@
     "raw_date": "2026-12-03 23:00:14"
   },
   {
-    "server": "Sv2",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-07T06:40:29+02:00",
-    "killer": "Zlostar",
-    "earliest_spawn": "2026-12-08T23:40:29+02:00",
-    "latest_spawn": "2026-12-08T23:40:29+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-07 01:40:29"
-  },
-  {
     "server": "Sv4",
     "boss": "Nightmare",
     "last_kill": "2026-12-07T06:45:49+02:00",
@@ -874,6 +862,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-08 18:31:34"
+  },
+  {
+    "server": "Sv2",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-08T23:41:36+02:00",
+    "killer": "Next1012",
+    "earliest_spawn": "2026-12-10T16:41:36+02:00",
+    "latest_spawn": "2026-12-10T16:41:36+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-08 18:41:36"
   },
   {
     "server": "Sv15",
