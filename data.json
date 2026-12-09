@@ -12,18 +12,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv3",
-    "boss": "Selupan",
-    "last_kill": "2026-12-08T14:05:45+02:00",
-    "killer": "Cozmos",
-    "earliest_spawn": "2026-12-10T00:05:45+02:00",
-    "latest_spawn": "2026-12-10T00:05:45+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-08 09:05:45"
-  },
-  {
     "server": "Sv14",
     "boss": "Selupan",
     "last_kill": "2026-12-08T14:07:02+02:00",
@@ -778,6 +766,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-09 19:10:06"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Selupan",
+    "last_kill": "2026-12-10T00:11:20+02:00",
+    "killer": "Zlostar",
+    "earliest_spawn": "2026-12-11T10:11:20+02:00",
+    "latest_spawn": "2026-12-11T10:11:20+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 19:11:20"
   },
   {
     "server": "Sv5",
