@@ -48,18 +48,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv10",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-07T18:44:17+02:00",
-    "killer": "FMKDivine",
-    "earliest_spawn": "2026-12-09T11:44:17+02:00",
-    "latest_spawn": "2026-12-09T11:44:17+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-07 13:44:17"
-  },
-  {
     "server": "Sv18",
     "boss": "Selupan",
     "last_kill": "2026-12-08T14:01:53+02:00",
@@ -754,6 +742,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-07 02:45:47"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-09T13:31:51+02:00",
+    "killer": "XxVILLEGAS",
+    "earliest_spawn": "2026-12-11T06:31:51+02:00",
+    "latest_spawn": "2026-12-11T06:31:51+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 08:31:51"
   },
   {
     "server": "Sv2",
