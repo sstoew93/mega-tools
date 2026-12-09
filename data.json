@@ -84,18 +84,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv4",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-05T16:54:40+02:00",
-    "killer": "Veilet",
-    "earliest_spawn": "2026-12-09T05:29:40+02:00",
-    "latest_spawn": "2026-12-09T05:29:40+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-05 11:54:40"
-  },
-  {
     "server": "Sv11",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-05T17:41:22+02:00",
@@ -1258,6 +1246,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-09 00:29:55"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-09T05:31:22+02:00",
+    "killer": "TORIANO",
+    "earliest_spawn": "2026-12-12T18:06:22+02:00",
+    "latest_spawn": "2026-12-12T18:06:22+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 00:31:22"
   },
   {
     "server": "Sv4",
