@@ -12,18 +12,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv5",
-    "boss": "Selupan",
-    "last_kill": "2026-12-08T14:14:49+02:00",
-    "killer": "PinkMoon",
-    "earliest_spawn": "2026-12-10T00:14:49+02:00",
-    "latest_spawn": "2026-12-10T00:14:49+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-08 09:14:49"
-  },
-  {
     "server": "Sv9",
     "boss": "Selupan",
     "last_kill": "2026-12-08T14:17:02+02:00",
@@ -778,6 +766,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-09 19:16:01"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Selupan",
+    "last_kill": "2026-12-10T00:19:25+02:00",
+    "killer": "Cozmos",
+    "earliest_spawn": "2026-12-11T10:19:25+02:00",
+    "latest_spawn": "2026-12-11T10:19:25+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 19:19:25"
   },
   {
     "server": "Sv5",
