@@ -48,18 +48,6 @@
     "raw_date": "2026-12-07 06:43:06"
   },
   {
-    "server": "Sv11",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-07T11:51:15+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-09T04:51:15+02:00",
-    "latest_spawn": "2026-12-09T04:51:15+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-07 06:51:15"
-  },
-  {
     "server": "Sv1",
     "boss": "God of Darkness",
     "last_kill": "2026-12-04T19:27:07+02:00",
@@ -70,18 +58,6 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-04 14:27:07"
-  },
-  {
-    "server": "Sv11",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-05T17:41:22+02:00",
-    "killer": "MacKgorBan",
-    "earliest_spawn": "2026-12-09T06:16:22+02:00",
-    "latest_spawn": "2026-12-09T06:16:22+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-05 12:41:22"
   },
   {
     "server": "Sv19",
@@ -696,6 +672,18 @@
     "raw_date": "2026-12-09 01:00:32"
   },
   {
+    "server": "Sv11",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-09T06:21:23+02:00",
+    "killer": "FMKDivine",
+    "earliest_spawn": "2026-12-10T23:21:23+02:00",
+    "latest_spawn": "2026-12-10T23:21:23+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 01:21:23"
+  },
+  {
     "server": "Sv17",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-07T02:34:27+02:00",
@@ -1258,6 +1246,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-09 00:31:22"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-09T06:20:44+02:00",
+    "killer": "MacKgorBan",
+    "earliest_spawn": "2026-12-12T18:55:44+02:00",
+    "latest_spawn": "2026-12-12T18:55:44+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 01:20:44"
   },
   {
     "server": "Sv4",
