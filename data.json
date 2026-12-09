@@ -48,18 +48,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv19",
-    "boss": "Selupan",
-    "last_kill": "2026-12-07T23:40:32+02:00",
-    "killer": "PinkKitty",
-    "earliest_spawn": "2026-12-09T09:40:32+02:00",
-    "latest_spawn": "2026-12-09T09:40:32+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-07 18:40:32"
-  },
-  {
     "server": "Sv10",
     "boss": "Nightmare",
     "last_kill": "2026-12-07T18:44:17+02:00",
@@ -622,6 +610,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-08 19:28:09"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Selupan",
+    "last_kill": "2026-12-09T09:48:32+02:00",
+    "killer": "HURRIz",
+    "earliest_spawn": "2026-12-10T19:48:32+02:00",
+    "latest_spawn": "2026-12-10T19:48:32+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 04:48:32"
   },
   {
     "server": "Sv15",
