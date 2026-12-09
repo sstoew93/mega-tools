@@ -72,18 +72,6 @@
     "raw_date": "2026-12-07 06:55:20"
   },
   {
-    "server": "Sv17",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-05T16:35:59+02:00",
-    "killer": "TORIANO",
-    "earliest_spawn": "2026-12-09T05:10:59+02:00",
-    "latest_spawn": "2026-12-09T05:10:59+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-05 11:35:59"
-  },
-  {
     "server": "Sv1",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-05T16:38:02+02:00",
@@ -1258,6 +1246,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-07 21:07:34"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-09T05:16:04+02:00",
+    "killer": "GatlingGun",
+    "earliest_spawn": "2026-12-12T17:51:04+02:00",
+    "latest_spawn": "2026-12-12T17:51:04+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-09 00:16:04"
   },
   {
     "server": "Sv4",
