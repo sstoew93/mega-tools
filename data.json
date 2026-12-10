@@ -24,18 +24,6 @@
     "raw_date": "2026-12-06 04:47:13"
   },
   {
-    "server": "Sv3",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-06T09:49:22+02:00",
-    "killer": "GreenTree",
-    "earliest_spawn": "2026-12-10T06:54:22+02:00",
-    "latest_spawn": "2026-12-10T06:54:22+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-06 04:49:22"
-  },
-  {
     "server": "Sv10",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-06T09:49:53+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-10 01:52:58"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-10T06:57:23+02:00",
+    "killer": "EnolaHomes",
+    "earliest_spawn": "2026-12-14T04:02:23+02:00",
+    "latest_spawn": "2026-12-14T04:02:23+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-10 01:57:23"
   },
   {
     "server": "Sv19",
