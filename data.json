@@ -12,18 +12,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv6",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-06T09:43:50+02:00",
-    "killer": "AOITop1",
-    "earliest_spawn": "2026-12-10T06:48:50+02:00",
-    "latest_spawn": "2026-12-10T06:48:50+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-06 04:43:50"
-  },
-  {
     "server": "Sv14",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-06T09:44:59+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-10 01:51:08"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-10T06:51:52+02:00",
+    "killer": "KingKnut",
+    "earliest_spawn": "2026-12-14T03:56:52+02:00",
+    "latest_spawn": "2026-12-14T03:56:52+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-10 01:51:52"
   },
   {
     "server": "Sv19",
