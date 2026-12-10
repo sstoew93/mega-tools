@@ -12,18 +12,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv3",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-09T00:28:09+02:00",
-    "killer": "CarPeDiem7",
-    "earliest_spawn": "2026-12-10T17:28:09+02:00",
-    "latest_spawn": "2026-12-10T17:28:09+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-08 19:28:09"
-  },
-  {
     "server": "Sv19",
     "boss": "Selupan",
     "last_kill": "2026-12-09T09:48:32+02:00",
@@ -802,6 +790,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-10 12:38:18"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-10T17:39:56+02:00",
+    "killer": "Zlostar",
+    "earliest_spawn": "2026-12-12T10:39:56+02:00",
+    "latest_spawn": "2026-12-12T10:39:56+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-10 12:39:56"
   },
   {
     "server": "Sv2",
