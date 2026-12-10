@@ -12,18 +12,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv16",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-06T09:58:30+02:00",
-    "killer": "PinkMoon",
-    "earliest_spawn": "2026-12-10T07:03:30+02:00",
-    "latest_spawn": "2026-12-10T07:03:30+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-06 04:58:30"
-  },
-  {
     "server": "Sv11",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-06T10:26:44+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-10 02:06:17"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-10T07:06:31+02:00",
+    "killer": "Cuervo",
+    "earliest_spawn": "2026-12-14T04:11:31+02:00",
+    "latest_spawn": "2026-12-14T04:11:31+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-10 02:06:31"
   },
   {
     "server": "Sv19",
