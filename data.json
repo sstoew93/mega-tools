@@ -12,18 +12,6 @@
     "raw_date": "2026-12-04 14:27:07"
   },
   {
-    "server": "Sv14",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-08T23:09:16+02:00",
-    "killer": "Next1012",
-    "earliest_spawn": "2026-12-10T16:09:16+02:00",
-    "latest_spawn": "2026-12-10T16:09:16+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-08 18:09:16"
-  },
-  {
     "server": "Sv17",
     "boss": "Nightmare",
     "last_kill": "2026-12-08T23:28:53+02:00",
@@ -790,6 +778,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-10 10:59:12"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-10T16:10:21+02:00",
+    "killer": "XXrolandXX",
+    "earliest_spawn": "2026-12-12T09:10:21+02:00",
+    "latest_spawn": "2026-12-12T09:10:21+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-10 11:10:21"
   },
   {
     "server": "Sv9",
