@@ -12,18 +12,6 @@
     "raw_date": "2026-12-06 18:56:33"
   },
   {
-    "server": "Sv16",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-09T06:47:08+02:00",
-    "killer": "Next1012",
-    "earliest_spawn": "2026-12-10T23:47:08+02:00",
-    "latest_spawn": "2026-12-10T23:47:08+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-09 01:47:08"
-  },
-  {
     "server": "Sv17",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-07T02:34:27+02:00",
@@ -982,6 +970,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-09 00:31:22"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-11T01:14:51+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-12T18:14:51+02:00",
+    "latest_spawn": "2026-12-12T18:14:51+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-10 20:14:51"
   },
   {
     "server": "Sv11",
