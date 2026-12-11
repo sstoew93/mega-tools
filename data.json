@@ -132,18 +132,6 @@
     "raw_date": "2026-12-07 06:22:27"
   },
   {
-    "server": "Sv7",
-    "boss": "Selupan",
-    "last_kill": "2026-12-10T00:42:01+02:00",
-    "killer": "Cozmos",
-    "earliest_spawn": "2026-12-11T10:42:01+02:00",
-    "latest_spawn": "2026-12-11T10:42:01+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-09 19:42:01"
-  },
-  {
     "server": "Sv5",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-07T13:07:52+02:00",
@@ -958,6 +946,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-11 05:42:53"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Selupan",
+    "last_kill": "2026-12-11T10:47:33+02:00",
+    "killer": "JohnteXDL",
+    "earliest_spawn": "2026-12-12T20:47:33+02:00",
+    "latest_spawn": "2026-12-12T20:47:33+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-11 05:47:33"
   },
   {
     "server": "Sv19",
