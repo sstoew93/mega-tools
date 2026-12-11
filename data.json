@@ -204,18 +204,6 @@
     "raw_date": "2026-12-07 10:41:36"
   },
   {
-    "server": "Sv1",
-    "boss": "Selupan",
-    "last_kill": "2026-12-10T04:11:07+02:00",
-    "killer": "QuistisFF8",
-    "earliest_spawn": "2026-12-11T14:11:07+02:00",
-    "latest_spawn": "2026-12-11T14:11:07+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-09 23:11:07"
-  },
-  {
     "server": "Sv15",
     "boss": "Nix",
     "last_kill": "2026-12-07T10:33:13+02:00",
@@ -958,6 +946,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-11 05:37:07"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Selupan",
+    "last_kill": "2026-12-11T10:42:53+02:00",
+    "killer": "XinhLounge",
+    "earliest_spawn": "2026-12-12T20:42:53+02:00",
+    "latest_spawn": "2026-12-12T20:42:53+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-11 05:42:53"
   },
   {
     "server": "Sv19",
