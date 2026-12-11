@@ -156,18 +156,6 @@
     "raw_date": "2026-12-07 08:16:44"
   },
   {
-    "server": "Sv10",
-    "boss": "Selupan",
-    "last_kill": "2026-12-10T02:35:16+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2026-12-11T12:35:16+02:00",
-    "latest_spawn": "2026-12-11T12:35:16+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-09 21:35:16"
-  },
-  {
     "server": "Sv7",
     "boss": "Nix",
     "last_kill": "2026-12-07T08:58:50+02:00",
@@ -982,6 +970,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-08 07:18:52"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Selupan",
+    "last_kill": "2026-12-11T12:50:53+02:00",
+    "killer": "iLNocNha",
+    "earliest_spawn": "2026-12-12T22:50:53+02:00",
+    "latest_spawn": "2026-12-12T22:50:53+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-11 07:50:53"
   },
   {
     "server": "Sv10",
