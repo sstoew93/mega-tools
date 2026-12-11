@@ -36,18 +36,6 @@
     "raw_date": "2026-12-06 23:00:00"
   },
   {
-    "server": "Sv8",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-07T05:07:01+02:00",
-    "killer": "XxJEYSERxX",
-    "earliest_spawn": "2026-12-11T03:07:01+02:00",
-    "latest_spawn": "2026-12-14T19:07:01+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-07 00:07:01"
-  },
-  {
     "server": "Sv4",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-07T07:45:47+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-11 11:10:24"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-11T16:49:04+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-15T14:49:04+02:00",
+    "latest_spawn": "2026-12-19T06:49:04+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-11 11:49:04"
   },
   {
     "server": "Sv14",
