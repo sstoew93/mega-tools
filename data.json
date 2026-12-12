@@ -144,18 +144,6 @@
     "raw_date": "2026-12-08 11:36:01"
   },
   {
-    "server": "Sv10",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-08T18:11:09+02:00",
-    "killer": "iLNocNha",
-    "earliest_spawn": "2026-12-13T04:11:09+02:00",
-    "latest_spawn": "2026-12-15T18:11:09+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-08 13:11:09"
-  },
-  {
     "server": "Sv11",
     "boss": "God of Darkness",
     "last_kill": "2026-12-08T18:36:59+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-12 14:56:37"
+  },
+  {
+    "server": "Sv10",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-12T20:57:45+02:00",
+    "killer": "L0GN",
+    "earliest_spawn": "2026-12-17T06:57:45+02:00",
+    "latest_spawn": "2026-12-19T20:57:45+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-12 15:57:45"
   }
 ]
