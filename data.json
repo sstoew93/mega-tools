@@ -24,18 +24,6 @@
     "raw_date": "2026-12-07 18:32:12"
   },
   {
-    "server": "Sv10",
-    "boss": "Nix",
-    "last_kill": "2026-12-08T00:46:59+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2026-12-12T04:51:59+02:00",
-    "latest_spawn": "2026-12-12T18:46:59+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-07 19:46:59"
-  },
-  {
     "server": "Sv14",
     "boss": "God of Darkness",
     "last_kill": "2026-12-07T20:19:45+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-12 03:23:11"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nix",
+    "last_kill": "2026-12-12T13:05:22+02:00",
+    "killer": "XxVILLEGAS",
+    "earliest_spawn": "2026-12-16T17:10:22+02:00",
+    "latest_spawn": "2026-12-17T07:05:22+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-12 08:05:22"
   }
 ]
