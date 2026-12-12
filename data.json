@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv16",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-07T15:41:36+02:00",
-    "killer": "PinkKitty",
-    "earliest_spawn": "2026-12-11T13:41:36+02:00",
-    "latest_spawn": "2026-12-15T05:41:36+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-07 10:41:36"
-  },
-  {
     "server": "Sv2",
     "boss": "Nix",
     "last_kill": "2026-12-07T18:21:44+02:00",
@@ -1306,6 +1294,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-11 19:38:51"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-12T08:18:34+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-16T06:18:34+02:00",
+    "latest_spawn": "2026-12-19T22:18:34+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-12 03:18:34"
   },
   {
     "server": "Sv7",
