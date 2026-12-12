@@ -24,18 +24,6 @@
     "raw_date": "2026-12-07 06:32:09"
   },
   {
-    "server": "Sv5",
-    "boss": "Nix",
-    "last_kill": "2026-12-07T15:10:39+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-11T19:15:39+02:00",
-    "latest_spawn": "2026-12-12T09:10:39+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-07 10:10:39"
-  },
-  {
     "server": "Sv2",
     "boss": "Nix",
     "last_kill": "2026-12-07T18:21:44+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-12 00:23:54"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Nix",
+    "last_kill": "2026-12-12T06:45:51+02:00",
+    "killer": "GatlingGun",
+    "earliest_spawn": "2026-12-16T10:50:51+02:00",
+    "latest_spawn": "2026-12-17T00:45:51+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-12 01:45:51"
   }
 ]
