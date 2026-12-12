@@ -60,18 +60,6 @@
     "raw_date": "2026-12-10 20:14:51"
   },
   {
-    "server": "Sv15",
-    "boss": "Selupan",
-    "last_kill": "2026-12-11T10:31:47+02:00",
-    "killer": "JohnteXDL",
-    "earliest_spawn": "2026-12-12T20:31:47+02:00",
-    "latest_spawn": "2026-12-12T20:31:47+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-11 05:31:47"
-  },
-  {
     "server": "Sv6",
     "boss": "Selupan",
     "last_kill": "2026-12-11T10:34:58+02:00",
@@ -766,6 +754,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-12 15:34:51"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Selupan",
+    "last_kill": "2026-12-12T20:37:20+02:00",
+    "killer": "Winslayer",
+    "earliest_spawn": "2026-12-14T06:37:20+02:00",
+    "latest_spawn": "2026-12-14T06:37:20+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-12 15:37:20"
   },
   {
     "server": "Sv19",
