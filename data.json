@@ -12,18 +12,6 @@
     "raw_date": "2026-12-07 15:19:45"
   },
   {
-    "server": "Sv2",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-08T02:07:34+02:00",
-    "killer": "HangeZoe",
-    "earliest_spawn": "2026-12-12T12:07:34+02:00",
-    "latest_spawn": "2026-12-15T02:07:34+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-07 21:07:34"
-  },
-  {
     "server": "Sv16",
     "boss": "Nightmare",
     "last_kill": "2026-12-11T01:14:51+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-12 16:55:22"
+  },
+  {
+    "server": "Sv2",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-12T22:51:01+02:00",
+    "killer": "PinkMoon",
+    "earliest_spawn": "2026-12-17T08:51:01+02:00",
+    "latest_spawn": "2026-12-19T22:51:01+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-12 17:51:01"
   }
 ]
