@@ -60,18 +60,6 @@
     "raw_date": "2026-12-10 20:14:51"
   },
   {
-    "server": "Sv7",
-    "boss": "Selupan",
-    "last_kill": "2026-12-11T10:47:33+02:00",
-    "killer": "JohnteXDL",
-    "earliest_spawn": "2026-12-12T20:47:33+02:00",
-    "latest_spawn": "2026-12-12T20:47:33+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-11 05:47:33"
-  },
-  {
     "server": "Sv19",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-09T08:57:05+02:00",
@@ -766,6 +754,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-12 15:48:49"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Selupan",
+    "last_kill": "2026-12-12T20:53:46+02:00",
+    "killer": "SiriTesudo",
+    "earliest_spawn": "2026-12-14T06:53:46+02:00",
+    "latest_spawn": "2026-12-14T06:53:46+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-12 15:53:46"
   },
   {
     "server": "Sv19",
