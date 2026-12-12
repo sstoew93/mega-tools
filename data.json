@@ -48,18 +48,6 @@
     "raw_date": "2026-12-07 21:07:34"
   },
   {
-    "server": "Sv17",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-09T05:16:04+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-12T17:51:04+02:00",
-    "latest_spawn": "2026-12-12T17:51:04+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-09 00:16:04"
-  },
-  {
     "server": "Sv1",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-09T05:17:08+02:00",
@@ -1270,6 +1258,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-11 21:13:38"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-12T17:56:22+02:00",
+    "killer": "JonD",
+    "earliest_spawn": "2026-12-16T06:31:22+02:00",
+    "latest_spawn": "2026-12-16T06:31:22+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-12 12:56:22"
   },
   {
     "server": "Sv8",
