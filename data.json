@@ -12,18 +12,6 @@
     "raw_date": "2026-12-07 10:41:36"
   },
   {
-    "server": "Sv11",
-    "boss": "Nix",
-    "last_kill": "2026-12-07T11:32:09+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-11T15:37:09+02:00",
-    "latest_spawn": "2026-12-12T05:32:09+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-07 06:32:09"
-  },
-  {
     "server": "Sv2",
     "boss": "Nix",
     "last_kill": "2026-12-07T18:21:44+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-12 01:45:51"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Nix",
+    "last_kill": "2026-12-12T07:19:36+02:00",
+    "killer": "IlIlllIlIl",
+    "earliest_spawn": "2026-12-16T11:24:36+02:00",
+    "latest_spawn": "2026-12-17T01:19:36+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-12 02:19:36"
   }
 ]
