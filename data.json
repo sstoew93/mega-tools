@@ -108,18 +108,6 @@
     "raw_date": "2026-12-09 00:26:44"
   },
   {
-    "server": "Sv7",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-09T05:27:31+02:00",
-    "killer": "TheStakeyl",
-    "earliest_spawn": "2026-12-12T18:02:31+02:00",
-    "latest_spawn": "2026-12-12T18:02:31+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-09 00:27:31"
-  },
-  {
     "server": "Sv16",
     "boss": "Nightmare",
     "last_kill": "2026-12-11T01:14:51+02:00",
@@ -1270,6 +1258,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-12 13:16:45"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-12T18:18:46+02:00",
+    "killer": "Hommie",
+    "earliest_spawn": "2026-12-16T06:53:46+02:00",
+    "latest_spawn": "2026-12-16T06:53:46+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-12 13:18:46"
   },
   {
     "server": "Sv8",
