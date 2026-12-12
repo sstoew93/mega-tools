@@ -24,18 +24,6 @@
     "raw_date": "2026-12-10 20:14:51"
   },
   {
-    "server": "Sv10",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-11T06:30:25+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2026-12-12T23:30:25+02:00",
-    "latest_spawn": "2026-12-12T23:30:25+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-11 01:30:25"
-  },
-  {
     "server": "Sv5",
     "boss": "God of Darkness",
     "last_kill": "2026-12-08T13:51:25+02:00",
@@ -742,6 +730,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-12 17:29:57"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-12T23:28:51+02:00",
+    "killer": "Collette",
+    "earliest_spawn": "2026-12-14T16:28:51+02:00",
+    "latest_spawn": "2026-12-14T16:28:51+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-12 18:28:51"
   },
   {
     "server": "Sv14",
