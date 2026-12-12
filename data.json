@@ -49,18 +49,6 @@
   },
   {
     "server": "Sv19",
-    "boss": "Selupan",
-    "last_kill": "2026-12-10T22:38:47+02:00",
-    "killer": "XxJEYSERxX",
-    "earliest_spawn": "2026-12-12T08:38:47+02:00",
-    "latest_spawn": "2026-12-12T08:38:47+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-10 17:38:47"
-  },
-  {
-    "server": "Sv19",
     "boss": "Nightmare",
     "last_kill": "2026-12-10T15:59:12+02:00",
     "killer": "XxJEYSERxX",
@@ -790,6 +778,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-08 22:04:17"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Selupan",
+    "last_kill": "2026-12-12T08:46:20+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-13T18:46:20+02:00",
+    "latest_spawn": "2026-12-13T18:46:20+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-12 03:46:20"
   },
   {
     "server": "Sv1",
