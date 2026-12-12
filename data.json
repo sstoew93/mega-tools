@@ -24,18 +24,6 @@
     "raw_date": "2026-12-07 06:32:09"
   },
   {
-    "server": "Sv8",
-    "boss": "Nix",
-    "last_kill": "2026-12-07T13:48:55+02:00",
-    "killer": "Babayaga98",
-    "earliest_spawn": "2026-12-11T17:53:55+02:00",
-    "latest_spawn": "2026-12-12T07:48:55+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-07 08:48:55"
-  },
-  {
     "server": "Sv17",
     "boss": "Nix",
     "last_kill": "2026-12-07T15:05:18+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-11 21:13:38"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Nix",
+    "last_kill": "2026-12-12T03:00:28+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-16T07:05:28+02:00",
+    "latest_spawn": "2026-12-16T21:00:28+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-11 22:00:28"
   }
 ]
