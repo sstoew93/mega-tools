@@ -48,18 +48,6 @@
     "raw_date": "2026-12-07 21:07:34"
   },
   {
-    "server": "Sv11",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-10T23:55:16+02:00",
-    "killer": "FMKDivine",
-    "earliest_spawn": "2026-12-12T16:55:16+02:00",
-    "latest_spawn": "2026-12-12T16:55:16+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-10 18:55:16"
-  },
-  {
     "server": "Sv17",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-09T05:16:04+02:00",
@@ -1006,6 +994,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-09 18:16:06"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-12T17:16:52+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-14T10:16:52+02:00",
+    "latest_spawn": "2026-12-14T10:16:52+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-12 12:16:52"
   },
   {
     "server": "Sv14",
