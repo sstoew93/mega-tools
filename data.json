@@ -60,18 +60,6 @@
     "raw_date": "2026-12-08 11:36:01"
   },
   {
-    "server": "Sv17",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-08T22:58:28+02:00",
-    "killer": "Cozmos",
-    "earliest_spawn": "2026-12-13T08:58:28+02:00",
-    "latest_spawn": "2026-12-15T22:58:28+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-08 17:58:28"
-  },
-  {
     "server": "Sv11",
     "boss": "Selupan",
     "last_kill": "2026-12-12T00:11:53+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-13 04:15:59"
+  },
+  {
+    "server": "Sv17",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-13T18:20:52+02:00",
+    "killer": "Cozmos",
+    "earliest_spawn": "2026-12-18T04:20:52+02:00",
+    "latest_spawn": "2026-12-20T18:20:52+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-13 13:20:52"
   }
 ]
