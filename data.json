@@ -24,18 +24,6 @@
     "raw_date": "2026-12-08 11:36:01"
   },
   {
-    "server": "Sv11",
-    "boss": "Selupan",
-    "last_kill": "2026-12-12T00:11:53+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-13T10:11:53+02:00",
-    "latest_spawn": "2026-12-13T10:11:53+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-11 19:11:53"
-  },
-  {
     "server": "Sv6",
     "boss": "God of Darkness",
     "last_kill": "2026-12-09T03:04:17+02:00",
@@ -538,6 +526,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-13 22:43:37"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Selupan",
+    "last_kill": "2026-12-14T10:46:31+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-15T20:46:31+02:00",
+    "latest_spawn": "2026-12-15T20:46:31+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-14 05:46:31"
   },
   {
     "server": "Sv8",
