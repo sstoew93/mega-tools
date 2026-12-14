@@ -48,18 +48,6 @@
     "raw_date": "2026-12-09 18:16:06"
   },
   {
-    "server": "Sv11",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-12T17:16:52+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-14T10:16:52+02:00",
-    "latest_spawn": "2026-12-14T10:16:52+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 12:16:52"
-  },
-  {
     "server": "Sv7",
     "boss": "Nightmare",
     "last_kill": "2026-12-12T19:21:34+02:00",
@@ -682,6 +670,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-11 18:27:14"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-14T11:00:05+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-16T04:00:05+02:00",
+    "latest_spawn": "2026-12-16T04:00:05+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-14 06:00:05"
   },
   {
     "server": "Sv18",
