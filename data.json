@@ -72,18 +72,6 @@
     "raw_date": "2026-12-09 16:03:04"
   },
   {
-    "server": "Sv16",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-10T07:06:31+02:00",
-    "killer": "Cuervo",
-    "earliest_spawn": "2026-12-14T04:11:31+02:00",
-    "latest_spawn": "2026-12-14T04:11:31+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-10 02:06:31"
-  },
-  {
     "server": "Sv3",
     "boss": "Nightmare",
     "last_kill": "2026-12-12T11:20:13+02:00",
@@ -1318,6 +1306,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-13 23:14:16"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-14T04:14:32+02:00",
+    "killer": "Cozmos",
+    "earliest_spawn": "2026-12-18T01:19:32+02:00",
+    "latest_spawn": "2026-12-18T01:19:32+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-13 23:14:32"
   },
   {
     "server": "Sv17",
