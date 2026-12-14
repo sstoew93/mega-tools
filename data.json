@@ -72,30 +72,6 @@
     "raw_date": "2026-12-09 16:03:04"
   },
   {
-    "server": "Sv19",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-10T07:03:25+02:00",
-    "killer": "ROLOK1NG",
-    "earliest_spawn": "2026-12-14T04:08:25+02:00",
-    "latest_spawn": "2026-12-14T04:08:25+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-10 02:03:25"
-  },
-  {
-    "server": "Sv5",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-10T07:06:17+02:00",
-    "killer": "ChaosRuniK",
-    "earliest_spawn": "2026-12-14T04:11:17+02:00",
-    "latest_spawn": "2026-12-14T04:11:17+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-10 02:06:17"
-  },
-  {
     "server": "Sv16",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-10T07:06:31+02:00",
@@ -1318,6 +1294,30 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-13 23:11:01"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-14T04:13:46+02:00",
+    "killer": "FauCoNnNBM",
+    "earliest_spawn": "2026-12-18T01:18:46+02:00",
+    "latest_spawn": "2026-12-18T01:18:46+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-13 23:13:46"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-14T04:14:16+02:00",
+    "killer": "XinhLounge",
+    "earliest_spawn": "2026-12-18T01:19:16+02:00",
+    "latest_spawn": "2026-12-18T01:19:16+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-13 23:14:16"
   },
   {
     "server": "Sv17",
