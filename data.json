@@ -49,18 +49,6 @@
   },
   {
     "server": "Sv19",
-    "boss": "Selupan",
-    "last_kill": "2026-12-12T08:46:20+02:00",
-    "killer": "XxJEYSERxX",
-    "earliest_spawn": "2026-12-13T18:46:20+02:00",
-    "latest_spawn": "2026-12-13T18:46:20+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 03:46:20"
-  },
-  {
-    "server": "Sv19",
     "boss": "Nix",
     "last_kill": "2026-12-09T21:03:04+02:00",
     "killer": "PinkKitty",
@@ -70,18 +58,6 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-09 16:03:04"
-  },
-  {
-    "server": "Sv3",
-    "boss": "Selupan",
-    "last_kill": "2026-12-12T20:24:13+02:00",
-    "killer": "Winslayer",
-    "earliest_spawn": "2026-12-14T06:24:13+02:00",
-    "latest_spawn": "2026-12-14T06:24:13+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 15:24:13"
   },
   {
     "server": "Sv14",
@@ -466,6 +442,30 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-14 01:29:08"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Selupan",
+    "last_kill": "2026-12-14T06:30:37+02:00",
+    "killer": "Waru4",
+    "earliest_spawn": "2026-12-15T16:30:37+02:00",
+    "latest_spawn": "2026-12-15T16:30:37+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-14 01:30:37"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Selupan",
+    "last_kill": "2026-12-14T06:30:48+02:00",
+    "killer": "JJbntO",
+    "earliest_spawn": "2026-12-15T16:30:48+02:00",
+    "latest_spawn": "2026-12-15T16:30:48+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-14 01:30:48"
   },
   {
     "server": "Sv17",
