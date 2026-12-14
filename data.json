@@ -12,18 +12,6 @@
     "raw_date": "2026-12-08 08:51:25"
   },
   {
-    "server": "Sv16",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-08T14:34:46+02:00",
-    "killer": "VAMPETAA",
-    "earliest_spawn": "2026-12-13T00:34:46+02:00",
-    "latest_spawn": "2026-12-15T14:34:46+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-08 09:34:46"
-  },
-  {
     "server": "Sv18",
     "boss": "God of Darkness",
     "last_kill": "2026-12-08T16:36:01+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-13 19:24:59"
+  },
+  {
+    "server": "Sv16",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-14T02:56:33+02:00",
+    "killer": "XinhLounge",
+    "earliest_spawn": "2026-12-18T12:56:33+02:00",
+    "latest_spawn": "2026-12-21T02:56:33+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-13 21:56:33"
   }
 ]
