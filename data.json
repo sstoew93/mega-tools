@@ -72,30 +72,6 @@
     "raw_date": "2026-12-09 16:03:04"
   },
   {
-    "server": "Sv6",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-10T06:51:52+02:00",
-    "killer": "KingKnut",
-    "earliest_spawn": "2026-12-14T03:56:52+02:00",
-    "latest_spawn": "2026-12-14T03:56:52+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-10 01:51:52"
-  },
-  {
-    "server": "Sv14",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-10T06:52:58+02:00",
-    "killer": "HelIoKitty",
-    "earliest_spawn": "2026-12-14T03:57:58+02:00",
-    "latest_spawn": "2026-12-14T03:57:58+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-10 01:52:58"
-  },
-  {
     "server": "Sv8",
     "boss": "Nightmare",
     "last_kill": "2026-12-12T11:02:04+02:00",
@@ -1318,6 +1294,30 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-13 22:59:10"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-14T04:00:15+02:00",
+    "killer": "dooJob",
+    "earliest_spawn": "2026-12-18T01:05:15+02:00",
+    "latest_spawn": "2026-12-18T01:05:15+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-13 23:00:15"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-14T04:00:52+02:00",
+    "killer": "allisonSL",
+    "earliest_spawn": "2026-12-18T01:05:52+02:00",
+    "latest_spawn": "2026-12-18T01:05:52+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-13 23:00:52"
   },
   {
     "server": "Sv17",
