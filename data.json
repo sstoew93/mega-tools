@@ -72,18 +72,6 @@
     "raw_date": "2026-12-09 16:03:04"
   },
   {
-    "server": "Sv18",
-    "boss": "Selupan",
-    "last_kill": "2026-12-12T20:18:21+02:00",
-    "killer": "CHINOOS0",
-    "earliest_spawn": "2026-12-14T06:18:21+02:00",
-    "latest_spawn": "2026-12-14T06:18:21+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 15:18:21"
-  },
-  {
     "server": "Sv3",
     "boss": "Selupan",
     "last_kill": "2026-12-12T20:24:13+02:00",
@@ -466,6 +454,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-14 01:27:48"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Selupan",
+    "last_kill": "2026-12-14T06:29:08+02:00",
+    "killer": "D3MOFA5T",
+    "earliest_spawn": "2026-12-15T16:29:08+02:00",
+    "latest_spawn": "2026-12-15T16:29:08+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-14 01:29:08"
   },
   {
     "server": "Sv17",
