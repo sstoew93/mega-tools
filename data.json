@@ -108,18 +108,6 @@
     "raw_date": "2026-12-11 12:49:54"
   },
   {
-    "server": "Sv18",
-    "boss": "Selupan",
-    "last_kill": "2026-12-14T06:29:08+02:00",
-    "killer": "D3MOFA5T",
-    "earliest_spawn": "2026-12-15T16:29:08+02:00",
-    "latest_spawn": "2026-12-15T16:29:08+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-14 01:29:08"
-  },
-  {
     "server": "Sv3",
     "boss": "Selupan",
     "last_kill": "2026-12-14T06:30:37+02:00",
@@ -946,6 +934,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-15 11:33:19"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Selupan",
+    "last_kill": "2026-12-15T16:34:49+02:00",
+    "killer": "Winslayer",
+    "earliest_spawn": "2026-12-17T02:34:49+02:00",
+    "latest_spawn": "2026-12-17T02:34:49+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-15 11:34:49"
   },
   {
     "server": "Sv4",
