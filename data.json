@@ -144,18 +144,6 @@
     "raw_date": "2026-12-13 22:07:35"
   },
   {
-    "server": "Sv18",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-14T03:21:28+02:00",
-    "killer": "MusaPy",
-    "earliest_spawn": "2026-12-15T20:21:28+02:00",
-    "latest_spawn": "2026-12-15T20:21:28+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-13 22:21:28"
-  },
-  {
     "server": "Sv15",
     "boss": "Nightmare",
     "last_kill": "2026-12-14T03:36:20+02:00",
@@ -970,6 +958,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-12 17:51:01"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-15T20:22:58+02:00",
+    "killer": "RutherFort",
+    "earliest_spawn": "2026-12-17T13:22:58+02:00",
+    "latest_spawn": "2026-12-17T13:22:58+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-15 15:22:58"
   },
   {
     "server": "Sv11",
