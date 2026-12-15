@@ -144,18 +144,6 @@
     "raw_date": "2026-12-13 22:07:35"
   },
   {
-    "server": "Sv11",
-    "boss": "Selupan",
-    "last_kill": "2026-12-14T10:46:31+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-15T20:46:31+02:00",
-    "latest_spawn": "2026-12-15T20:46:31+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-14 05:46:31"
-  },
-  {
     "server": "Sv8",
     "boss": "Nightmare",
     "last_kill": "2026-12-14T04:08:07+02:00",
@@ -898,6 +886,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-12 14:56:37"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Selupan",
+    "last_kill": "2026-12-15T20:54:39+02:00",
+    "killer": "joiuda",
+    "earliest_spawn": "2026-12-17T06:54:39+02:00",
+    "latest_spawn": "2026-12-17T06:54:39+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-15 15:54:39"
   },
   {
     "server": "Sv10",
