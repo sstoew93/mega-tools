@@ -156,18 +156,6 @@
     "raw_date": "2026-12-11 19:32:13"
   },
   {
-    "server": "Sv17",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-14T05:58:35+02:00",
-    "killer": "Sacakaka",
-    "earliest_spawn": "2026-12-15T22:58:35+02:00",
-    "latest_spawn": "2026-12-15T22:58:35+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-14 00:58:35"
-  },
-  {
     "server": "Sv4",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-12T01:06:48+02:00",
@@ -970,6 +958,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-15 17:56:53"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-15T23:13:12+02:00",
+    "killer": "HeleNia",
+    "earliest_spawn": "2026-12-17T16:13:12+02:00",
+    "latest_spawn": "2026-12-17T16:13:12+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-15 18:13:12"
   },
   {
     "server": "Sv11",
