@@ -132,18 +132,6 @@
     "raw_date": "2026-12-11 10:42:26"
   },
   {
-    "server": "Sv3",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-14T04:37:12+02:00",
-    "killer": "VicSL",
-    "earliest_spawn": "2026-12-15T21:37:12+02:00",
-    "latest_spawn": "2026-12-15T21:37:12+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-13 23:37:12"
-  },
-  {
     "server": "Sv9",
     "boss": "Nightmare",
     "last_kill": "2026-12-14T04:46:23+02:00",
@@ -970,6 +958,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-15 16:26:18"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-15T21:50:36+02:00",
+    "killer": "HeleNia",
+    "earliest_spawn": "2026-12-17T14:50:36+02:00",
+    "latest_spawn": "2026-12-17T14:50:36+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-15 16:50:36"
   },
   {
     "server": "Sv11",
