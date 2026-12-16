@@ -168,18 +168,6 @@
     "raw_date": "2026-12-11 21:13:38"
   },
   {
-    "server": "Sv5",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-12T18:16:45+02:00",
-    "killer": "DeatLord",
-    "earliest_spawn": "2026-12-16T06:51:45+02:00",
-    "latest_spawn": "2026-12-16T06:51:45+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 13:16:45"
-  },
-  {
     "server": "Sv7",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-12T18:18:46+02:00",
@@ -1318,6 +1306,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-16 01:52:29"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-16T06:53:44+02:00",
+    "killer": "TheStakeyl",
+    "earliest_spawn": "2026-12-19T19:28:44+02:00",
+    "latest_spawn": "2026-12-19T19:28:44+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-16 01:53:44"
   },
   {
     "server": "Sv11",
