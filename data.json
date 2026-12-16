@@ -132,18 +132,6 @@
     "raw_date": "2026-12-11 21:13:38"
   },
   {
-    "server": "Sv11",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-12T19:00:57+02:00",
-    "killer": "MacKgorBan",
-    "earliest_spawn": "2026-12-16T07:35:57+02:00",
-    "latest_spawn": "2026-12-16T07:35:57+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 14:00:57"
-  },
-  {
     "server": "Sv6",
     "boss": "Nix",
     "last_kill": "2026-12-12T03:49:36+02:00",
@@ -1270,6 +1258,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-16 02:00:47"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-16T07:37:33+02:00",
+    "killer": "MacKgorBan",
+    "earliest_spawn": "2026-12-19T20:12:33+02:00",
+    "latest_spawn": "2026-12-19T20:12:33+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-16 02:37:33"
   },
   {
     "server": "Sv11",
