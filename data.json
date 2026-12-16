@@ -120,18 +120,6 @@
     "raw_date": "2026-12-14 11:51:55"
   },
   {
-    "server": "Sv19",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-12T21:36:07+02:00",
-    "killer": "HdSThePro",
-    "earliest_spawn": "2026-12-16T10:11:07+02:00",
-    "latest_spawn": "2026-12-16T10:11:07+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 16:36:07"
-  },
-  {
     "server": "Sv5",
     "boss": "Nix",
     "last_kill": "2026-12-12T06:45:51+02:00",
@@ -1246,6 +1234,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-15 19:11:00"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-16T10:53:51+02:00",
+    "killer": "xPecTraxD",
+    "earliest_spawn": "2026-12-19T23:28:51+02:00",
+    "latest_spawn": "2026-12-19T23:28:51+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-16 05:53:51"
   },
   {
     "server": "Sv15",
