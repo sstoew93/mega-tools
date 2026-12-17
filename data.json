@@ -60,18 +60,6 @@
     "raw_date": "2026-12-12 17:07:17"
   },
   {
-    "server": "Sv4",
-    "boss": "Selupan",
-    "last_kill": "2026-12-15T16:47:09+02:00",
-    "killer": "abm1S",
-    "earliest_spawn": "2026-12-17T02:47:09+02:00",
-    "latest_spawn": "2026-12-17T02:47:09+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-15 11:47:09"
-  },
-  {
     "server": "Sv15",
     "boss": "Selupan",
     "last_kill": "2026-12-15T16:48:52+02:00",
@@ -754,6 +742,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-16 21:49:58"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Selupan",
+    "last_kill": "2026-12-17T02:51:51+02:00",
+    "killer": "SimasTurbo",
+    "earliest_spawn": "2026-12-18T12:51:51+02:00",
+    "latest_spawn": "2026-12-18T12:51:51+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-16 21:51:51"
   },
   {
     "server": "Sv16",
