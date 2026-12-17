@@ -60,18 +60,6 @@
     "raw_date": "2026-12-12 17:07:17"
   },
   {
-    "server": "Sv15",
-    "boss": "Selupan",
-    "last_kill": "2026-12-15T16:48:52+02:00",
-    "killer": "xIRONSIDEx",
-    "earliest_spawn": "2026-12-17T02:48:52+02:00",
-    "latest_spawn": "2026-12-17T02:48:52+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-15 11:48:52"
-  },
-  {
     "server": "Sv6",
     "boss": "Selupan",
     "last_kill": "2026-12-15T16:52:30+02:00",
@@ -754,6 +742,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-16 21:51:51"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Selupan",
+    "last_kill": "2026-12-17T02:54:00+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-18T12:54:00+02:00",
+    "latest_spawn": "2026-12-18T12:54:00+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-16 21:54:00"
   },
   {
     "server": "Sv16",
