@@ -24,18 +24,6 @@
     "raw_date": "2026-12-14 01:30:48"
   },
   {
-    "server": "Sv4",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-12T19:56:37+02:00",
-    "killer": "PinkMoon",
-    "earliest_spawn": "2026-12-17T05:56:37+02:00",
-    "latest_spawn": "2026-12-19T19:56:37+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-12 14:56:37"
-  },
-  {
     "server": "Sv8",
     "boss": "God of Darkness",
     "last_kill": "2026-12-12T21:55:22+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-17 01:35:15"
+  },
+  {
+    "server": "Sv4",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-17T11:07:03+02:00",
+    "killer": "MetaDL",
+    "earliest_spawn": "2026-12-21T21:07:03+02:00",
+    "latest_spawn": "2026-12-24T11:07:03+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-17 06:07:03"
   }
 ]
