@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv19",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-12T22:29:57+02:00",
-    "killer": "Xurucalas",
-    "earliest_spawn": "2026-12-14T15:29:57+02:00",
-    "latest_spawn": "2026-12-14T15:29:57+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-12 17:29:57"
-  },
-  {
     "server": "Sv8",
     "boss": "God of Darkness",
     "last_kill": "2026-12-12T21:55:22+02:00",
@@ -730,6 +718,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-17 06:24:21"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-17T11:42:29+02:00",
+    "killer": "XxJEYSERxX",
+    "earliest_spawn": "2026-12-19T04:42:29+02:00",
+    "latest_spawn": "2026-12-19T04:42:29+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-17 06:42:29"
   },
   {
     "server": "Sv5",
