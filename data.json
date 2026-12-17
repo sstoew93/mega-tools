@@ -24,18 +24,6 @@
     "raw_date": "2026-12-12 17:51:01"
   },
   {
-    "server": "Sv17",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-15T23:13:12+02:00",
-    "killer": "HeleNia",
-    "earliest_spawn": "2026-12-17T16:13:12+02:00",
-    "latest_spawn": "2026-12-17T16:13:12+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-15 18:13:12"
-  },
-  {
     "server": "Sv11",
     "boss": "God of Darkness",
     "last_kill": "2026-12-13T09:15:59+02:00",
@@ -742,6 +730,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-17 10:56:50"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-17T16:11:45+02:00",
+    "killer": "CHINOOS0",
+    "earliest_spawn": "2026-12-19T09:11:45+02:00",
+    "latest_spawn": "2026-12-19T09:11:45+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-17 11:11:45"
   },
   {
     "server": "Sv14",
