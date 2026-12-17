@@ -60,18 +60,6 @@
     "raw_date": "2026-12-13 23:14:16"
   },
   {
-    "server": "Sv16",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-14T04:14:32+02:00",
-    "killer": "Cozmos",
-    "earliest_spawn": "2026-12-18T01:19:32+02:00",
-    "latest_spawn": "2026-12-18T01:19:32+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-13 23:14:32"
-  },
-  {
     "server": "Sv11",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-14T04:43:12+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-17 20:21:45"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-18T01:22:50+02:00",
+    "killer": "xFloryn",
+    "earliest_spawn": "2026-12-21T22:27:50+02:00",
+    "latest_spawn": "2026-12-21T22:27:50+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-17 20:22:50"
   }
 ]
