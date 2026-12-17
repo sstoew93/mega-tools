@@ -48,18 +48,6 @@
     "raw_date": "2026-12-12 17:07:17"
   },
   {
-    "server": "Sv10",
-    "boss": "Selupan",
-    "last_kill": "2026-12-15T19:07:34+02:00",
-    "killer": "Longwang1",
-    "earliest_spawn": "2026-12-17T05:07:34+02:00",
-    "latest_spawn": "2026-12-17T05:07:34+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-15 14:07:34"
-  },
-  {
     "server": "Sv4",
     "boss": "God of Darkness",
     "last_kill": "2026-12-12T19:56:37+02:00",
@@ -754,6 +742,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-16 22:11:17"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Selupan",
+    "last_kill": "2026-12-17T05:16:15+02:00",
+    "killer": "Collette",
+    "earliest_spawn": "2026-12-18T15:16:15+02:00",
+    "latest_spawn": "2026-12-18T15:16:15+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-17 00:16:15"
   },
   {
     "server": "Sv18",
