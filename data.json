@@ -72,30 +72,6 @@
     "raw_date": "2026-12-13 15:43:20"
   },
   {
-    "server": "Sv19",
-    "boss": "Nix",
-    "last_kill": "2026-12-14T06:54:04+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-18T10:59:04+02:00",
-    "latest_spawn": "2026-12-19T00:54:04+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-14 01:54:04"
-  },
-  {
-    "server": "Sv3",
-    "boss": "Selupan",
-    "last_kill": "2026-12-17T02:42:03+02:00",
-    "killer": "REDLOBO",
-    "earliest_spawn": "2026-12-18T12:42:03+02:00",
-    "latest_spawn": "2026-12-18T12:42:03+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-16 21:42:03"
-  },
-  {
     "server": "Sv14",
     "boss": "Selupan",
     "last_kill": "2026-12-17T02:43:33+02:00",
@@ -792,6 +768,18 @@
     "raw_date": "2026-12-18 07:47:04"
   },
   {
+    "server": "Sv3",
+    "boss": "Selupan",
+    "last_kill": "2026-12-18T12:48:13+02:00",
+    "killer": "SrNicacius",
+    "earliest_spawn": "2026-12-19T22:48:13+02:00",
+    "latest_spawn": "2026-12-19T22:48:13+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-18 07:48:13"
+  },
+  {
     "server": "Sv19",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-16T10:53:51+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-17 23:45:48"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Nix",
+    "last_kill": "2026-12-18T12:47:36+02:00",
+    "killer": "GatlingGun",
+    "earliest_spawn": "2026-12-22T16:52:36+02:00",
+    "latest_spawn": "2026-12-23T06:47:36+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-18 07:47:36"
   }
 ]
