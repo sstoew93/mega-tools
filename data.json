@@ -276,18 +276,6 @@
     "raw_date": "2026-12-16 22:00:45"
   },
   {
-    "server": "Sv1",
-    "boss": "Selupan",
-    "last_kill": "2026-12-17T03:06:14+02:00",
-    "killer": "SimasTurbo",
-    "earliest_spawn": "2026-12-18T13:06:14+02:00",
-    "latest_spawn": "2026-12-18T13:06:14+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-16 22:06:14"
-  },
-  {
     "server": "Sv7",
     "boss": "Selupan",
     "last_kill": "2026-12-17T03:11:17+02:00",
@@ -574,6 +562,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-15 09:05:44"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Selupan",
+    "last_kill": "2026-12-18T04:09:33+02:00",
+    "killer": "Luizzin8",
+    "earliest_spawn": "2026-12-19T14:09:33+02:00",
+    "latest_spawn": "2026-12-19T14:09:33+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-17 23:09:33"
   },
   {
     "server": "Sv2",
