@@ -144,18 +144,6 @@
     "raw_date": "2026-12-15 19:11:00"
   },
   {
-    "server": "Sv3",
-    "boss": "Selupan",
-    "last_kill": "2026-12-18T12:48:13+02:00",
-    "killer": "SrNicacius",
-    "earliest_spawn": "2026-12-19T22:48:13+02:00",
-    "latest_spawn": "2026-12-19T22:48:13+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-18 07:48:13"
-  },
-  {
     "server": "Sv14",
     "boss": "Selupan",
     "last_kill": "2026-12-18T12:49:17+02:00",
@@ -826,6 +814,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-19 17:52:29"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Selupan",
+    "last_kill": "2026-12-19T22:54:17+02:00",
+    "killer": "Zezin",
+    "earliest_spawn": "2026-12-21T08:54:17+02:00",
+    "latest_spawn": "2026-12-21T08:54:17+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-19 17:54:17"
   },
   {
     "server": "Sv4",
