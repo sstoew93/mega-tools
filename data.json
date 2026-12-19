@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv11",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-16T08:06:05+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2026-12-18T01:06:05+02:00",
-    "latest_spawn": "2026-12-18T01:06:05+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-16 03:06:05"
-  },
-  {
     "server": "Sv17",
     "boss": "God of Darkness",
     "last_kill": "2026-12-13T18:20:52+02:00",
@@ -994,6 +982,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-19 00:25:58"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-19T07:01:18+02:00",
+    "killer": "Collette",
+    "earliest_spawn": "2026-12-21T00:01:18+02:00",
+    "latest_spawn": "2026-12-21T00:01:18+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-19 02:01:18"
   },
   {
     "server": "Sv16",
