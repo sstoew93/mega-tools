@@ -133,18 +133,6 @@
   },
   {
     "server": "Sv11",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-16T07:37:33+02:00",
-    "killer": "MacKgorBan",
-    "earliest_spawn": "2026-12-19T20:12:33+02:00",
-    "latest_spawn": "2026-12-19T20:12:33+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-16 02:37:33"
-  },
-  {
-    "server": "Sv11",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-16T00:11:00+02:00",
     "killer": "SolrakDVDL",
@@ -1330,6 +1318,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-19 14:37:23"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-19T20:32:37+02:00",
+    "killer": "MacKgorBan",
+    "earliest_spawn": "2026-12-23T09:07:37+02:00",
+    "latest_spawn": "2026-12-23T09:07:37+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-19 15:32:37"
   },
   {
     "server": "Sv5",
