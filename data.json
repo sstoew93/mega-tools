@@ -48,18 +48,6 @@
     "raw_date": "2026-12-16 01:45:47"
   },
   {
-    "server": "Sv6",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-16T07:17:34+02:00",
-    "killer": "Elliza",
-    "earliest_spawn": "2026-12-20T05:17:34+02:00",
-    "latest_spawn": "2026-12-23T21:17:34+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-16 02:17:34"
-  },
-  {
     "server": "Sv11",
     "boss": "Selupan",
     "last_kill": "2026-12-18T20:16:04+02:00",
@@ -1330,6 +1318,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-19 20:43:04"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-20T14:32:09+02:00",
+    "killer": "GatlingGun",
+    "earliest_spawn": "2026-12-24T12:32:09+02:00",
+    "latest_spawn": "2026-12-28T04:32:09+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-20 09:32:09"
   },
   {
     "server": "Sv3",
