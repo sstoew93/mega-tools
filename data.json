@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv9",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-16T06:45:47+02:00",
-    "killer": "Kasperiano",
-    "earliest_spawn": "2026-12-20T04:45:47+02:00",
-    "latest_spawn": "2026-12-23T20:45:47+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-16 01:45:47"
-  },
-  {
     "server": "Sv11",
     "boss": "Selupan",
     "last_kill": "2026-12-18T20:16:04+02:00",
@@ -1294,6 +1282,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-20 14:09:25"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-20T20:58:00+02:00",
+    "killer": "NexusDM",
+    "earliest_spawn": "2026-12-24T18:58:00+02:00",
+    "latest_spawn": "2026-12-28T10:58:00+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-20 15:58:00"
   },
   {
     "server": "Sv18",
