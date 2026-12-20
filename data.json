@@ -12,18 +12,6 @@
     "raw_date": "2026-12-18 15:16:04"
   },
   {
-    "server": "Sv7",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-16T09:06:43+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-20T07:06:43+02:00",
-    "latest_spawn": "2026-12-23T23:06:43+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-16 04:06:43"
-  },
-  {
     "server": "Sv8",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-16T09:25:04+02:00",
@@ -1294,6 +1282,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-20 15:58:00"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-20T21:02:14+02:00",
+    "killer": "Waru4",
+    "earliest_spawn": "2026-12-24T19:02:14+02:00",
+    "latest_spawn": "2026-12-28T11:02:14+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-20 16:02:14"
   },
   {
     "server": "Sv18",
