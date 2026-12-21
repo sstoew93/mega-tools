@@ -48,30 +48,6 @@
     "raw_date": "2026-12-16 23:40:46"
   },
   {
-    "server": "Sv18",
-    "boss": "Selupan",
-    "last_kill": "2026-12-19T22:52:29+02:00",
-    "killer": "Winslayer",
-    "earliest_spawn": "2026-12-21T08:52:29+02:00",
-    "latest_spawn": "2026-12-21T08:52:29+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-19 17:52:29"
-  },
-  {
-    "server": "Sv3",
-    "boss": "Selupan",
-    "last_kill": "2026-12-19T22:54:17+02:00",
-    "killer": "Zezin",
-    "earliest_spawn": "2026-12-21T08:54:17+02:00",
-    "latest_spawn": "2026-12-21T08:54:17+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-19 17:54:17"
-  },
-  {
     "server": "Sv14",
     "boss": "Selupan",
     "last_kill": "2026-12-19T22:55:51+02:00",
@@ -634,6 +610,30 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-21 03:57:42"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Selupan",
+    "last_kill": "2026-12-21T08:59:36+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-22T18:59:36+02:00",
+    "latest_spawn": "2026-12-22T18:59:36+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-21 03:59:36"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Selupan",
+    "last_kill": "2026-12-21T09:01:04+02:00",
+    "killer": "DraftsStun",
+    "earliest_spawn": "2026-12-22T19:01:04+02:00",
+    "latest_spawn": "2026-12-22T19:01:04+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-21 04:01:04"
   },
   {
     "server": "Sv4",
