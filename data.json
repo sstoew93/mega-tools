@@ -638,14 +638,14 @@
   {
     "server": "Sv1",
     "boss": "Selupan",
-    "last_kill": "2026-12-22T01:21:21+02:00",
-    "killer": "TchimSL",
-    "earliest_spawn": "2026-12-23T11:21:21+02:00",
-    "latest_spawn": "2026-12-23T11:21:21+02:00",
+    "last_kill": "2026-12-22T01:21:39+02:00",
+    "killer": "FauCoNnNBM",
+    "earliest_spawn": "2026-12-23T11:21:39+02:00",
+    "latest_spawn": "2026-12-23T11:21:39+02:00",
     "min_hours": 34.0,
     "max_hours": 34.0,
     "is_fixed": true,
-    "raw_date": "2026-12-21 20:21:21"
+    "raw_date": "2026-12-21 20:21:39"
   },
   {
     "server": "Sv14",
