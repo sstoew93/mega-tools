@@ -36,30 +36,6 @@
     "raw_date": "2026-12-17 06:07:03"
   },
   {
-    "server": "Sv6",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-18T01:08:07+02:00",
-    "killer": "dooJob",
-    "earliest_spawn": "2026-12-21T22:13:07+02:00",
-    "latest_spawn": "2026-12-21T22:13:07+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-17 20:08:07"
-  },
-  {
-    "server": "Sv14",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-18T01:08:44+02:00",
-    "killer": "Elliza",
-    "earliest_spawn": "2026-12-21T22:13:44+02:00",
-    "latest_spawn": "2026-12-21T22:13:44+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-17 20:08:44"
-  },
-  {
     "server": "Sv3",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-18T01:13:28+02:00",
@@ -1366,6 +1342,30 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-21 17:14:57"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-21T22:16:00+02:00",
+    "killer": "DevilWIZ",
+    "earliest_spawn": "2026-12-25T19:21:00+02:00",
+    "latest_spawn": "2026-12-25T19:21:00+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-21 17:16:00"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-21T22:16:41+02:00",
+    "killer": "KISHIRIKA",
+    "earliest_spawn": "2026-12-25T19:21:41+02:00",
+    "latest_spawn": "2026-12-25T19:21:41+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-21 17:16:41"
   },
   {
     "server": "Sv9",
