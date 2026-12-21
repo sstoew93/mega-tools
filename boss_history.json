@@ -1990,5 +1990,23 @@
     "boss": "Nix",
     "killer": "KrabeSL",
     "raw_date_br": "2026-12-21 20:22:29"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Nix",
+    "killer": "KrabeSL",
+    "raw_date_br": "2026-12-21 20:24:30"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Balgass",
+    "killer": "aleSlayeR",
+    "raw_date_br": "2026-12-21 20:24:27"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Nix",
+    "killer": "LostSh0t",
+    "raw_date_br": "2026-12-21 20:24:20"
   }
 ]
