@@ -24,18 +24,6 @@
     "raw_date": "2026-12-16 19:11:46"
   },
   {
-    "server": "Sv16",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-20T03:19:14+02:00",
-    "killer": "ChukN0rr1s",
-    "earliest_spawn": "2026-12-21T20:19:14+02:00",
-    "latest_spawn": "2026-12-21T20:19:14+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-19 22:19:14"
-  },
-  {
     "server": "Sv4",
     "boss": "God of Darkness",
     "last_kill": "2026-12-17T11:07:03+02:00",
@@ -934,6 +922,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-21 14:58:07"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-21T20:16:52+02:00",
+    "killer": "ArrancaTok",
+    "earliest_spawn": "2026-12-23T13:16:52+02:00",
+    "latest_spawn": "2026-12-23T13:16:52+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-21 15:16:52"
   },
   {
     "server": "Sv18",
