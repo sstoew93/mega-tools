@@ -2008,5 +2008,29 @@
     "boss": "Nix",
     "killer": "LostSh0t",
     "raw_date_br": "2026-12-21 20:24:20"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Erohim",
+    "killer": "Alyeska",
+    "raw_date_br": "2026-12-21 20:25:22"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Nix",
+    "killer": "inDriver",
+    "raw_date_br": "2026-12-21 20:25:20"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Balgass",
+    "killer": "Winslayer",
+    "raw_date_br": "2026-12-21 20:25:06"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Balgass",
+    "killer": "TORIANO",
+    "raw_date_br": "2026-12-21 20:24:48"
   }
 ]

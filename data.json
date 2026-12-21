@@ -638,14 +638,14 @@
   {
     "server": "Sv1",
     "boss": "Selupan",
-    "last_kill": "2026-12-22T01:21:39+02:00",
-    "killer": "FauCoNnNBM",
-    "earliest_spawn": "2026-12-23T11:21:39+02:00",
-    "latest_spawn": "2026-12-23T11:21:39+02:00",
+    "last_kill": "2026-12-22T01:25:34+02:00",
+    "killer": "DZN97",
+    "earliest_spawn": "2026-12-23T11:25:34+02:00",
+    "latest_spawn": "2026-12-23T11:25:34+02:00",
     "min_hours": 34.0,
     "max_hours": 34.0,
     "is_fixed": true,
-    "raw_date": "2026-12-21 20:21:39"
+    "raw_date": "2026-12-21 20:25:34"
   },
   {
     "server": "Sv14",
@@ -710,14 +710,14 @@
   {
     "server": "Sv1",
     "boss": "Nightmare",
-    "last_kill": "2026-12-22T01:23:13+02:00",
-    "killer": "KrabeSL",
-    "earliest_spawn": "2026-12-23T18:23:13+02:00",
-    "latest_spawn": "2026-12-23T18:23:13+02:00",
+    "last_kill": "2026-12-22T01:25:29+02:00",
+    "killer": "SENK",
+    "earliest_spawn": "2026-12-23T18:25:29+02:00",
+    "latest_spawn": "2026-12-23T18:25:29+02:00",
     "min_hours": 41.0,
     "max_hours": 41.0,
     "is_fixed": true,
-    "raw_date": "2026-12-21 20:23:13"
+    "raw_date": "2026-12-21 20:25:29"
   },
   {
     "server": "Sv18",
@@ -1382,13 +1382,13 @@
   {
     "server": "Sv1",
     "boss": "Nix",
-    "last_kill": "2026-12-22T01:24:30+02:00",
-    "killer": "KrabeSL",
-    "earliest_spawn": "2026-12-26T05:29:30+02:00",
-    "latest_spawn": "2026-12-26T19:24:30+02:00",
+    "last_kill": "2026-12-22T01:25:20+02:00",
+    "killer": "inDriver",
+    "earliest_spawn": "2026-12-26T05:30:20+02:00",
+    "latest_spawn": "2026-12-26T19:25:20+02:00",
     "min_hours": 100.1,
     "max_hours": 114.0,
     "is_fixed": false,
-    "raw_date": "2026-12-21 20:24:30"
+    "raw_date": "2026-12-21 20:25:20"
   }
 ]
