@@ -36,18 +36,6 @@
     "raw_date": "2026-12-17 06:07:03"
   },
   {
-    "server": "Sv18",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-18T01:02:24+02:00",
-    "killer": "Hond",
-    "earliest_spawn": "2026-12-21T22:07:24+02:00",
-    "latest_spawn": "2026-12-21T22:07:24+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-17 20:02:24"
-  },
-  {
     "server": "Sv8",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-18T01:03:22+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-21 17:06:21"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-21T22:10:23+02:00",
+    "killer": "EnolaHomes",
+    "earliest_spawn": "2026-12-25T19:15:23+02:00",
+    "latest_spawn": "2026-12-25T19:15:23+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-21 17:10:23"
   },
   {
     "server": "Sv9",
