@@ -638,14 +638,14 @@
   {
     "server": "Sv1",
     "boss": "Selupan",
-    "last_kill": "2026-12-22T01:25:34+02:00",
-    "killer": "DZN97",
-    "earliest_spawn": "2026-12-23T11:25:34+02:00",
-    "latest_spawn": "2026-12-23T11:25:34+02:00",
+    "last_kill": "2026-12-22T01:25:44+02:00",
+    "killer": "JudioAk47",
+    "earliest_spawn": "2026-12-23T11:25:44+02:00",
+    "latest_spawn": "2026-12-23T11:25:44+02:00",
     "min_hours": 34.0,
     "max_hours": 34.0,
     "is_fixed": true,
-    "raw_date": "2026-12-21 20:25:34"
+    "raw_date": "2026-12-21 20:25:44"
   },
   {
     "server": "Sv14",
@@ -1382,13 +1382,13 @@
   {
     "server": "Sv1",
     "boss": "Nix",
-    "last_kill": "2026-12-22T01:25:20+02:00",
-    "killer": "inDriver",
-    "earliest_spawn": "2026-12-26T05:30:20+02:00",
-    "latest_spawn": "2026-12-26T19:25:20+02:00",
+    "last_kill": "2026-12-22T01:25:57+02:00",
+    "killer": "VanHaIen",
+    "earliest_spawn": "2026-12-26T05:30:57+02:00",
+    "latest_spawn": "2026-12-26T19:25:57+02:00",
     "min_hours": 100.1,
     "max_hours": 114.0,
     "is_fixed": false,
-    "raw_date": "2026-12-21 20:25:20"
+    "raw_date": "2026-12-21 20:25:57"
   }
 ]
