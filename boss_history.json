@@ -1972,5 +1972,23 @@
     "boss": "Balgass",
     "killer": "SolrakDVDL",
     "raw_date_br": "2026-12-21 20:22:09"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Erohim",
+    "killer": "RB18",
+    "raw_date_br": "2026-12-21 20:22:49"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Nix",
+    "killer": "TORIANO",
+    "raw_date_br": "2026-12-21 20:22:38"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Nix",
+    "killer": "KrabeSL",
+    "raw_date_br": "2026-12-21 20:22:29"
   }
 ]
