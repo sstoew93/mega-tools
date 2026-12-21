@@ -48,18 +48,6 @@
     "raw_date": "2026-12-16 17:29:17"
   },
   {
-    "server": "Sv2",
-    "boss": "Nix",
-    "last_kill": "2026-12-16T22:32:28+02:00",
-    "killer": "XxJEYSERxX",
-    "earliest_spawn": "2026-12-21T02:37:28+02:00",
-    "latest_spawn": "2026-12-21T16:32:28+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-16 17:32:28"
-  },
-  {
     "server": "Sv16",
     "boss": "Nix",
     "last_kill": "2026-12-17T01:01:44+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-21 00:13:55"
+  },
+  {
+    "server": "Sv2",
+    "boss": "Nix",
+    "last_kill": "2026-12-21T07:17:38+02:00",
+    "killer": "Waru4",
+    "earliest_spawn": "2026-12-25T11:22:38+02:00",
+    "latest_spawn": "2026-12-26T01:17:38+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-21 02:17:38"
   }
 ]
