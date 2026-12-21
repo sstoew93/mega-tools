@@ -36,18 +36,6 @@
     "raw_date": "2026-12-17 06:07:03"
   },
   {
-    "server": "Sv2",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-18T00:58:29+02:00",
-    "killer": "FauCoNnNBM",
-    "earliest_spawn": "2026-12-21T22:03:29+02:00",
-    "latest_spawn": "2026-12-21T22:03:29+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-17 19:58:29"
-  },
-  {
     "server": "Sv18",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-18T01:02:24+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-21 08:04:31"
+  },
+  {
+    "server": "Sv2",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-21T22:06:21+02:00",
+    "killer": "eLCangrii",
+    "earliest_spawn": "2026-12-25T19:11:21+02:00",
+    "latest_spawn": "2026-12-25T19:11:21+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-21 17:06:21"
   },
   {
     "server": "Sv9",
