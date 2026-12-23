@@ -48,18 +48,6 @@
     "raw_date": "2026-12-18 10:27:54"
   },
   {
-    "server": "Sv17",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-19T19:14:25+02:00",
-    "killer": "UsbugSUM",
-    "earliest_spawn": "2026-12-23T07:49:25+02:00",
-    "latest_spawn": "2026-12-23T07:49:25+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-19 14:14:25"
-  },
-  {
     "server": "Sv10",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-19T19:16:01+02:00",
@@ -1342,6 +1330,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-22 01:10:11"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-23T07:51:04+02:00",
+    "killer": "JohnteXDL",
+    "earliest_spawn": "2026-12-26T20:26:04+02:00",
+    "latest_spawn": "2026-12-26T20:26:04+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-23 02:51:04"
   },
   {
     "server": "Sv15",
