@@ -48,18 +48,6 @@
     "raw_date": "2026-12-19 08:50:05"
   },
   {
-    "server": "Sv16",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-21T20:16:52+02:00",
-    "killer": "ArrancaTok",
-    "earliest_spawn": "2026-12-23T13:06:52+02:00",
-    "latest_spawn": "2026-12-23T13:06:52+02:00",
-    "min_hours": 40.8,
-    "max_hours": 40.8,
-    "is_fixed": true,
-    "raw_date": "2026-12-21 15:16:52"
-  },
-  {
     "server": "Sv18",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-20T00:05:27+02:00",
@@ -778,6 +766,18 @@
     "max_hours": 40.8,
     "is_fixed": true,
     "raw_date": "2026-12-23 07:57:52"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-23T13:18:28+02:00",
+    "killer": "PipiLord92",
+    "earliest_spawn": "2026-12-25T06:08:28+02:00",
+    "latest_spawn": "2026-12-25T06:08:28+02:00",
+    "min_hours": 40.8,
+    "max_hours": 40.8,
+    "is_fixed": true,
+    "raw_date": "2026-12-23 08:18:28"
   },
   {
     "server": "Sv19",
