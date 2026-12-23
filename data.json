@@ -60,18 +60,6 @@
     "raw_date": "2026-12-19 08:50:05"
   },
   {
-    "server": "Sv10",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-21T19:17:01+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2026-12-23T12:07:01+02:00",
-    "latest_spawn": "2026-12-23T12:07:01+02:00",
-    "min_hours": 40.8,
-    "max_hours": 40.8,
-    "is_fixed": true,
-    "raw_date": "2026-12-21 14:17:01"
-  },
-  {
     "server": "Sv19",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-19T23:48:08+02:00",
@@ -790,6 +778,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-21 00:38:54"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-23T12:15:40+02:00",
+    "killer": "XxVILLEGAS",
+    "earliest_spawn": "2026-12-25T05:05:40+02:00",
+    "latest_spawn": "2026-12-25T05:05:40+02:00",
+    "min_hours": 40.8,
+    "max_hours": 40.8,
+    "is_fixed": true,
+    "raw_date": "2026-12-23 07:15:40"
   },
   {
     "server": "Sv19",
