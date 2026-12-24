@@ -72,18 +72,6 @@
     "raw_date": "2026-12-20 15:58:00"
   },
   {
-    "server": "Sv7",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-20T21:02:14+02:00",
-    "killer": "Waru4",
-    "earliest_spawn": "2026-12-24T19:02:14+02:00",
-    "latest_spawn": "2026-12-28T11:02:14+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-20 16:02:14"
-  },
-  {
     "server": "Sv8",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-20T21:39:34+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-24 17:05:03"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-24T23:01:58+02:00",
+    "killer": "SonyaB",
+    "earliest_spawn": "2026-12-28T21:01:58+02:00",
+    "latest_spawn": "2027-01-01T13:01:58+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-24 18:01:58"
   },
   {
     "server": "Sv17",
