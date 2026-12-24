@@ -24,18 +24,6 @@
     "raw_date": "2026-12-20 09:55:56"
   },
   {
-    "server": "Sv14",
-    "boss": "Nix",
-    "last_kill": "2026-12-20T08:56:51+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-24T13:01:51+02:00",
-    "latest_spawn": "2026-12-25T02:56:51+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-20 03:56:51"
-  },
-  {
     "server": "Sv11",
     "boss": "Nightmare",
     "last_kill": "2026-12-22T22:54:25+02:00",
@@ -1390,5 +1378,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-24 11:15:47"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Nix",
+    "last_kill": "2026-12-25T01:02:27+02:00",
+    "killer": "SonyaB",
+    "earliest_spawn": "2026-12-29T05:07:27+02:00",
+    "latest_spawn": "2026-12-29T19:02:27+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-24 20:02:27"
   }
 ]
