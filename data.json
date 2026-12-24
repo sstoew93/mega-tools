@@ -864,18 +864,6 @@
     "raw_date": "2026-12-21 18:16:44"
   },
   {
-    "server": "Sv1",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-24T04:16:41+02:00",
-    "killer": "TeleweskY",
-    "earliest_spawn": "2026-12-25T21:16:41+02:00",
-    "latest_spawn": "2026-12-25T21:16:41+02:00",
-    "min_hours": 41.0,
-    "max_hours": 41.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-23 23:16:41"
-  },
-  {
     "server": "Sv9",
     "boss": "Nix",
     "last_kill": "2026-12-21T19:13:39+02:00",
@@ -1018,6 +1006,18 @@
     "max_hours": 41.0,
     "is_fixed": true,
     "raw_date": "2026-12-24 08:17:21"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-24T13:23:03+02:00",
+    "killer": "Ceifadora",
+    "earliest_spawn": "2026-12-26T06:23:03+02:00",
+    "latest_spawn": "2026-12-26T06:23:03+02:00",
+    "min_hours": 41.0,
+    "max_hours": 41.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-24 08:23:03"
   },
   {
     "server": "Sv4",
