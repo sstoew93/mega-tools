@@ -108,18 +108,6 @@
     "raw_date": "2026-12-20 09:47:58"
   },
   {
-    "server": "Sv14",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-22T20:00:02+02:00",
-    "killer": "PinkKitty",
-    "earliest_spawn": "2026-12-24T12:50:02+02:00",
-    "latest_spawn": "2026-12-24T12:50:02+02:00",
-    "min_hours": 40.8,
-    "max_hours": 40.8,
-    "is_fixed": true,
-    "raw_date": "2026-12-22 15:00:02"
-  },
-  {
     "server": "Sv19",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-20T14:55:56+02:00",
@@ -1018,6 +1006,18 @@
     "max_hours": 40.8,
     "is_fixed": true,
     "raw_date": "2026-12-24 07:51:14"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-24T13:04:10+02:00",
+    "killer": "PinkKitty",
+    "earliest_spawn": "2026-12-26T05:54:10+02:00",
+    "latest_spawn": "2026-12-26T05:54:10+02:00",
+    "min_hours": 40.8,
+    "max_hours": 40.8,
+    "is_fixed": true,
+    "raw_date": "2026-12-24 08:04:10"
   },
   {
     "server": "Sv4",
