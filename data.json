@@ -72,18 +72,6 @@
     "raw_date": "2026-12-20 01:55:54"
   },
   {
-    "server": "Sv18",
-    "boss": "Selupan",
-    "last_kill": "2026-12-22T19:09:36+02:00",
-    "killer": "PipiLord92",
-    "earliest_spawn": "2026-12-24T05:09:36+02:00",
-    "latest_spawn": "2026-12-24T05:09:36+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-22 14:09:36"
-  },
-  {
     "server": "Sv3",
     "boss": "Selupan",
     "last_kill": "2026-12-22T19:10:43+02:00",
@@ -802,6 +790,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-24 00:26:12"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Selupan",
+    "last_kill": "2026-12-24T05:27:47+02:00",
+    "killer": "mOnRaSUMz",
+    "earliest_spawn": "2026-12-25T15:27:47+02:00",
+    "latest_spawn": "2026-12-25T15:27:47+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-24 00:27:47"
   },
   {
     "server": "Sv17",
