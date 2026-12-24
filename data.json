@@ -12,18 +12,6 @@
     "raw_date": "2026-12-21 03:56:50"
   },
   {
-    "server": "Sv11",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-20T06:55:54+02:00",
-    "killer": "UsbugSUM",
-    "earliest_spawn": "2026-12-24T04:55:54+02:00",
-    "latest_spawn": "2026-12-27T20:55:54+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-20 01:55:54"
-  },
-  {
     "server": "Sv2",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-20T09:14:39+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-24 15:18:01"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-24T20:31:47+02:00",
+    "killer": "DemonEdge",
+    "earliest_spawn": "2026-12-28T18:31:47+02:00",
+    "latest_spawn": "2027-01-01T10:31:47+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-24 15:31:47"
   },
   {
     "server": "Sv17",
