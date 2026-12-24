@@ -36,18 +36,6 @@
     "raw_date": "2026-12-19 11:49:09"
   },
   {
-    "server": "Sv1",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-20T05:40:56+02:00",
-    "killer": "SonyaB",
-    "earliest_spawn": "2026-12-24T03:40:56+02:00",
-    "latest_spawn": "2026-12-27T19:40:56+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-20 00:40:56"
-  },
-  {
     "server": "Sv11",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-20T06:55:54+02:00",
@@ -1354,6 +1342,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-24 09:00:55"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-24T14:46:45+02:00",
+    "killer": "GatlingGun",
+    "earliest_spawn": "2026-12-28T12:46:45+02:00",
+    "latest_spawn": "2027-01-01T04:46:45+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-24 09:46:45"
   },
   {
     "server": "Sv8",
