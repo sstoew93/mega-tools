@@ -84,18 +84,6 @@
     "raw_date": "2026-12-21 17:24:16"
   },
   {
-    "server": "Sv17",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-21T22:26:53+02:00",
-    "killer": "MrHyde",
-    "earliest_spawn": "2026-12-25T19:31:53+02:00",
-    "latest_spawn": "2026-12-25T19:31:53+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-21 17:26:53"
-  },
-  {
     "server": "Sv19",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-21T22:29:45+02:00",
@@ -1330,6 +1318,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-25 14:30:42"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-25T19:34:57+02:00",
+    "killer": "Kasperiano",
+    "earliest_spawn": "2026-12-29T16:39:57+02:00",
+    "latest_spawn": "2026-12-29T16:39:57+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-25 14:34:57"
   },
   {
     "server": "Sv4",
