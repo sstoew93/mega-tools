@@ -108,30 +108,6 @@
     "raw_date": "2026-12-21 06:12:17"
   },
   {
-    "server": "Sv4",
-    "boss": "Selupan",
-    "last_kill": "2026-12-24T05:34:15+02:00",
-    "killer": "mOnRaSUMz",
-    "earliest_spawn": "2026-12-25T15:34:15+02:00",
-    "latest_spawn": "2026-12-25T15:34:15+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-24 00:34:15"
-  },
-  {
-    "server": "Sv9",
-    "boss": "Selupan",
-    "last_kill": "2026-12-24T05:34:16+02:00",
-    "killer": "DraftsStun",
-    "earliest_spawn": "2026-12-25T15:34:16+02:00",
-    "latest_spawn": "2026-12-25T15:34:16+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-24 00:34:16"
-  },
-  {
     "server": "Sv6",
     "boss": "Selupan",
     "last_kill": "2026-12-24T05:34:58+02:00",
@@ -982,6 +958,30 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-25 10:43:03"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Selupan",
+    "last_kill": "2026-12-25T15:44:34+02:00",
+    "killer": "PinkKitty",
+    "earliest_spawn": "2026-12-27T01:44:34+02:00",
+    "latest_spawn": "2026-12-27T01:44:34+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-25 10:44:34"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Selupan",
+    "last_kill": "2026-12-25T15:45:17+02:00",
+    "killer": "FlameFenix",
+    "earliest_spawn": "2026-12-27T01:45:17+02:00",
+    "latest_spawn": "2026-12-27T01:45:17+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-25 10:45:17"
   },
   {
     "server": "Sv10",
