@@ -48,18 +48,6 @@
     "raw_date": "2026-12-20 15:58:00"
   },
   {
-    "server": "Sv8",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-20T21:39:34+02:00",
-    "killer": "Eternuxd",
-    "earliest_spawn": "2026-12-24T19:39:34+02:00",
-    "latest_spawn": "2026-12-28T11:39:34+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-20 16:39:34"
-  },
-  {
     "server": "Sv18",
     "boss": "Nix",
     "last_kill": "2026-12-20T15:55:48+02:00",
@@ -1342,6 +1330,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-24 11:15:47"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-25T05:43:24+02:00",
+    "killer": "SonyaB",
+    "earliest_spawn": "2026-12-29T03:43:24+02:00",
+    "latest_spawn": "2027-01-01T19:43:24+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-25 00:43:24"
   },
   {
     "server": "Sv14",
