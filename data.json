@@ -48,18 +48,6 @@
     "raw_date": "2026-12-21 03:18:37"
   },
   {
-    "server": "Sv16",
-    "boss": "Nix",
-    "last_kill": "2026-12-21T10:30:15+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-25T14:35:15+02:00",
-    "latest_spawn": "2026-12-26T04:30:15+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-21 05:30:15"
-  },
-  {
     "server": "Sv10",
     "boss": "Nix",
     "last_kill": "2026-12-21T11:12:17+02:00",
@@ -82,18 +70,6 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-21 17:29:45"
-  },
-  {
-    "server": "Sv1",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-21T22:33:24+02:00",
-    "killer": "EnolaHomes",
-    "earliest_spawn": "2026-12-25T19:38:24+02:00",
-    "latest_spawn": "2026-12-25T19:38:24+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-21 17:33:24"
   },
   {
     "server": "Sv11",
@@ -1332,6 +1308,18 @@
     "raw_date": "2026-12-25 14:40:24"
   },
   {
+    "server": "Sv1",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-25T19:41:43+02:00",
+    "killer": "Zegui",
+    "earliest_spawn": "2026-12-29T16:46:43+02:00",
+    "latest_spawn": "2026-12-29T16:46:43+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-25 14:41:43"
+  },
+  {
     "server": "Sv4",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-25T18:51:14+02:00",
@@ -1390,5 +1378,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-25 14:10:57"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Nix",
+    "last_kill": "2026-12-25T19:41:25+02:00",
+    "killer": "SolrakDVDL",
+    "earliest_spawn": "2026-12-29T23:46:25+02:00",
+    "latest_spawn": "2026-12-30T13:41:25+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-25 14:41:25"
   }
 ]
