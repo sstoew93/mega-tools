@@ -36,18 +36,6 @@
     "raw_date": "2026-12-20 10:31:59"
   },
   {
-    "server": "Sv4",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-21T05:38:54+02:00",
-    "killer": "VAMPETAA",
-    "earliest_spawn": "2026-12-25T03:38:54+02:00",
-    "latest_spawn": "2026-12-28T19:38:54+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-21 00:38:54"
-  },
-  {
     "server": "Sv2",
     "boss": "Nix",
     "last_kill": "2026-12-21T07:17:38+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-25 10:34:45"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-25T18:51:14+02:00",
+    "killer": "NexusDM",
+    "earliest_spawn": "2026-12-29T16:51:14+02:00",
+    "latest_spawn": "2027-01-02T08:51:14+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-25 13:51:14"
   },
   {
     "server": "Sv19",
