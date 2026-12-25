@@ -60,18 +60,6 @@
     "raw_date": "2026-12-21 00:13:55"
   },
   {
-    "server": "Sv16",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-21T11:28:14+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-25T09:28:14+02:00",
-    "latest_spawn": "2026-12-29T01:28:14+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-21 06:28:14"
-  },
-  {
     "server": "Sv2",
     "boss": "Nix",
     "last_kill": "2026-12-21T07:17:38+02:00",
@@ -118,18 +106,6 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-21 06:12:17"
-  },
-  {
-    "server": "Sv18",
-    "boss": "Selupan",
-    "last_kill": "2026-12-24T05:27:47+02:00",
-    "killer": "mOnRaSUMz",
-    "earliest_spawn": "2026-12-25T15:27:47+02:00",
-    "latest_spawn": "2026-12-25T15:27:47+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-24 00:27:47"
   },
   {
     "server": "Sv3",
@@ -996,6 +972,18 @@
     "raw_date": "2026-12-25 10:31:42"
   },
   {
+    "server": "Sv18",
+    "boss": "Selupan",
+    "last_kill": "2026-12-25T15:33:42+02:00",
+    "killer": "PinkKitty",
+    "earliest_spawn": "2026-12-27T01:33:42+02:00",
+    "latest_spawn": "2026-12-27T01:33:42+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-25 10:33:42"
+  },
+  {
     "server": "Sv10",
     "boss": "Nightmare",
     "last_kill": "2026-12-25T09:58:25+02:00",
@@ -1378,6 +1366,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-25 09:42:39"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-25T15:34:45+02:00",
+    "killer": "Guasakaka",
+    "earliest_spawn": "2026-12-29T13:34:45+02:00",
+    "latest_spawn": "2027-01-02T05:34:45+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-25 10:34:45"
   },
   {
     "server": "Sv19",
