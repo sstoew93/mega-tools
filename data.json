@@ -36,18 +36,6 @@
     "raw_date": "2026-12-25 06:40:59"
   },
   {
-    "server": "Sv11",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-23T09:17:02+02:00",
-    "killer": "MacKgorBan",
-    "earliest_spawn": "2026-12-26T21:52:02+02:00",
-    "latest_spawn": "2026-12-26T21:52:02+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-23 04:17:02"
-  },
-  {
     "server": "Sv10",
     "boss": "God of Darkness",
     "last_kill": "2026-12-22T12:27:58+02:00",
@@ -1330,6 +1318,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-26 15:51:19"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-26T21:58:25+02:00",
+    "killer": "MacKgorBan",
+    "earliest_spawn": "2026-12-30T10:33:25+02:00",
+    "latest_spawn": "2026-12-30T10:33:25+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-26 16:58:25"
   },
   {
     "server": "Sv4",
