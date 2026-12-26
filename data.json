@@ -60,18 +60,6 @@
     "raw_date": "2026-12-21 20:25:57"
   },
   {
-    "server": "Sv1",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-24T13:23:03+02:00",
-    "killer": "Ceifadora",
-    "earliest_spawn": "2026-12-26T06:28:03+02:00",
-    "latest_spawn": "2026-12-26T06:28:03+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-24 08:23:03"
-  },
-  {
     "server": "Sv8",
     "boss": "Nightmare",
     "last_kill": "2026-12-24T13:30:54+02:00",
@@ -742,6 +730,18 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2026-12-26 01:16:41"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-26T06:29:15+02:00",
+    "killer": "Siuh",
+    "earliest_spawn": "2026-12-27T23:34:15+02:00",
+    "latest_spawn": "2026-12-27T23:34:15+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-26 01:29:15"
   },
   {
     "server": "Sv11",
