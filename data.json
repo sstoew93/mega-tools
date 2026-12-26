@@ -73,18 +73,6 @@
   },
   {
     "server": "Sv19",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-24T13:55:12+02:00",
-    "killer": "Ceifadora",
-    "earliest_spawn": "2026-12-26T07:00:12+02:00",
-    "latest_spawn": "2026-12-26T07:00:12+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-24 08:55:12"
-  },
-  {
-    "server": "Sv19",
     "boss": "Selupan",
     "last_kill": "2026-12-24T22:28:11+02:00",
     "killer": "mOnRaSUMz",
@@ -742,6 +730,18 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2026-12-26 01:30:44"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-26T07:06:50+02:00",
+    "killer": "SonyaB",
+    "earliest_spawn": "2026-12-28T00:11:50+02:00",
+    "latest_spawn": "2026-12-28T00:11:50+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-26 02:06:50"
   },
   {
     "server": "Sv11",
