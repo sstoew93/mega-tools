@@ -216,18 +216,6 @@
     "raw_date": "2026-12-23 03:14:10"
   },
   {
-    "server": "Sv15",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-22T11:20:56+02:00",
-    "killer": "PR0FANA",
-    "earliest_spawn": "2026-12-26T21:20:56+02:00",
-    "latest_spawn": "2026-12-29T11:20:56+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-22 06:20:56"
-  },
-  {
     "server": "Sv11",
     "boss": "Selupan",
     "last_kill": "2026-12-25T11:40:59+02:00",
@@ -1390,5 +1378,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-26 10:08:38"
+  },
+  {
+    "server": "Sv15",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-26T18:38:20+02:00",
+    "killer": "PR0FANA",
+    "earliest_spawn": "2026-12-31T04:38:20+02:00",
+    "latest_spawn": "2027-01-02T18:38:20+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-26 13:38:20"
   }
 ]
