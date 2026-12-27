@@ -204,18 +204,6 @@
     "raw_date": "2026-12-26 02:52:22"
   },
   {
-    "server": "Sv11",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-23T15:09:32+02:00",
-    "killer": "DL190",
-    "earliest_spawn": "2026-12-28T01:09:32+02:00",
-    "latest_spawn": "2026-12-30T15:09:32+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-23 10:09:32"
-  },
-  {
     "server": "Sv18",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-24T04:09:26+02:00",
@@ -1390,5 +1378,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-27 05:25:55"
+  },
+  {
+    "server": "Sv11",
+    "boss": "God of Darkness",
+    "last_kill": "2026-12-27T20:29:22+02:00",
+    "killer": "DL190",
+    "earliest_spawn": "2027-01-01T06:29:22+02:00",
+    "latest_spawn": "2027-01-03T20:29:22+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-27 15:29:22"
   }
 ]
