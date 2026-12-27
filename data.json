@@ -48,18 +48,6 @@
     "raw_date": "2026-12-26 01:16:41"
   },
   {
-    "server": "Sv8",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-26T06:30:44+02:00",
-    "killer": "SonyaB",
-    "earliest_spawn": "2026-12-27T23:35:44+02:00",
-    "latest_spawn": "2026-12-27T23:35:44+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 01:30:44"
-  },
-  {
     "server": "Sv19",
     "boss": "Nightmare",
     "last_kill": "2026-12-26T07:06:50+02:00",
@@ -862,6 +850,18 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2026-12-27 18:28:27"
+  },
+  {
+    "server": "Sv8",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-27T23:29:35+02:00",
+    "killer": "xXGritoXx",
+    "earliest_spawn": "2026-12-29T16:34:35+02:00",
+    "latest_spawn": "2026-12-29T16:34:35+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-27 18:29:35"
   },
   {
     "server": "Sv3",
