@@ -156,18 +156,6 @@
     "raw_date": "2026-12-24 18:01:58"
   },
   {
-    "server": "Sv10",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-27T04:26:15+02:00",
-    "killer": "XxVILLEGAS",
-    "earliest_spawn": "2026-12-28T21:31:15+02:00",
-    "latest_spawn": "2026-12-28T21:31:15+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 23:26:15"
-  },
-  {
     "server": "Sv11",
     "boss": "Nightmare",
     "last_kill": "2026-12-27T05:22:03+02:00",
@@ -1186,6 +1174,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-26 20:25:56"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-28T22:15:01+02:00",
+    "killer": "Collette",
+    "earliest_spawn": "2026-12-30T15:20:01+02:00",
+    "latest_spawn": "2026-12-30T15:20:01+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-28 17:15:01"
   },
   {
     "server": "Sv4",
