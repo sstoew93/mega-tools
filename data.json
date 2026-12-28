@@ -84,30 +84,6 @@
     "raw_date": "2026-12-24 06:40:58"
   },
   {
-    "server": "Sv6",
-    "boss": "Selupan",
-    "last_kill": "2026-12-27T01:52:01+02:00",
-    "killer": "Eternuxd",
-    "earliest_spawn": "2026-12-28T11:52:01+02:00",
-    "latest_spawn": "2026-12-28T11:52:01+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 20:52:01"
-  },
-  {
-    "server": "Sv15",
-    "boss": "Selupan",
-    "last_kill": "2026-12-27T01:52:41+02:00",
-    "killer": "PinkKitty",
-    "earliest_spawn": "2026-12-28T11:52:41+02:00",
-    "latest_spawn": "2026-12-28T11:52:41+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 20:52:41"
-  },
-  {
     "server": "Sv8",
     "boss": "Selupan",
     "last_kill": "2026-12-27T01:54:45+02:00",
@@ -994,6 +970,30 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-28 06:56:37"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Selupan",
+    "last_kill": "2026-12-28T11:59:51+02:00",
+    "killer": "MoonSIayer",
+    "earliest_spawn": "2026-12-29T21:59:51+02:00",
+    "latest_spawn": "2026-12-29T21:59:51+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-28 06:59:51"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Selupan",
+    "last_kill": "2026-12-28T12:00:46+02:00",
+    "killer": "xFloryn",
+    "earliest_spawn": "2026-12-29T22:00:46+02:00",
+    "latest_spawn": "2026-12-29T22:00:46+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-28 07:00:46"
   },
   {
     "server": "Sv2",
