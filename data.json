@@ -24,18 +24,6 @@
     "raw_date": "2026-12-26 17:40:04"
   },
   {
-    "server": "Sv3",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-24T11:38:53+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-28T09:38:53+02:00",
-    "latest_spawn": "2027-01-01T01:38:53+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-24 06:38:53"
-  },
-  {
     "server": "Sv8",
     "boss": "God of Darkness",
     "last_kill": "2026-12-24T03:35:02+02:00",
@@ -1354,6 +1342,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-28 18:56:52"
+  },
+  {
+    "server": "Sv3",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-29T00:44:33+02:00",
+    "killer": "REDLOBO",
+    "earliest_spawn": "2027-01-01T22:44:33+02:00",
+    "latest_spawn": "2027-01-05T14:44:33+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-28 19:44:33"
   },
   {
     "server": "Sv2",
