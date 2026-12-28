@@ -12,18 +12,6 @@
     "raw_date": "2026-12-21 20:25:57"
   },
   {
-    "server": "Sv18",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-24T04:09:26+02:00",
-    "killer": "LogiElf",
-    "earliest_spawn": "2026-12-28T02:09:26+02:00",
-    "latest_spawn": "2026-12-31T18:09:26+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-23 23:09:26"
-  },
-  {
     "server": "Sv14",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-24T05:07:26+02:00",
@@ -1342,6 +1330,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-28 10:14:22"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-28T20:47:43+02:00",
+    "killer": "Babayaga96",
+    "earliest_spawn": "2027-01-01T18:47:43+02:00",
+    "latest_spawn": "2027-01-05T10:47:43+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-28 15:47:43"
   },
   {
     "server": "Sv4",
