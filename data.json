@@ -84,18 +84,6 @@
     "raw_date": "2026-12-24 09:46:45"
   },
   {
-    "server": "Sv1",
-    "boss": "Selupan",
-    "last_kill": "2026-12-27T03:24:37+02:00",
-    "killer": "VicSL",
-    "earliest_spawn": "2026-12-28T13:24:37+02:00",
-    "latest_spawn": "2026-12-28T13:24:37+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 22:24:37"
-  },
-  {
     "server": "Sv8",
     "boss": "God of Darkness",
     "last_kill": "2026-12-24T03:35:02+02:00",
@@ -1006,6 +994,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-25 14:41:25"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Selupan",
+    "last_kill": "2026-12-28T14:08:40+02:00",
+    "killer": "MeloPone",
+    "earliest_spawn": "2026-12-30T00:08:40+02:00",
+    "latest_spawn": "2026-12-30T00:08:40+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-28 09:08:40"
   },
   {
     "server": "Sv10",
