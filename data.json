@@ -84,18 +84,6 @@
     "raw_date": "2026-12-24 06:40:58"
   },
   {
-    "server": "Sv14",
-    "boss": "Selupan",
-    "last_kill": "2026-12-27T01:42:26+02:00",
-    "killer": "Eternuxd",
-    "earliest_spawn": "2026-12-28T11:42:26+02:00",
-    "latest_spawn": "2026-12-28T11:42:26+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 20:42:26"
-  },
-  {
     "server": "Sv16",
     "boss": "Selupan",
     "last_kill": "2026-12-27T01:43:21+02:00",
@@ -994,6 +982,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-28 06:47:41"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Selupan",
+    "last_kill": "2026-12-28T11:49:10+02:00",
+    "killer": "inDriver",
+    "earliest_spawn": "2026-12-29T21:49:10+02:00",
+    "latest_spawn": "2026-12-29T21:49:10+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-28 06:49:10"
   },
   {
     "server": "Sv2",
