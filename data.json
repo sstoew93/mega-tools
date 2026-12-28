@@ -60,18 +60,6 @@
     "raw_date": "2026-12-24 06:38:53"
   },
   {
-    "server": "Sv5",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-24T14:00:55+02:00",
-    "killer": "PinkKitty",
-    "earliest_spawn": "2026-12-28T12:00:55+02:00",
-    "latest_spawn": "2027-01-01T04:00:55+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-24 09:00:55"
-  },
-  {
     "server": "Sv1",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-24T14:46:45+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-28 08:15:53"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Lord of Ferea",
+    "last_kill": "2026-12-28T15:14:22+02:00",
+    "killer": "Runlex",
+    "earliest_spawn": "2027-01-01T13:14:22+02:00",
+    "latest_spawn": "2027-01-05T05:14:22+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-28 10:14:22"
   },
   {
     "server": "Sv4",
