@@ -144,30 +144,6 @@
     "raw_date": "2026-12-27 18:29:35"
   },
   {
-    "server": "Sv5",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:40:02+02:00",
-    "killer": "S7V3N",
-    "earliest_spawn": "2026-12-29T16:45:02+02:00",
-    "latest_spawn": "2026-12-29T16:45:02+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:40:02"
-  },
-  {
-    "server": "Sv16",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:40:24+02:00",
-    "killer": "xFloryn",
-    "earliest_spawn": "2026-12-29T16:45:24+02:00",
-    "latest_spawn": "2026-12-29T16:45:24+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:40:24"
-  },
-  {
     "server": "Sv9",
     "boss": "Nightmare",
     "last_kill": "2026-12-27T23:40:31+02:00",
@@ -1330,6 +1306,30 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-29 11:45:06"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:47:57+02:00",
+    "killer": "illKushlli",
+    "earliest_spawn": "2027-01-02T13:52:57+02:00",
+    "latest_spawn": "2027-01-02T13:52:57+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:47:57"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:48:18+02:00",
+    "killer": "Nceutempao",
+    "earliest_spawn": "2027-01-02T13:53:18+02:00",
+    "latest_spawn": "2027-01-02T13:53:18+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:48:18"
   },
   {
     "server": "Sv6",
