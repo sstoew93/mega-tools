@@ -156,18 +156,6 @@
     "raw_date": "2026-12-27 18:16:40"
   },
   {
-    "server": "Sv4",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:20:55+02:00",
-    "killer": "AoEx",
-    "earliest_spawn": "2026-12-29T16:25:55+02:00",
-    "latest_spawn": "2026-12-29T16:25:55+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:20:55"
-  },
-  {
     "server": "Sv15",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-25T19:21:58+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-29 11:27:22"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:28:54+02:00",
+    "killer": "lXERNE4Sl",
+    "earliest_spawn": "2027-01-02T13:33:54+02:00",
+    "latest_spawn": "2027-01-02T13:33:54+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:28:54"
   },
   {
     "server": "Sv6",
