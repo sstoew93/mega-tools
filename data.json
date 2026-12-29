@@ -48,18 +48,6 @@
     "raw_date": "2026-12-24 02:14:04"
   },
   {
-    "server": "Sv14",
-    "boss": "Nix",
-    "last_kill": "2026-12-25T01:02:27+02:00",
-    "killer": "SonyaB",
-    "earliest_spawn": "2026-12-29T05:07:27+02:00",
-    "latest_spawn": "2026-12-29T19:02:27+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-24 20:02:27"
-  },
-  {
     "server": "Sv6",
     "boss": "Nix",
     "last_kill": "2026-12-25T01:56:51+02:00",
@@ -154,18 +142,6 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2026-12-27 18:29:35"
-  },
-  {
-    "server": "Sv10",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:35:59+02:00",
-    "killer": "XxVILLEGAS",
-    "earliest_spawn": "2026-12-29T16:40:59+02:00",
-    "latest_spawn": "2026-12-29T16:40:59+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:35:59"
   },
   {
     "server": "Sv5",
@@ -1344,6 +1320,18 @@
     "raw_date": "2026-12-29 11:42:51"
   },
   {
+    "server": "Sv10",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:45:06+02:00",
+    "killer": "Longwang1",
+    "earliest_spawn": "2027-01-02T13:50:06+02:00",
+    "latest_spawn": "2027-01-02T13:50:06+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:45:06"
+  },
+  {
     "server": "Sv6",
     "boss": "God of Darkness",
     "last_kill": "2026-12-29T06:28:01+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-29 11:44:19"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Nix",
+    "last_kill": "2026-12-29T16:45:47+02:00",
+    "killer": "Babayaga96",
+    "earliest_spawn": "2027-01-02T20:50:47+02:00",
+    "latest_spawn": "2027-01-03T10:45:47+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-29 11:45:47"
   }
 ]
