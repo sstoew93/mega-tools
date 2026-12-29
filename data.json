@@ -180,18 +180,6 @@
     "raw_date": "2026-12-27 18:29:35"
   },
   {
-    "server": "Sv9",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:30:42+02:00",
-    "killer": "Hond",
-    "earliest_spawn": "2026-12-29T16:35:42+02:00",
-    "latest_spawn": "2026-12-29T16:35:42+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:30:42"
-  },
-  {
     "server": "Sv17",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-25T19:34:57+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-29 11:37:29"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:38:37+02:00",
+    "killer": "lXERNE4Sl",
+    "earliest_spawn": "2027-01-02T13:43:37+02:00",
+    "latest_spawn": "2027-01-02T13:43:37+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:38:37"
   },
   {
     "server": "Sv6",
