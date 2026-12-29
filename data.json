@@ -108,30 +108,6 @@
     "raw_date": "2026-12-25 11:07:26"
   },
   {
-    "server": "Sv17",
-    "boss": "Selupan",
-    "last_kill": "2026-12-28T11:54:20+02:00",
-    "killer": "Asamiya",
-    "earliest_spawn": "2026-12-29T21:54:20+02:00",
-    "latest_spawn": "2026-12-29T21:54:20+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-28 06:54:20"
-  },
-  {
-    "server": "Sv9",
-    "boss": "Selupan",
-    "last_kill": "2026-12-28T11:55:34+02:00",
-    "killer": "Kasperiano",
-    "earliest_spawn": "2026-12-29T21:55:34+02:00",
-    "latest_spawn": "2026-12-29T21:55:34+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-28 06:55:34"
-  },
-  {
     "server": "Sv4",
     "boss": "Selupan",
     "last_kill": "2026-12-28T11:56:37+02:00",
@@ -670,6 +646,30 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-29 16:58:12"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Selupan",
+    "last_kill": "2026-12-29T21:59:40+02:00",
+    "killer": "PinkKitty",
+    "earliest_spawn": "2026-12-31T07:59:40+02:00",
+    "latest_spawn": "2026-12-31T07:59:40+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 16:59:40"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Selupan",
+    "last_kill": "2026-12-29T22:00:40+02:00",
+    "killer": "PinkKitty",
+    "earliest_spawn": "2026-12-31T08:00:40+02:00",
+    "latest_spawn": "2026-12-31T08:00:40+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 17:00:40"
   },
   {
     "server": "Sv15",
