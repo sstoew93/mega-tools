@@ -120,18 +120,6 @@
     "raw_date": "2026-12-25 14:41:25"
   },
   {
-    "server": "Sv1",
-    "boss": "Selupan",
-    "last_kill": "2026-12-28T14:08:40+02:00",
-    "killer": "MeloPone",
-    "earliest_spawn": "2026-12-30T00:08:40+02:00",
-    "latest_spawn": "2026-12-30T00:08:40+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-28 09:08:40"
-  },
-  {
     "server": "Sv10",
     "boss": "Nix",
     "last_kill": "2026-12-26T02:25:21+02:00",
@@ -718,6 +706,18 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2026-12-29 11:17:14"
+  },
+  {
+    "server": "Sv1",
+    "boss": "Selupan",
+    "last_kill": "2026-12-30T00:10:40+02:00",
+    "killer": "CHINOOS0",
+    "earliest_spawn": "2026-12-31T10:10:40+02:00",
+    "latest_spawn": "2026-12-31T10:10:40+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 19:10:40"
   },
   {
     "server": "Sv1",
