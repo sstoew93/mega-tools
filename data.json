@@ -168,18 +168,6 @@
     "raw_date": "2026-12-27 18:29:35"
   },
   {
-    "server": "Sv17",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:34:57+02:00",
-    "killer": "Kasperiano",
-    "earliest_spawn": "2026-12-29T16:39:57+02:00",
-    "latest_spawn": "2026-12-29T16:39:57+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:34:57"
-  },
-  {
     "server": "Sv10",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-25T19:35:59+02:00",
@@ -1354,6 +1342,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-29 11:38:37"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:42:51+02:00",
+    "killer": "TumamiRW",
+    "earliest_spawn": "2027-01-02T13:47:51+02:00",
+    "latest_spawn": "2027-01-02T13:47:51+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:42:51"
   },
   {
     "server": "Sv6",
