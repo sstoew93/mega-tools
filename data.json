@@ -36,18 +36,6 @@
     "raw_date": "2026-12-24 02:14:04"
   },
   {
-    "server": "Sv15",
-    "boss": "Nix",
-    "last_kill": "2026-12-25T08:17:54+02:00",
-    "killer": "GatlingGun",
-    "earliest_spawn": "2026-12-29T12:22:54+02:00",
-    "latest_spawn": "2026-12-30T02:17:54+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-25 03:17:54"
-  },
-  {
     "server": "Sv9",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-25T14:42:39+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-29 12:34:36"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Nix",
+    "last_kill": "2026-12-29T22:14:58+02:00",
+    "killer": "PinkKitty",
+    "earliest_spawn": "2027-01-03T02:19:58+02:00",
+    "latest_spawn": "2027-01-03T16:14:58+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-29 17:14:58"
   },
   {
     "server": "Sv8",
