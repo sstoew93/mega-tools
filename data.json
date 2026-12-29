@@ -156,30 +156,6 @@
     "raw_date": "2026-12-27 18:16:40"
   },
   {
-    "server": "Sv15",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:21:58+02:00",
-    "killer": "mOnRaCWB",
-    "earliest_spawn": "2026-12-29T16:26:58+02:00",
-    "latest_spawn": "2026-12-29T16:26:58+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:21:58"
-  },
-  {
-    "server": "Sv7",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:22:56+02:00",
-    "killer": "S7V3N",
-    "earliest_spawn": "2026-12-29T16:27:56+02:00",
-    "latest_spawn": "2026-12-29T16:27:56+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:22:56"
-  },
-  {
     "server": "Sv6",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-25T19:24:08+02:00",
@@ -1366,6 +1342,30 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-29 11:28:54"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:29:50+02:00",
+    "killer": "szTITOsz",
+    "earliest_spawn": "2027-01-02T13:34:50+02:00",
+    "latest_spawn": "2027-01-02T13:34:50+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:29:50"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:30:52+02:00",
+    "killer": "dooJob",
+    "earliest_spawn": "2027-01-02T13:35:52+02:00",
+    "latest_spawn": "2027-01-02T13:35:52+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:30:52"
   },
   {
     "server": "Sv6",
