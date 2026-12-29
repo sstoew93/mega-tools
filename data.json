@@ -108,18 +108,6 @@
     "raw_date": "2026-12-25 11:07:26"
   },
   {
-    "server": "Sv6",
-    "boss": "Selupan",
-    "last_kill": "2026-12-28T11:59:51+02:00",
-    "killer": "MoonSIayer",
-    "earliest_spawn": "2026-12-29T21:59:51+02:00",
-    "latest_spawn": "2026-12-29T21:59:51+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-28 06:59:51"
-  },
-  {
     "server": "Sv15",
     "boss": "Selupan",
     "last_kill": "2026-12-28T12:00:46+02:00",
@@ -670,6 +658,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2026-12-29 17:02:05"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Selupan",
+    "last_kill": "2026-12-29T22:03:28+02:00",
+    "killer": "Wata",
+    "earliest_spawn": "2026-12-31T08:03:28+02:00",
+    "latest_spawn": "2026-12-31T08:03:28+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 17:03:28"
   },
   {
     "server": "Sv15",
