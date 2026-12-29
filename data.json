@@ -144,18 +144,6 @@
     "raw_date": "2026-12-27 16:41:44"
   },
   {
-    "server": "Sv2",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:14:18+02:00",
-    "killer": "xCleanx",
-    "earliest_spawn": "2026-12-29T16:19:18+02:00",
-    "latest_spawn": "2026-12-29T16:19:18+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:14:18"
-  },
-  {
     "server": "Sv14",
     "boss": "Nightmare",
     "last_kill": "2026-12-27T23:16:40+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-29 03:42:42"
+  },
+  {
+    "server": "Sv2",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:22:10+02:00",
+    "killer": "ShinHaRi",
+    "earliest_spawn": "2027-01-02T13:27:10+02:00",
+    "latest_spawn": "2027-01-02T13:27:10+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:22:10"
   },
   {
     "server": "Sv6",
