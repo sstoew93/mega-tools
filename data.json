@@ -156,18 +156,6 @@
     "raw_date": "2026-12-27 18:16:40"
   },
   {
-    "server": "Sv6",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-25T19:24:08+02:00",
-    "killer": "Kasperiano",
-    "earliest_spawn": "2026-12-29T16:29:08+02:00",
-    "latest_spawn": "2026-12-29T16:29:08+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-25 14:24:08"
-  },
-  {
     "server": "Sv14",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-25T19:24:43+02:00",
@@ -1366,6 +1354,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2026-12-29 11:30:52"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Lord Silvester",
+    "last_kill": "2026-12-29T16:32:06+02:00",
+    "killer": "ChaosRunic",
+    "earliest_spawn": "2027-01-02T13:37:06+02:00",
+    "latest_spawn": "2027-01-02T13:37:06+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-29 11:32:06"
   },
   {
     "server": "Sv6",
