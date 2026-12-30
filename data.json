@@ -72,18 +72,6 @@
     "raw_date": "2026-12-25 21:48:05"
   },
   {
-    "server": "Sv19",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-27T01:25:56+02:00",
-    "killer": "FuryTxSUM",
-    "earliest_spawn": "2026-12-30T14:00:56+02:00",
-    "latest_spawn": "2026-12-30T14:00:56+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 20:25:56"
-  },
-  {
     "server": "Sv10",
     "boss": "Nightmare",
     "last_kill": "2026-12-28T22:15:01+02:00",
@@ -1318,6 +1306,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-29 12:27:35"
+  },
+  {
+    "server": "Sv19",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-30T15:03:03+02:00",
+    "killer": "LiamHuynh",
+    "earliest_spawn": "2027-01-03T03:38:03+02:00",
+    "latest_spawn": "2027-01-03T03:38:03+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-30 10:03:03"
   },
   {
     "server": "Sv7",
