@@ -96,18 +96,6 @@
     "raw_date": "2026-12-25 21:48:05"
   },
   {
-    "server": "Sv14",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-26T20:50:01+02:00",
-    "killer": "IMammothl",
-    "earliest_spawn": "2026-12-30T09:25:01+02:00",
-    "latest_spawn": "2026-12-30T09:25:01+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 15:50:01"
-  },
-  {
     "server": "Sv8",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-26T20:51:19+02:00",
@@ -1294,6 +1282,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2026-12-30 04:29:03"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Core Magriffy",
+    "last_kill": "2026-12-30T09:29:28+02:00",
+    "killer": "Gt0p44",
+    "earliest_spawn": "2027-01-02T22:04:28+02:00",
+    "latest_spawn": "2027-01-02T22:04:28+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2026-12-30 04:29:28"
   },
   {
     "server": "Sv9",
