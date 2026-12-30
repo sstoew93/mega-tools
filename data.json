@@ -48,18 +48,6 @@
     "raw_date": "2026-12-25 04:44:02"
   },
   {
-    "server": "Sv17",
-    "boss": "Nix",
-    "last_kill": "2026-12-25T19:10:57+02:00",
-    "killer": "xCleanx",
-    "earliest_spawn": "2026-12-29T23:15:57+02:00",
-    "latest_spawn": "2026-12-30T13:10:57+02:00",
-    "min_hours": 100.1,
-    "max_hours": 114.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-25 14:10:57"
-  },
-  {
     "server": "Sv10",
     "boss": "Nix",
     "last_kill": "2026-12-26T02:25:21+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 114.0,
     "is_fixed": false,
     "raw_date": "2026-12-30 02:56:38"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Nix",
+    "last_kill": "2026-12-30T09:51:23+02:00",
+    "killer": "Guasakaka",
+    "earliest_spawn": "2027-01-03T13:56:23+02:00",
+    "latest_spawn": "2027-01-04T03:51:23+02:00",
+    "min_hours": 100.1,
+    "max_hours": 114.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-30 04:51:23"
   }
 ]
