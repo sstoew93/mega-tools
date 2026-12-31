@@ -12,18 +12,6 @@
     "raw_date": "2026-12-26 17:40:04"
   },
   {
-    "server": "Sv10",
-    "boss": "Selupan",
-    "last_kill": "2026-12-27T04:13:56+02:00",
-    "killer": "XxVILLEGAS",
-    "earliest_spawn": "2026-12-28T14:13:56+02:00",
-    "latest_spawn": "2026-12-28T14:13:56+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-26 23:13:56"
-  },
-  {
     "server": "Sv18",
     "boss": "God of Darkness",
     "last_kill": "2026-12-26T13:17:01+02:00",
@@ -514,6 +502,18 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-28 08:15:53"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Selupan",
+    "last_kill": "2026-12-31T02:07:12+02:00",
+    "killer": "XxVILLEGAS",
+    "earliest_spawn": "2027-01-01T12:07:12+02:00",
+    "latest_spawn": "2027-01-01T12:07:12+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2026-12-30 21:07:12"
   },
   {
     "server": "Sv5",
