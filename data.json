@@ -48,18 +48,6 @@
     "raw_date": "2026-12-26 15:35:36"
   },
   {
-    "server": "Sv15",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-29T15:47:26+02:00",
-    "killer": "OsasUwewe",
-    "earliest_spawn": "2026-12-31T08:52:26+02:00",
-    "latest_spawn": "2026-12-31T08:52:26+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-29 10:47:26"
-  },
-  {
     "server": "Sv3",
     "boss": "Nightmare",
     "last_kill": "2026-12-29T15:53:17+02:00",
@@ -610,6 +598,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-28 08:02:00"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-31T08:45:01+02:00",
+    "killer": "CHINOOS0",
+    "earliest_spawn": "2027-01-02T01:50:01+02:00",
+    "latest_spawn": "2027-01-02T01:50:01+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-31 03:45:01"
   },
   {
     "server": "Sv6",
