@@ -72,18 +72,6 @@
     "raw_date": "2026-12-29 13:14:36"
   },
   {
-    "server": "Sv14",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-29T18:27:49+02:00",
-    "killer": "PinkKitty",
-    "earliest_spawn": "2026-12-31T11:32:49+02:00",
-    "latest_spawn": "2026-12-31T11:32:49+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-29 13:27:49"
-  },
-  {
     "server": "Sv8",
     "boss": "Nightmare",
     "last_kill": "2026-12-29T18:40:45+02:00",
@@ -634,6 +622,18 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2026-12-31 06:48:49"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Nightmare",
+    "last_kill": "2026-12-31T12:02:39+02:00",
+    "killer": "Guasakaka",
+    "earliest_spawn": "2027-01-02T05:07:39+02:00",
+    "latest_spawn": "2027-01-02T05:07:39+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2026-12-31 07:02:39"
   },
   {
     "server": "Sv15",
