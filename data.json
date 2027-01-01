@@ -12,18 +12,6 @@
     "raw_date": "2026-12-26 08:17:01"
   },
   {
-    "server": "Sv16",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-26T15:08:38+02:00",
-    "killer": "Kasperiano",
-    "earliest_spawn": "2026-12-31T01:08:38+02:00",
-    "latest_spawn": "2027-01-02T15:08:38+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-26 10:08:38"
-  },
-  {
     "server": "Sv1",
     "boss": "God of Darkness",
     "last_kill": "2026-12-26T20:35:36+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-31 16:56:49"
+  },
+  {
+    "server": "Sv16",
+    "boss": "God of Darkness",
+    "last_kill": "2027-01-01T02:18:57+02:00",
+    "killer": "Fidela",
+    "earliest_spawn": "2027-01-05T12:18:57+02:00",
+    "latest_spawn": "2027-01-08T02:18:57+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2026-12-31 21:18:57"
   }
 ]
