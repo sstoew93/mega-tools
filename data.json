@@ -48,18 +48,6 @@
     "raw_date": "2026-12-28 08:15:53"
   },
   {
-    "server": "Sv11",
-    "boss": "Selupan",
-    "last_kill": "2026-12-31T02:16:18+02:00",
-    "killer": "SolrakDVDL",
-    "earliest_spawn": "2027-01-01T12:16:18+02:00",
-    "latest_spawn": "2027-01-01T12:16:18+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 21:16:18"
-  },
-  {
     "server": "Sv5",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-28T15:14:22+02:00",
@@ -1186,6 +1174,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2027-01-01 13:16:59"
+  },
+  {
+    "server": "Sv11",
+    "boss": "Selupan",
+    "last_kill": "2027-01-01T18:18:02+02:00",
+    "killer": "Longwang1",
+    "earliest_spawn": "2027-01-03T04:18:02+02:00",
+    "latest_spawn": "2027-01-03T04:18:02+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2027-01-01 13:18:02"
   },
   {
     "server": "Sv2",
