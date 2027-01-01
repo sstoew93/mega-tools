@@ -48,18 +48,6 @@
     "raw_date": "2026-12-28 08:15:53"
   },
   {
-    "server": "Sv10",
-    "boss": "Selupan",
-    "last_kill": "2026-12-31T02:07:12+02:00",
-    "killer": "XxVILLEGAS",
-    "earliest_spawn": "2027-01-01T12:07:12+02:00",
-    "latest_spawn": "2027-01-01T12:07:12+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 21:07:12"
-  },
-  {
     "server": "Sv11",
     "boss": "Selupan",
     "last_kill": "2026-12-31T02:16:18+02:00",
@@ -82,18 +70,6 @@
     "max_hours": 182.0,
     "is_fixed": false,
     "raw_date": "2026-12-28 10:14:22"
-  },
-  {
-    "server": "Sv9",
-    "boss": "Selupan",
-    "last_kill": "2026-12-31T08:07:04+02:00",
-    "killer": "CHINOOS0",
-    "earliest_spawn": "2027-01-01T18:07:04+02:00",
-    "latest_spawn": "2027-01-01T18:07:04+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-31 03:07:04"
   },
   {
     "server": "Sv4",
@@ -1186,6 +1162,30 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2027-01-01 13:12:17"
+  },
+  {
+    "server": "Sv9",
+    "boss": "Selupan",
+    "last_kill": "2027-01-01T18:12:51+02:00",
+    "killer": "Fortress",
+    "earliest_spawn": "2027-01-03T04:12:51+02:00",
+    "latest_spawn": "2027-01-03T04:12:51+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2027-01-01 13:12:51"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Selupan",
+    "last_kill": "2027-01-01T18:12:54+02:00",
+    "killer": "Longwang1",
+    "earliest_spawn": "2027-01-03T04:12:54+02:00",
+    "latest_spawn": "2027-01-03T04:12:54+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2027-01-01 13:12:54"
   },
   {
     "server": "Sv2",
