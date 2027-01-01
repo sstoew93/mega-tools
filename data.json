@@ -300,18 +300,6 @@
     "raw_date": "2026-12-28 17:31:19"
   },
   {
-    "server": "Sv4",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-28T11:25:41+02:00",
-    "killer": "Fidela",
-    "earliest_spawn": "2027-01-01T21:25:41+02:00",
-    "latest_spawn": "2027-01-04T11:25:41+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-28 06:25:41"
-  },
-  {
     "server": "Sv7",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-28T23:56:52+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2027-01-01 09:23:54"
+  },
+  {
+    "server": "Sv4",
+    "boss": "God of Darkness",
+    "last_kill": "2027-01-01T17:14:38+02:00",
+    "killer": "andapalla",
+    "earliest_spawn": "2027-01-06T03:14:38+02:00",
+    "latest_spawn": "2027-01-08T17:14:38+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2027-01-01 12:14:38"
   }
 ]
