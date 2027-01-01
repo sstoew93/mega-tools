@@ -24,18 +24,6 @@
     "raw_date": "2026-12-27 15:38:31"
   },
   {
-    "server": "Sv17",
-    "boss": "Lord of Ferea",
-    "last_kill": "2026-12-28T13:15:53+02:00",
-    "killer": "VAMPETASUM",
-    "earliest_spawn": "2027-01-01T11:15:53+02:00",
-    "latest_spawn": "2027-01-05T03:15:53+02:00",
-    "min_hours": 94.0,
-    "max_hours": 182.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-28 08:15:53"
-  },
-  {
     "server": "Sv5",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-28T15:14:22+02:00",
@@ -1342,6 +1330,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-31 23:21:33"
+  },
+  {
+    "server": "Sv17",
+    "boss": "Lord of Ferea",
+    "last_kill": "2027-01-01T23:06:05+02:00",
+    "killer": "SonyaB",
+    "earliest_spawn": "2027-01-05T21:06:05+02:00",
+    "latest_spawn": "2027-01-09T13:06:05+02:00",
+    "min_hours": 94.0,
+    "max_hours": 182.0,
+    "is_fixed": false,
+    "raw_date": "2027-01-01 18:06:05"
   },
   {
     "server": "Sv18",
