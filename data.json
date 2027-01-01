@@ -72,18 +72,6 @@
     "raw_date": "2026-12-28 10:14:22"
   },
   {
-    "server": "Sv15",
-    "boss": "Selupan",
-    "last_kill": "2026-12-31T08:11:20+02:00",
-    "killer": "OsasUwewe",
-    "earliest_spawn": "2027-01-01T18:11:20+02:00",
-    "latest_spawn": "2027-01-01T18:11:20+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-31 03:11:20"
-  },
-  {
     "server": "Sv8",
     "boss": "Selupan",
     "last_kill": "2026-12-31T08:13:56+02:00",
@@ -1186,6 +1174,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2027-01-01 13:15:52"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Selupan",
+    "last_kill": "2027-01-01T18:16:59+02:00",
+    "killer": "Fortress",
+    "earliest_spawn": "2027-01-03T04:16:59+02:00",
+    "latest_spawn": "2027-01-03T04:16:59+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2027-01-01 13:16:59"
   },
   {
     "server": "Sv2",
