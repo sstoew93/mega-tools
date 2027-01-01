@@ -72,18 +72,6 @@
     "raw_date": "2026-12-28 10:14:22"
   },
   {
-    "server": "Sv4",
-    "boss": "Selupan",
-    "last_kill": "2026-12-31T08:08:36+02:00",
-    "killer": "ScarFace0",
-    "earliest_spawn": "2027-01-01T18:08:36+02:00",
-    "latest_spawn": "2027-01-01T18:08:36+02:00",
-    "min_hours": 34.0,
-    "max_hours": 34.0,
-    "is_fixed": true,
-    "raw_date": "2026-12-31 03:08:36"
-  },
-  {
     "server": "Sv6",
     "boss": "Selupan",
     "last_kill": "2026-12-31T08:10:02+02:00",
@@ -1186,6 +1174,18 @@
     "max_hours": 34.0,
     "is_fixed": true,
     "raw_date": "2027-01-01 13:12:54"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Selupan",
+    "last_kill": "2027-01-01T18:14:38+02:00",
+    "killer": "Hommie",
+    "earliest_spawn": "2027-01-03T04:14:38+02:00",
+    "latest_spawn": "2027-01-03T04:14:38+02:00",
+    "min_hours": 34.0,
+    "max_hours": 34.0,
+    "is_fixed": true,
+    "raw_date": "2027-01-01 13:14:38"
   },
   {
     "server": "Sv2",
