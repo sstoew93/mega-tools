@@ -24,18 +24,6 @@
     "raw_date": "2026-12-30 00:10:42"
   },
   {
-    "server": "Sv11",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-27T20:29:22+02:00",
-    "killer": "DL190",
-    "earliest_spawn": "2027-01-01T06:29:22+02:00",
-    "latest_spawn": "2027-01-03T20:29:22+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-27 15:29:22"
-  },
-  {
     "server": "Sv10",
     "boss": "God of Darkness",
     "last_kill": "2026-12-27T20:38:31+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2027-01-01 07:57:36"
+  },
+  {
+    "server": "Sv11",
+    "boss": "God of Darkness",
+    "last_kill": "2027-01-01T14:23:54+02:00",
+    "killer": "DL190",
+    "earliest_spawn": "2027-01-06T00:23:54+02:00",
+    "latest_spawn": "2027-01-08T14:23:54+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2027-01-01 09:23:54"
   }
 ]
