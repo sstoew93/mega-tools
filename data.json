@@ -12,18 +12,6 @@
     "raw_date": "2026-12-30 21:31:04"
   },
   {
-    "server": "Sv2",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-28T13:02:00+02:00",
-    "killer": "VAMPETASUM",
-    "earliest_spawn": "2027-01-01T23:02:00+02:00",
-    "latest_spawn": "2027-01-04T13:02:00+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-28 08:02:00"
-  },
-  {
     "server": "Sv17",
     "boss": "God of Darkness",
     "last_kill": "2026-12-28T19:56:38+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2027-01-02 11:35:22"
+  },
+  {
+    "server": "Sv2",
+    "boss": "God of Darkness",
+    "last_kill": "2027-01-02T19:54:27+02:00",
+    "killer": "Cozmos",
+    "earliest_spawn": "2027-01-07T05:54:27+02:00",
+    "latest_spawn": "2027-01-09T19:54:27+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2027-01-02 14:54:27"
   }
 ]
