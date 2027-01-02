@@ -156,18 +156,6 @@
     "raw_date": "2026-12-30 04:23:25"
   },
   {
-    "server": "Sv5",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-30T09:24:26+02:00",
-    "killer": "LiamHuynh",
-    "earliest_spawn": "2027-01-02T21:59:26+02:00",
-    "latest_spawn": "2027-01-02T21:59:26+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 04:24:26"
-  },
-  {
     "server": "Sv7",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-30T09:26:57+02:00",
@@ -1102,6 +1090,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2027-01-02 17:02:19"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Core Magriffy",
+    "last_kill": "2027-01-02T22:04:06+02:00",
+    "killer": "xFuryT",
+    "earliest_spawn": "2027-01-06T10:39:06+02:00",
+    "latest_spawn": "2027-01-06T10:39:06+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 17:04:06"
   },
   {
     "server": "Sv18",
