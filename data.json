@@ -84,18 +84,6 @@
     "raw_date": "2026-12-28 08:02:00"
   },
   {
-    "server": "Sv4",
-    "boss": "Nightmare",
-    "last_kill": "2026-12-31T09:06:14+02:00",
-    "killer": "ScarFace0",
-    "earliest_spawn": "2027-01-02T02:11:14+02:00",
-    "latest_spawn": "2027-01-02T02:11:14+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-31 04:06:14"
-  },
-  {
     "server": "Sv6",
     "boss": "Nightmare",
     "last_kill": "2026-12-31T09:12:54+02:00",
@@ -1174,6 +1162,18 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2027-01-01 21:07:21"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Nightmare",
+    "last_kill": "2027-01-02T02:17:44+02:00",
+    "killer": "Coaster",
+    "earliest_spawn": "2027-01-03T19:22:44+02:00",
+    "latest_spawn": "2027-01-03T19:22:44+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-01 21:17:44"
   },
   {
     "server": "Sv14",
