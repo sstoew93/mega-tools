@@ -1,17 +1,5 @@
 [
   {
-    "server": "Sv10",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-27T20:38:31+02:00",
-    "killer": "L0GN",
-    "earliest_spawn": "2027-01-01T06:38:31+02:00",
-    "latest_spawn": "2027-01-03T20:38:31+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-27 15:38:31"
-  },
-  {
     "server": "Sv11",
     "boss": "Nightmare",
     "last_kill": "2026-12-31T02:31:04+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2027-01-02 07:15:55"
+  },
+  {
+    "server": "Sv10",
+    "boss": "God of Darkness",
+    "last_kill": "2027-01-02T16:35:22+02:00",
+    "killer": "L0GN",
+    "earliest_spawn": "2027-01-07T02:35:22+02:00",
+    "latest_spawn": "2027-01-09T16:35:22+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2027-01-02 11:35:22"
   }
 ]
