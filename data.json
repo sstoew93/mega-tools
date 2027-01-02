@@ -132,18 +132,6 @@
     "raw_date": "2026-12-29 12:34:36"
   },
   {
-    "server": "Sv10",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-30T09:06:55+02:00",
-    "killer": "Collette",
-    "earliest_spawn": "2027-01-02T21:41:55+02:00",
-    "latest_spawn": "2027-01-02T21:41:55+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 04:06:55"
-  },
-  {
     "server": "Sv1",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-30T09:10:12+02:00",
@@ -1090,6 +1078,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2027-01-02 16:42:29"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Core Magriffy",
+    "last_kill": "2027-01-02T21:44:21+02:00",
+    "killer": "Longwang1",
+    "earliest_spawn": "2027-01-06T10:19:21+02:00",
+    "latest_spawn": "2027-01-06T10:19:21+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 16:44:21"
   },
   {
     "server": "Sv2",
