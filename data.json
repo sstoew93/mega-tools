@@ -108,18 +108,6 @@
     "raw_date": "2026-12-29 12:34:36"
   },
   {
-    "server": "Sv7",
-    "boss": "Nightmare",
-    "last_kill": "2027-01-01T04:52:06+02:00",
-    "killer": "Ramirito25",
-    "earliest_spawn": "2027-01-02T21:57:06+02:00",
-    "latest_spawn": "2027-01-02T21:57:06+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-31 23:52:06"
-  },
-  {
     "server": "Sv9",
     "boss": "Lord of Ferea",
     "last_kill": "2026-12-30T00:51:10+02:00",
@@ -694,6 +682,18 @@
     "max_hours": 41.1,
     "is_fixed": true,
     "raw_date": "2027-01-02 16:34:21"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Nightmare",
+    "last_kill": "2027-01-02T22:33:12+02:00",
+    "killer": "Fortress",
+    "earliest_spawn": "2027-01-04T15:38:12+02:00",
+    "latest_spawn": "2027-01-04T15:38:12+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 17:33:12"
   },
   {
     "server": "Sv19",
