@@ -132,18 +132,6 @@
     "raw_date": "2026-12-29 12:34:36"
   },
   {
-    "server": "Sv6",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-30T09:19:06+02:00",
-    "killer": "AeX7",
-    "earliest_spawn": "2027-01-02T21:54:06+02:00",
-    "latest_spawn": "2027-01-02T21:54:06+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 04:19:06"
-  },
-  {
     "server": "Sv7",
     "boss": "Nightmare",
     "last_kill": "2027-01-01T04:52:06+02:00",
@@ -1090,6 +1078,18 @@
     "max_hours": 84.6,
     "is_fixed": true,
     "raw_date": "2027-01-02 16:56:17"
+  },
+  {
+    "server": "Sv6",
+    "boss": "Core Magriffy",
+    "last_kill": "2027-01-02T21:58:38+02:00",
+    "killer": "Maximus10",
+    "earliest_spawn": "2027-01-06T10:33:38+02:00",
+    "latest_spawn": "2027-01-06T10:33:38+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 16:58:38"
   },
   {
     "server": "Sv2",
