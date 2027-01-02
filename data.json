@@ -132,30 +132,6 @@
     "raw_date": "2026-12-29 03:42:42"
   },
   {
-    "server": "Sv4",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-29T16:28:54+02:00",
-    "killer": "lXERNE4Sl",
-    "earliest_spawn": "2027-01-02T13:33:54+02:00",
-    "latest_spawn": "2027-01-02T13:33:54+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-29 11:28:54"
-  },
-  {
-    "server": "Sv15",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-29T16:29:50+02:00",
-    "killer": "szTITOsz",
-    "earliest_spawn": "2027-01-02T13:34:50+02:00",
-    "latest_spawn": "2027-01-02T13:34:50+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-29 11:29:50"
-  },
-  {
     "server": "Sv7",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-29T16:30:52+02:00",
@@ -1354,6 +1330,30 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2027-01-02 08:35:59"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Lord Silvester",
+    "last_kill": "2027-01-02T13:37:20+02:00",
+    "killer": "PR0FANA",
+    "earliest_spawn": "2027-01-06T10:42:20+02:00",
+    "latest_spawn": "2027-01-06T10:42:20+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 08:37:20"
+  },
+  {
+    "server": "Sv15",
+    "boss": "Lord Silvester",
+    "last_kill": "2027-01-02T13:37:58+02:00",
+    "killer": "Lion8",
+    "earliest_spawn": "2027-01-06T10:42:58+02:00",
+    "latest_spawn": "2027-01-06T10:42:58+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 08:37:58"
   },
   {
     "server": "Sv1",
