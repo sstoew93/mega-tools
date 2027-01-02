@@ -144,18 +144,6 @@
     "raw_date": "2026-12-30 04:05:14"
   },
   {
-    "server": "Sv16",
-    "boss": "Nightmare",
-    "last_kill": "2027-01-01T04:36:36+02:00",
-    "killer": "ArrancaTok",
-    "earliest_spawn": "2027-01-02T21:41:36+02:00",
-    "latest_spawn": "2027-01-02T21:41:36+02:00",
-    "min_hours": 41.1,
-    "max_hours": 41.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-31 23:36:36"
-  },
-  {
     "server": "Sv10",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-30T09:06:55+02:00",
@@ -898,6 +886,18 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2026-12-30 11:40:11"
+  },
+  {
+    "server": "Sv16",
+    "boss": "Nightmare",
+    "last_kill": "2027-01-02T21:34:21+02:00",
+    "killer": "Next1012",
+    "earliest_spawn": "2027-01-04T14:39:21+02:00",
+    "latest_spawn": "2027-01-04T14:39:21+02:00",
+    "min_hours": 41.1,
+    "max_hours": 41.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 16:34:21"
   },
   {
     "server": "Sv19",
