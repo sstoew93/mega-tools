@@ -132,18 +132,6 @@
     "raw_date": "2026-12-29 03:42:42"
   },
   {
-    "server": "Sv18",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-29T16:26:09+02:00",
-    "killer": "Nceutempao",
-    "earliest_spawn": "2027-01-02T13:31:09+02:00",
-    "latest_spawn": "2027-01-02T13:31:09+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-29 11:26:09"
-  },
-  {
     "server": "Sv8",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-29T16:27:22+02:00",
@@ -1354,6 +1342,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2027-01-02 08:30:10"
+  },
+  {
+    "server": "Sv18",
+    "boss": "Lord Silvester",
+    "last_kill": "2027-01-02T13:34:14+02:00",
+    "killer": "HelIoKitty",
+    "earliest_spawn": "2027-01-06T10:39:14+02:00",
+    "latest_spawn": "2027-01-06T10:39:14+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 08:34:14"
   },
   {
     "server": "Sv1",
