@@ -144,30 +144,6 @@
     "raw_date": "2026-12-31 23:52:06"
   },
   {
-    "server": "Sv4",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-30T09:23:25+02:00",
-    "killer": "Siuh",
-    "earliest_spawn": "2027-01-02T21:58:25+02:00",
-    "latest_spawn": "2027-01-02T21:58:25+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 04:23:25"
-  },
-  {
-    "server": "Sv7",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-30T09:26:57+02:00",
-    "killer": "TvSxSUM",
-    "earliest_spawn": "2027-01-02T22:01:57+02:00",
-    "latest_spawn": "2027-01-02T22:01:57+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 04:26:57"
-  },
-  {
     "server": "Sv15",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-30T09:27:25+02:00",
@@ -1114,6 +1090,30 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2027-01-02 08:34:14"
+  },
+  {
+    "server": "Sv7",
+    "boss": "Core Magriffy",
+    "last_kill": "2027-01-02T22:04:51+02:00",
+    "killer": "andapalla",
+    "earliest_spawn": "2027-01-06T10:39:51+02:00",
+    "latest_spawn": "2027-01-06T10:39:51+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 17:04:51"
+  },
+  {
+    "server": "Sv4",
+    "boss": "Core Magriffy",
+    "last_kill": "2027-01-02T22:05:34+02:00",
+    "killer": "Maximus10",
+    "earliest_spawn": "2027-01-06T10:40:34+02:00",
+    "latest_spawn": "2027-01-06T10:40:34+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 17:05:34"
   },
   {
     "server": "Sv8",
