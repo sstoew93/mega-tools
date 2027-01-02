@@ -132,18 +132,6 @@
     "raw_date": "2026-12-29 03:42:42"
   },
   {
-    "server": "Sv10",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-29T16:45:06+02:00",
-    "killer": "Longwang1",
-    "earliest_spawn": "2027-01-02T13:50:06+02:00",
-    "latest_spawn": "2027-01-02T13:50:06+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-29 11:45:06"
-  },
-  {
     "server": "Sv5",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-29T16:47:57+02:00",
@@ -1354,6 +1342,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2027-01-02 08:50:44"
+  },
+  {
+    "server": "Sv10",
+    "boss": "Lord Silvester",
+    "last_kill": "2027-01-02T13:53:55+02:00",
+    "killer": "Collette",
+    "earliest_spawn": "2027-01-06T10:58:55+02:00",
+    "latest_spawn": "2027-01-06T10:58:55+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 08:53:55"
   },
   {
     "server": "Sv1",
