@@ -144,30 +144,6 @@
     "raw_date": "2026-12-31 23:52:06"
   },
   {
-    "server": "Sv16",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-30T09:29:03+02:00",
-    "killer": "OsasUwewe",
-    "earliest_spawn": "2027-01-02T22:04:03+02:00",
-    "latest_spawn": "2027-01-02T22:04:03+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 04:29:03"
-  },
-  {
-    "server": "Sv14",
-    "boss": "Core Magriffy",
-    "last_kill": "2026-12-30T09:29:28+02:00",
-    "killer": "Gt0p44",
-    "earliest_spawn": "2027-01-02T22:04:28+02:00",
-    "latest_spawn": "2027-01-02T22:04:28+02:00",
-    "min_hours": 84.6,
-    "max_hours": 84.6,
-    "is_fixed": true,
-    "raw_date": "2026-12-30 04:29:28"
-  },
-  {
     "server": "Sv8",
     "boss": "Core Magriffy",
     "last_kill": "2026-12-30T09:31:06+02:00",
@@ -1140,6 +1116,18 @@
     "raw_date": "2027-01-02 08:37:20"
   },
   {
+    "server": "Sv16",
+    "boss": "Core Magriffy",
+    "last_kill": "2027-01-02T22:07:27+02:00",
+    "killer": "andapalla",
+    "earliest_spawn": "2027-01-06T10:42:27+02:00",
+    "latest_spawn": "2027-01-06T10:42:27+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 17:07:27"
+  },
+  {
     "server": "Sv15",
     "boss": "Lord Silvester",
     "last_kill": "2027-01-02T13:37:58+02:00",
@@ -1150,6 +1138,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2027-01-02 08:37:58"
+  },
+  {
+    "server": "Sv14",
+    "boss": "Core Magriffy",
+    "last_kill": "2027-01-02T22:08:23+02:00",
+    "killer": "xFuryT",
+    "earliest_spawn": "2027-01-06T10:43:23+02:00",
+    "latest_spawn": "2027-01-06T10:43:23+02:00",
+    "min_hours": 84.6,
+    "max_hours": 84.6,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 17:08:23"
   },
   {
     "server": "Sv7",
