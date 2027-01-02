@@ -360,18 +360,6 @@
     "raw_date": "2026-12-29 12:41:56"
   },
   {
-    "server": "Sv6",
-    "boss": "God of Darkness",
-    "last_kill": "2026-12-29T06:28:01+02:00",
-    "killer": "EnolaHomes",
-    "earliest_spawn": "2027-01-02T16:28:01+02:00",
-    "latest_spawn": "2027-01-05T06:28:01+02:00",
-    "min_hours": 106.0,
-    "max_hours": 168.0,
-    "is_fixed": false,
-    "raw_date": "2026-12-29 01:28:01"
-  },
-  {
     "server": "Sv5",
     "boss": "Nix",
     "last_kill": "2026-12-29T16:41:03+02:00",
@@ -1378,5 +1366,17 @@
     "max_hours": 168.0,
     "is_fixed": false,
     "raw_date": "2027-01-01 21:55:44"
+  },
+  {
+    "server": "Sv6",
+    "boss": "God of Darkness",
+    "last_kill": "2027-01-02T12:15:55+02:00",
+    "killer": "andapalla",
+    "earliest_spawn": "2027-01-06T22:15:55+02:00",
+    "latest_spawn": "2027-01-09T12:15:55+02:00",
+    "min_hours": 106.0,
+    "max_hours": 168.0,
+    "is_fixed": false,
+    "raw_date": "2027-01-02 07:15:55"
   }
 ]
