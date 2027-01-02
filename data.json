@@ -132,18 +132,6 @@
     "raw_date": "2026-12-29 03:42:42"
   },
   {
-    "server": "Sv5",
-    "boss": "Lord Silvester",
-    "last_kill": "2026-12-29T16:47:57+02:00",
-    "killer": "illKushlli",
-    "earliest_spawn": "2027-01-02T13:52:57+02:00",
-    "latest_spawn": "2027-01-02T13:52:57+02:00",
-    "min_hours": 93.1,
-    "max_hours": 93.1,
-    "is_fixed": true,
-    "raw_date": "2026-12-29 11:47:57"
-  },
-  {
     "server": "Sv16",
     "boss": "Lord Silvester",
     "last_kill": "2026-12-29T16:48:18+02:00",
@@ -1354,6 +1342,18 @@
     "max_hours": 93.1,
     "is_fixed": true,
     "raw_date": "2027-01-02 08:53:55"
+  },
+  {
+    "server": "Sv5",
+    "boss": "Lord Silvester",
+    "last_kill": "2027-01-02T13:55:54+02:00",
+    "killer": "Miragerune",
+    "earliest_spawn": "2027-01-06T11:00:54+02:00",
+    "latest_spawn": "2027-01-06T11:00:54+02:00",
+    "min_hours": 93.1,
+    "max_hours": 93.1,
+    "is_fixed": true,
+    "raw_date": "2027-01-02 08:55:54"
   },
   {
     "server": "Sv1",
